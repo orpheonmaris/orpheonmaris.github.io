@@ -62,7 +62,7 @@ test('R67: unverified wording is flagged on the card, not hidden',()=>{
   const s=I[n].quoteSource;
   assert.ok(s&&/UNVERIFIED/.test(s.note||''),n);
  }
- assert.ok(!I['Mao-Spontex'].quoteSource);
+ assert.match(I['Mao-Spontex'].quoteSource.note,/UNVERIFIED/);
  assert.match(I['Mao-Spontex'].descriptionSource.note,/UNVERIFIED/);
  assert.match(I['Surrealism'].quoteSource.note,/UNVERIFIED/);
 });
