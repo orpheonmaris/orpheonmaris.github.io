@@ -1,8 +1,15 @@
 {
  "id": "E1-R66-vanguard-c4-20261127",
  "edition": "U1.128",
- "status": "draft, awaiting the user's review; not published",
- "publishedDraftCommit": null,
+ "status": "approved by the user on 2026-11-28 ('publish this draft', after review on the private test site); published as U1.128",
+ "publishedDraftCommit": "5fc7a14",
+ "publication": {
+  "approvedOn": "2026-11-28",
+  "mergedBy": "fast-forward of main from d53a351 to 5fc7a14; no other change",
+  "pagesBuild": "pages build and deployment for 5fc7a14 completed with success (2026-11-28T20:16:43Z)",
+  "liveChecks": "Live data/quiz-data.json reports version U1.128 with counts 197 ideologies, 182 questions, 197 routes; the Posadism card carries descriptionSource (Gittlitz, Jacobin 2020); live ideosorter.js defines fillSource, wires result-description-source and reports assetVersion U1.128. These were read with a page-fetch tool, which summarises rather than returns raw text, so they are not a substitute for a browser render.",
+  "notChecked": "A rendered check of the live result cards in a browser was not possible in this session (the built-in browser and Claude in Chrome were unreachable). The same build passed the browser checks on the private preview before publication."
+ },
  "date": "2026-11-27",
  "baseline": {
   "publishedEdition": "U1.127",
