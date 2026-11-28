@@ -15,7 +15,7 @@ walk(data.start);
 const route=(name)=>paths.get(name).map(([q,a])=>`${q}=${a}`).join(' > ');
 
 test('R62 edition and counts',()=>{
- assert.equal(data.version,'U1.127');
+ assert.equal(data.version,'U1.128');
  assert.equal(data.counts.questions,182);
  assert.equal(Object.keys(g).length,182);
  assert.equal(paths.size,197);

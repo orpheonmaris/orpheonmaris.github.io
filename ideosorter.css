@@ -672,6 +672,15 @@ section {
   margin-top: 0.2rem;
 }
 
+.quote-source span.source-lead {
+  display: inline;
+  margin-top: 0;
+}
+
+.description-source {
+  margin-top: 0.45rem;
+}
+
 .result-details {
   display: flex;
   flex-wrap: wrap;

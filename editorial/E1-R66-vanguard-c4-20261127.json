@@ -1,0 +1,286 @@
+{
+ "id": "E1-R66-vanguard-c4-20261127",
+ "edition": "U1.128",
+ "status": "draft, awaiting the user's review; not published",
+ "publishedDraftCommit": null,
+ "date": "2026-11-27",
+ "baseline": {
+  "publishedEdition": "U1.127",
+  "headCommit": "d53a351"
+ },
+ "rubricNote": "New criterion C4 added at the user's request and wording approval (this resets the clean-audit count, already 0): C4: Every result card carries a handcrafted description and a quotation from an adherent, primary text or leading scholar, each with a checked source; anything that cannot be verified is listed UNVERIFIED rather than filled in. B5 is applied as amended in R62 (approved 2026-11-24); the re-pasted prompt shows the original B5 wording.",
+ "scope": "By family, one draft per round (the user's choice, which overrides the role prompt's limit of about ten defects per round). This round: Vanguard socialist, 18 cards. Remaining families: Left communist & libertarian Marxist (26), National-authoritarian (28), Liberal/conservative/corporatist (30), Anarchist (26), Socialist (21), Other pro-property (25), Sovereigntist (16), Other anti-property (4), Fictional regimes (3).",
+ "audit": {
+  "routeTrace": "Draft U1.128: all 197 routes walked through the real quiz page by clicking each answer label; every one ended on the expected result (197/197, no errors). Graph and layout are unchanged from U1.127.",
+  "gaps": "Strict C4 (description, quotation and a checked source for each): 18 of 197 cards after this draft (all of the Vanguard socialist family), 179 remaining. Before this round no card carried a description source, so 0 of 197 met C4 as worded. Cards showing an editorial description in the quotation slot: 48 -> 37. Cards with a description field: 57 -> 72. Cards with a quotation source: 99 -> 103 (four gained one: Cliffite, Leninism, Orthodox Trotskyism, Posadism). Real quotations still without a source: 96 -> 92.",
+  "accessibility": "axe-core 4 (WCAG 2.0/2.1 A and AA): no violations on home, quiz, result, results, tree and about at 1366 and 360 px; no violations on the Posadism, Titoism and Developed Socialism result cards with both source disclosures open (one transient colour-contrast reading on #route-summary appeared when axe ran during the card's fade-in and did not recur after a 1.8 s settle; it is not tied to this change). All 18 Vanguard result cards at 360, 768 and 1366 px: description, description source, quotation and quotation source shown on every card, both links open in a new tab with noopener noreferrer, no horizontal overflow, no console errors. Tree crawl: 197 result and 181 question cells clicked, 481 requests, none failed, no console errors.",
+  "tests": "13 test files, 58 tests, all pass."
+ },
+ "changes": [
+  {
+   "defect": "R66-D01",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Rubric",
+   "change": "Criterion C4 added to the rubric (wording below). Clean-audit count stays 0.",
+   "rationale": "Approved by the user in this session ('Yes' to the wording offered), after the request 'i want every ideology to have both a quote and description'. Quote policy chosen by the user: scholar's words (a short, verified quotation from a leading scholar or reference work, attributed and sourced) where no adherent or primary quotation exists. Delivery chosen by the user: by family, one draft per round.",
+   "sources": [
+    "C4: Every result card carries a handcrafted description and a quotation from an adherent, primary text or leading scholar, each with a checked source; anything that cannot be verified is listed UNVERIFIED rather than filled in."
+   ]
+  },
+  {
+   "defect": "R66-D02",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card",
+   "change": "New optional card field descriptionSource {label, url, citation, note}, shown on the result card directly under the description as 'Description source: <link>' with the usual 'Source details' disclosure and note; also searched. The rendering code for the quotation source was factored into one helper, fillSource(), so both sources behave identically (new tab, noopener, disclosure). CSS adds .description-source and .source-lead only.",
+   "rationale": "C4 requires a checked source for the description as well as the quotation, and the card had no place to show one. Cards without a descriptionSource look exactly as before.",
+   "sources": [
+    "ideosorter.js, index.html, ideosorter.css (draft diff)"
+   ]
+  },
+  {
+   "defect": "R66-D03",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Hoxhaism",
+   "change": "Editorial paragraph moved into the description slot (text unchanged, source unchanged). New quotation, Hoxha on Mao Zedong Thought: '“Mao Tsetung thought” is a “theory” devoid of the features of Marxism-Leninism.'",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Enver Hoxha, Imperialism and the Revolution (1978; English edition 1979), Part Two, III, opening paragraph, MIA transcription (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D04",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Bukharinism",
+   "change": "Editorial paragraph moved into the description slot. New quotation, Bukharin on the conditions of dynamic economic equilibrium in the transition-period plan.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Bukharin, 'Observations of an Economist: The Beginning of the New Economic Year', International Press Correspondence 8, nos. 73 and 77 (1928), Revolution's Newsstand transcription (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D05",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Developed Socialism (Brezhnev)",
+   "change": "Editorial paragraph moved into the description slot. New quotation, the Preamble of the 1977 USSR Constitution: 'In the USSR a developed socialist society has been built. …'",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Constitution of the USSR (1977), Preamble, University of Bern ICL transcription (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D06",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Focoism",
+   "change": "Description kept. Added descriptionSource (Guevara, 'Guerrilla Warfare: A Method', 1963) and replaced the quotation's Google Books 'about' page with the text of the book chapter, with a note on the translation. Quotation text unchanged.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Penguin Modern Classics edition page (prints the same wording as lesson 2 of 3); Guevara, 'Guerrilla Warfare: A Method', MIA (search-result text); cheguevara.org PDF of Guerrilla Warfare (tool extraction)."
+   ]
+  },
+  {
+   "defect": "R66-D07",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Heterodox Trotskyism (Cliffite)",
+   "change": "New description (three post-war theories: state capitalism, permanent arms economy, deflected permanent revolution). Quotation unchanged apart from the final full stop, now sourced to Cliff, Trotskyism after Trotsky, ch. 1.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Tony Cliff, Trotskyism after Trotsky (1999), ch. 1 'Recognising the problem', MIA (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D08",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Juche",
+   "change": "Editorial paragraph moved into the description slot. New quotation, Kim Il Sung's 1955 speech defining Juche in ideological work.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Kim Il Sung, 'On eliminating dogmatism and formalism and establishing Juche in ideological work', 28 December 1955, MIA (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D09",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Leninism",
+   "change": "New description. The existing quotation (Lenin, 'Unity', 1914) was real but unsourced; it is now sourced and checked.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Lenin, 'Unity', Put Pravdy no. 59, 12 April 1914, Collected Works vol. 20, pp. 230–232, MIA (page text read in the browser pane); Lenin, What Is To Be Done?, ch. I; Stalin, Foundations of Leninism, chs I and VIII, MIA."
+   ]
+  },
+  {
+   "defect": "R66-D10",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Maoism",
+   "change": "Editorial paragraph moved into the description slot. New quotation, Sison on Mao's contribution as the third stage. The description's source link moved from a ResearchGate page that refuses automated access to the interview PDF on bannedthought.net.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Regletto Aldrich Imbong and José María Sison, 'Questions on Mao Zedong Thought/Maoism', 18 Nov 2019 – 25 Feb 2020, text read in the DocsLib copy (browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D11",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Maoism-Third-Worldism",
+   "change": "Editorial paragraph moved into the description slot. New quotation, MIM Notes 294, point 3 of 'What is MIM?'.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "MIM Notes no. 294, 1 January 2004, MIM(Prisons) archive (page text read in the browser pane); the header confirms the date the description already cited."
+   ]
+  },
+  {
+   "defect": "R66-D12",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Marxism-Leninism",
+   "change": "Editorial paragraph moved into the description slot. New quotation, Stalin on the Party as the General Staff of the proletariat.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Stalin, The Foundations of Leninism (1924), ch. VIII, MIA (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D13",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Marxism-Leninism (Khrushchev)",
+   "change": "Editorial paragraph moved into the description slot. New quotation, the 1961 CPSU Programme on the 'state of the entire people'.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Programme of the CPSU (1961), Foreign Languages Publishing House, pp. 91–92, Internet Archive full-text copy (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D14",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Marxism-Leninism-Maoism, principally Maoism",
+   "change": "Editorial paragraph moved into the description slot. New quotation, the PCP's statement that people's war has universal validity.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Communist Party of Peru, Military Line (1988), I.1, Red Library transcription (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D15",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Marxism-Leninism-MZT",
+   "change": "Editorial paragraph moved into the description slot. New quotation, Deng Xiaoping's 1992 definition of the essence of socialism.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Deng Xiaoping, talks in Wuchang, Shenzhen, Zhuhai and Shanghai, 1992, MIA (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D16",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "National Communism",
+   "change": "Editorial paragraph moved into the description slot. New quotation from a leading recent study (scholar's words).",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Benko and Hudek, Nationalities Papers 53, no. 4 (2025): 917–937, Cambridge Core full text (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D17",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Orthodox Trotskyism",
+   "change": "New description. Quotation sourced to The Permanent Revolution (1931), 'Basic Postulates', thesis 8. Corrections: a stray comma in 'inevitably and, very quickly' removed to match the text; author changed from the birth name 'Lev Davidovich Bronstein' to 'Leon Trotsky', the name on the work and the form the site uses for Lenin and Stalin.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Trotsky, The Permanent Revolution (1931), ch. 10, theses 2–4 and 8–9, MIA; The Revolution Betrayed (1936), chs 9 and 11, MIA; Cliff, Trotskyism after Trotsky, ch. 1 (page texts read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D18",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Posadism",
+   "change": "New description. Quotation re-worded to match the one source found, which adds 'It is very possible.' and has 'it is going to destroy immense human riches' as a continuation; the previous text dropped words and could not be tied to any source. Author changed from 'Homero Rómulo Cristalli Frasnelli' (a name found only in one Vice article) to 'J. Posadas', the name his writings carry. The card says on its face that the original text and translator were not located.",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Vice, 10 June 2013 (page text read in the browser pane); Law & Liberty review of Gittlitz, I Want to Believe (page text read); Jacobin interview with Gittlitz, 4 April 2020 (opening summary only); Poy review, Cambridge Core, 6 April 2021 (search-result text); The Nation interview with Gittlitz (search-result text)."
+   ]
+  },
+  {
+   "defect": "R66-D19",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Shachtmanism",
+   "change": "Description kept; descriptionSource added. Quotation unchanged (already sourced and verified).",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "Shachtman, 'Is Russia a Workers' State?', New International, December 1940, MIA (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "R66-D20",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Titoism",
+   "change": "Description kept; descriptionSource added. Quotation unchanged (already sourced and verified; it predates the 1965 reform the description covers, as the card already says).",
+   "rationale": "C4 completion for the Vanguard socialist family.",
+   "sources": [
+    "CIA Reading Room special report 'Yugoslavia: Twenty Years of Self-Management' (page text read in the browser pane)."
+   ]
+  },
+  {
+   "defect": "maintenance",
+   "change": "Version U1.127 -> U1.128 (index.html, ideosorter.js, data/quiz-data.json); version pins in 9 older tests updated; tests/r66-vanguard-c4.test.mjs added (58 tests in all). Counts unchanged (197 results, 182 questions). Generator: tools/r66_graph.py (not part of the site)."
+  }
+ ],
+ "unverified": [
+  "Posadas quotation: no primary text or translator located. The wording follows Vice (2013); the Law & Liberty review has 'provide' where Vice and RationalWiki have 'provoke'. The date (1962 speech or founding conference) differs between accounts.",
+  "Posadism description: rests on secondary accounts (Jacobin summary, Law & Liberty, Poy review, The Nation); Gittlitz's book and any Posadist primary text were not opened. 'Broke away in 1962' follows Law & Liberty and Wikipedia.",
+  "Che Guevara quotation: wording confirmed on the Penguin Modern Classics edition page and by a tool extraction of the cheguevara.org PDF; the PDF text itself could not be read in the browser pane, and the translator is not identified. The Foreign Languages Press (Peking, 1964) translation words the sentence differently.",
+  "Sison quotation: confirmed in the DocsLib copy of the interview; the bannedthought.net PDF was not read. 'Answer to question 1' is inferred from the position of the sentence in the text.",
+  "Shachtmanism description: the 'Third Camp' label does not occur in the cited article and is unsourced (the card says so). The bureaucratic-collectivism analysis is confirmed.",
+  "Titoism description: only the chronology (1950 Basic Law, 1963 Constitution, 1965 market reform) is supported by the source added. Social ownership as such, retained public planning and the exclusion of rival parties were not re-checked; the CIA report is undated in the text read.",
+  "Leninism, Cliffite and Orthodox Trotskyism descriptions: sources are the tradition's own texts (Lenin, Stalin, Cliff, Trotsky). No independent scholarship (for example a Lenin or Trotsky biography) was consulted.",
+  "Orthodox Trotskyism: the phrase 'degenerated workers' state' was not found in the chapters of The Revolution Betrayed that were read (it occurs in Cliff's account of the Fourth International); the description avoids the phrase.",
+  "Focoism: the association of 'foco' theory with Régis Debray was not checked (the card's note says so).",
+  "National Communism: the page number of the quotation was not confirmed; the other works in the old description's citation (Dallin; Zavatti) were not re-read.",
+  "The eleven editorial descriptions moved into the description slot keep the text and sources checked in earlier rounds; only the points named above were re-read in this round (Brezhnev preamble, 1961 Programme, Sison, MIM date, PCP, Hoxha, Deng, Bukharin and Kim Il Sung quotations). Their remaining citations (for example Pronin and Stepichev; Communist Party (Germany) 2025; Kim Jong Il 1982; Ball 1990) were not re-read.",
+  "Link reachability: the shell cannot reach external sites, so no scripted link check was run. Opened in the browser pane this round: every URL used for a quotation except the Penguin page, the cheguevara.org PDF, the bannedthought.net PDFs and the Guevara 1963 MIA page, which were read through search results or page fetches only."
+ ],
+ "openAfterDraft": {
+  "C4": "179 of 197 cards still lack a description, a quotation or a source for one of them (strict C4). Families still to do are listed under scope.",
+  "S1_suspects": [
+   "Nilssonianism: quotation not located in Nilsson's Anarcho-Fascism: Nature Reborn; the 'Aggressively' route answer not yet checked against the book (card left unchanged at the user's direction; a page reference or quotation from the user would settle it)"
+  ],
+  "S2": [
+   "Social Autocracy / Social Authoritarianism: name not established (to examine)",
+   "q_deuxCentQuaranteSixFromages is a false binary (Dirigism vs Paternalistic conservatism)",
+   "q_conservativeInsurance: loaded wording and a weak distinction for Cameralism (A4, B3)"
+  ],
+  "S3": [
+   "Political Futurism author given as 'Emilio Angelo Carlo Marinetti' while Fascist Futurism has 'Filippo Tommaso Marinetti'",
+   "'Guy-Ernest Debord' author name carries an emoji",
+   "'determinate' typo in q_utopianSchool",
+   "Ledesmaism alias unverified",
+   "Ba'athism 1947 vs 1963 tension",
+   "No Back button on Results and About views",
+   "q_proHeartland is worded in the first person ('Should we…')",
+   "Noocracy source link uses http instead of https",
+   "Posadism quotation is shown with a visible 'not confirmed' note until a primary text is found"
+  ],
+  "S4": [
+   "Joke internal ids (q_deuxCentQuaranteSixFromages, q_zeBugz, q_raceLarp, q_naziLarp, q_stalinCope)",
+   "Stale answerIconOverrides keys (not audited)",
+   "Orphaned assets from removed cards (Mesoconservatism flag and thumbnails; earlier: Avaritionism, Combatocracy, Left Marxism-Leninism)"
+  ]
+ }
+}

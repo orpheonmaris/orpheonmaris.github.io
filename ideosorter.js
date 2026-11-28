@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const assetVersion = "U1.127";
+  const assetVersion = "U1.128";
   const byId = (id) => document.getElementById(id);
   const viewNames = ["home", "quiz", "result", "results", "tree", "about"];
   const ambientProperties = ["--ambient-a", "--ambient-b", "--ambient-c", "--ambient-d", "--ambient-e", "--ambient-f"];
@@ -456,6 +456,39 @@
     showView("result");
   }
 
+  function fillSource(container, source, lead) {
+    container.replaceChildren();
+    container.hidden = !source;
+    if (!source) return;
+    if (lead) {
+      const prefix = document.createElement("span");
+      prefix.className = "source-lead";
+      prefix.textContent = lead;
+      container.append(prefix);
+    }
+    const link = document.createElement("a");
+    link.href = source.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = source.label;
+    container.append(link);
+    if (source.citation) {
+      const details = document.createElement("details");
+      details.className = "source-details";
+      const summary = document.createElement("summary");
+      summary.textContent = "Source details";
+      const citation = document.createElement("p");
+      citation.textContent = source.citation;
+      details.append(summary, citation);
+      container.append(details);
+    }
+    if (source.note) {
+      const note = document.createElement("span");
+      note.textContent = source.note;
+      container.append(note);
+    }
+  }
+
   function renderResult() {
     const ideology = data.ideologies[selectedName];
     const resultName = byId("result-name");
@@ -502,32 +535,8 @@
     const description = byId("result-description");
     description.textContent = ideology.description || "";
     description.hidden = !ideology.description || ideology.description.trim() === ideology.quote.trim();
-    const quoteSource = byId("result-quote-source");
-    quoteSource.replaceChildren();
-    quoteSource.hidden = !ideology.quoteSource;
-    if (ideology.quoteSource) {
-      const link = document.createElement("a");
-      link.href = ideology.quoteSource.url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = ideology.quoteSource.label;
-      quoteSource.append(link);
-      if (ideology.quoteSource.citation) {
-        const details = document.createElement("details");
-        details.className = "source-details";
-        const summary = document.createElement("summary");
-        summary.textContent = "Source details";
-        const citation = document.createElement("p");
-        citation.textContent = ideology.quoteSource.citation;
-        details.append(summary, citation);
-        quoteSource.append(details);
-      }
-      if (ideology.quoteSource.note) {
-        const note = document.createElement("span");
-        note.textContent = ideology.quoteSource.note;
-        quoteSource.append(note);
-      }
-    }
+    fillSource(byId("result-description-source"), ideology.descriptionSource, "Description source: ");
+    fillSource(byId("result-quote-source"), ideology.quoteSource, "");
     byId("result-family").textContent = ideology.family;
     byId("result-branch").textContent = ideology.branch;
     const aliases = byId("result-aliases");
@@ -608,7 +617,7 @@
       tile.type = "button";
       tile.className = "result-tile";
       tile.dataset.name = name;
-      tile.dataset.search = [name, ideology.family, ideology.author, ...ideology.aliases, ideology.quote, ideology.description || "", ideology.quoteSource?.label || "", ideology.quoteSource?.citation || "", ideology.quoteSource?.note || ""].join(" ").toLowerCase();
+      tile.dataset.search = [name, ideology.family, ideology.author, ...ideology.aliases, ideology.quote, ideology.description || "", ideology.quoteSource?.label || "", ideology.quoteSource?.citation || "", ideology.quoteSource?.note || "", ideology.descriptionSource?.label || "", ideology.descriptionSource?.citation || "", ideology.descriptionSource?.note || ""].join(" ").toLowerCase();
       tile.dataset.branch = ideology.branch;
       tile.dataset.family = ideology.family;
       const image = document.createElement("img");
