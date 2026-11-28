@@ -1,0 +1,362 @@
+{
+ "id": "E1-R67-left-communist-c4-20261128",
+ "edition": "U1.129",
+ "status": "draft, awaiting the user's review; not published",
+ "publishedDraftCommit": null,
+ "date": "2026-11-28",
+ "baseline": {
+  "publishedEdition": "U1.128",
+  "headCommit": "374bbf6"
+ },
+ "rubricNote": "C4 (approved by the user, exact wording): C4: Every result card carries a handcrafted description and a quotation from an adherent, primary text or leading scholar, each with a checked source; anything that cannot be verified is listed UNVERIFIED rather than filled in. B5 is applied as amended in R62 (approved 2026-11-24); the re-pasted prompt shows the original B5 wording. The clean-audit count stays 0.",
+ "scope": "By family, one draft per round (the user's choice). This round: Left communist & libertarian Marxist, 26 cards: 24 completed, 2 deferred (Dialectical Prometheanism and Immortalist Communism, which are the author's own constructs and need his own text; nothing was invented for them). Remaining families: National-authoritarian (28), Liberal/conservative/corporatist (30), Anarchist (26), Socialist (21), Other pro-property (25), Sovereigntist (16), Other anti-property (4), Fictional regimes (3).",
+ "audit": {
+  "routeTrace": "Draft U1.129: all 197 routes walked through the real quiz page by clicking each answer label in headless Chrome; every one ended on the expected result (197/197, no console or page errors). Graph and layout are unchanged from U1.128.",
+  "gaps": "Cards with description, description source, quotation and quotation source: 42 of 197 after this draft (18 before). 24 gained them this round, all in this family. In this family, 17 of the 24 completed cards carry a quotation found in the text read this round, and 7 carry a quotation source flagged UNVERIFIED on the card (Communist Futurism, Communization (Chuang), Communization (Tiqqun), Mao-Spontex, Post-Autonomism, Surrealism, Vperedism). Every one of the 24 description sources carries an UNVERIFIED note for part of its background, because the descriptions rest partly on tertiary sources or on standard histories not re-read. Cards showing an editorial description in the quotation slot: 37 (unchanged). Cards with a description field: 72 -> 92. Cards with a description source: 18 -> 42. Cards with a quotation source: 103 -> 119. Real quotations still without a source: 92 -> 76.",
+  "accessibility": "axe-core 4 (WCAG 2.0/2.1 A and AA) on the Situationism, Surrealism, Mao-Spontex and Chuang result cards with every source disclosure open, at 1366 and 360 px: no violations. All 26 cards of the family at 360, 768 and 1366 px: no horizontal overflow, no console errors, description, description source, quotation and quotation source present on the 24 completed cards, all source links open in a new tab with rel noopener noreferrer, the two deferred cards render as before. No HTML, style or script change besides the edition pin, so the page-level axe results of R66 stand.",
+  "tests": "14 test files, 65 tests, all pass (new: tests/r67-left-communist-c4.test.mjs).",
+  "limits": "The built-in browser and Claude in Chrome were unavailable this round. Rendering checks ran in headless Google Chrome 153 (Playwright) against the private preview bundle. The shell cannot reach external websites, so no source link was fetched from it; every new URL is one that appeared in a search or fetch result this round, and carried-over URLs (Gorter, Pannekoek, Gastev, Kollontai) were checked in earlier rounds. Several quotations were located by page extraction (a small model summarising the fetched page), which is secondary evidence; those are named in the unverified list."
+ },
+ "changes": [
+  {
+   "defect": "R67-D01",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Edition",
+   "change": "Edition U1.129. The version pins in index.html, ideosorter.js and ten older tests were moved from U1.128 to U1.129; no code, style, graph or layout change.",
+   "rationale": "A data change needs a new edition so browsers refetch.",
+   "sources": [
+    "git diff main..draft/e1-r67"
+   ]
+  },
+  {
+   "defect": "R67-D02",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Acid Communism",
+   "change": "Description and description source added. Quotation replaced: “Those who can’t remember the past are condemned to have it resold to them forever” -> “The concept of acid communism is a provocation and a promise.” (Fisher, Acid Communism (Unfinished Introduction), K-PUNK, Repeater 2018). Quotation source added.",
+   "rationale": "The old line was not found in the text of the essay on the reproduction read; the replacement is its opening sentence, found there.",
+   "sources": [
+    "https://my-blackout.com/2019/04/25/mark-fisher-acid-communism-unfinished-introduction/"
+   ]
+  },
+  {
+   "defect": "R67-D03",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Autonomism",
+   "change": "Description and description source added; quotation source added for the Holloway sentence already on the card.",
+   "rationale": "C4. The sentence was located on the libcom.org copy of Holloway’s chapter.",
+   "sources": [
+    "https://libcom.org/article/class-and-classification-against-and-beyond-labour-john-holloway"
+   ]
+  },
+  {
+   "defect": "R67-D04",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Camattism",
+   "change": "Description and description source added. Quotation completed: the card stopped at “…material community,”; the full sentence now ends “…which survive only as something ‘overcome.’” Quotation source added.",
+   "rationale": "The sentence was found whole on marxists.org; the old truncation changed its sense.",
+   "sources": [
+    "https://www.marxists.org/archive/camatte/wanhum/wanhum01.htm"
+   ]
+  },
+  {
+   "defect": "R67-D05",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Communization (Chuang)",
+   "change": "Description and description source added; quotation source replaced (earlier line: a book-page link and “interview transcript, published 2022”) with the Dirty Work PDF and the location of the quoted answer.",
+   "rationale": "C4. The PDF’s own header gives the title, and the quotation was reported in the interview answer on “great man” politics; both come from extractions and are marked UNVERIFIED.",
+   "sources": [
+    "https://chuangcn.org/wp-content/uploads/2022/08/Dirty_Work_PRINT.pdf"
+   ]
+  },
+  {
+   "defect": "R67-D06",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Communization (Endnotes)",
+   "change": "Description and description source added; quotation source added for the Afterword sentence already on the card.",
+   "rationale": "The sentence was found in the Afterword to Endnotes 1.",
+   "sources": [
+    "https://www.endnotes.org.uk/issues/issue-1/endnotes-afterword"
+   ]
+  },
+  {
+   "defect": "R67-D07",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Communization (The Invisible Committee)",
+   "change": "Description and description source added; quotation source added for the sentence already on the card.",
+   "rationale": "The sentence was found in the archive.org text of The Coming Insurrection, “Introduction: A Point of Clarification.”",
+   "sources": [
+    "https://archive.org/stream/InvisibleCommitteeTheComingInsurrection/Invisible%20Committee%20-%20The%20Coming%20Insurrection_djvu.txt"
+   ]
+  },
+  {
+   "defect": "R67-D08",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Communization (Théorie Communiste)",
+   "change": "Description and description source added. Quotation replaced: “Revolution is communisation; it does not have communism as a project and result…” -> “Communisation is not the struggle for communism; it is communism that constitutes itself against capital.” (TC, “The suspended step of communisation”, June 2009). Quotation source added.",
+   "rationale": "The old line was not found in the TC text read; the replacement was found there.",
+   "sources": [
+    "https://libcom.org/library/communisation-vs-socialisation-suspended-step-communisation-theorie-communiste",
+    "https://libcom.org/book/export/html/35887"
+   ]
+  },
+  {
+   "defect": "R67-D09",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Communization (Tiqqun)",
+   "change": "Description and description source added; quotation source added for thesis 1 of Introduction to Civil War.",
+   "rationale": "Thesis 1 was found in the fragments posted at Rhizome; the Semiotext(e) edition’s wording was not compared.",
+   "sources": [
+    "https://old.rhizome.org/community/39629"
+   ]
+  },
+  {
+   "defect": "R67-D10",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Communization (Troploin)",
+   "change": "Description and description source added; quotation source added; author line changed from “Gilles Dauvé & Karl Nesic” to “Gilles Dauvé”.",
+   "rationale": "The text read names Dauvé alone as author. Troploin remains named in the description.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/gilles-dauve-communisation"
+   ]
+  },
+  {
+   "defect": "R67-D11",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Council Communism (Organizational Dualism)",
+   "change": "Description and description source added (Gorter, 1921; the quotation source from R64 is unchanged).",
+   "rationale": "C4.",
+   "sources": [
+    "https://www.marxists.org/archive/gorter/1921/class-struggle.htm"
+   ]
+  },
+  {
+   "defect": "R67-D12",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Council Communism (Organizational Unitarism)",
+   "change": "Description and description source added (Pannekoek, 1936; the quotation source from R64 is unchanged).",
+   "rationale": "C4.",
+   "sources": [
+    "https://www.marxists.org/archive/pannekoe/1936/party-class.htm"
+   ]
+  },
+  {
+   "defect": "R67-D13",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: De Leonism",
+   "change": "Description source added for the description already on the card (De Leon, Socialist Reconstruction of Society, 1905); the page was located by search this round, the passage was not re-read.",
+   "rationale": "C4. The earlier quotation source line had named this address only in its citation text.",
+   "sources": [
+    "https://www.marxists.org/archive/deleon/works/1905/050710.htm",
+    "https://www.marxists.org/archive/deleon/pdf/1896/RefRev.pdf"
+   ]
+  },
+  {
+   "defect": "R67-D14",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Gastevism",
+   "change": "Description source added for the description already on the card (Gastev, How to Work).",
+   "rationale": "C4.",
+   "sources": [
+    "https://therussianreader.com/2018/05/01/alexei-gastev-how-to-work/"
+   ]
+  },
+  {
+   "defect": "R67-D15",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Workers’ Oppositionism",
+   "change": "Description source added for the description already on the card (Kollontai, The Workers’ Opposition, ch. 2).",
+   "rationale": "C4.",
+   "sources": [
+    "https://www.marxists.org/archive/kollonta/1921/workers-opposition/ch02.htm"
+   ]
+  },
+  {
+   "defect": "R67-D16",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Communist Futurism",
+   "change": "Description source added for the description already on the card. Quotation completed to the whole sentence (“…on the streets, in the trams, factories, workshops, and in the workers' homes.”) and its source changed to Wikiquote’s record of the 1987 translation; the ANU page carries only the first sentence.",
+   "rationale": "The card’s sentence was cut off after “everywhere.”",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vladimir_Mayakovsky",
+    "https://en.wikiquote.org/wiki/Vladimir_Mayakovsky"
+   ]
+  },
+  {
+   "defect": "R67-D17",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Italian Left-Communism (Battaglia)",
+   "change": "Description and description source added; quotation source added for the Damen sentence already on the card.",
+   "rationale": "The sentence was found in two parts on marxists.org.",
+   "sources": [
+    "https://www.marxists.org/archive/damen/1951/centralised.htm"
+   ]
+  },
+  {
+   "defect": "R67-D18",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Italian Left-Communism (Programma)",
+   "change": "Description and description source added. Quotation replaced: “Communists have no codified constitutions to propose…” -> “The class Party is the indispensable organ for the proletarian revolutionary struggle.” (Bordiga, Characteristic Theses of the Party, 1951, I.4). Quotation source added.",
+   "rationale": "The old line was not found in any Bordiga text seen; the replacement was found on marxists.org.",
+   "sources": [
+    "https://www.marxists.org/archive/bordiga/works/1951/class-party.htm",
+    "https://www.marxists.org/archive/bordiga/works/1951/charthes.htm"
+   ]
+  },
+  {
+   "defect": "R67-D19",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Libertarian Marxism",
+   "change": "Description and description source added. Quotation wording corrected to the source’s: “The Revolution of our time will be made from the bottom up—or it will not be made at all.” Quotation source added.",
+   "rationale": "Capitalisation and the dash follow the Anarchist Library copy.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/daniel-guerin-for-a-libertarian-communism"
+   ]
+  },
+  {
+   "defect": "R67-D20",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Mao-Spontex",
+   "change": "Description and description source added (Wikipedia, tertiary); quotation source added for the slogan “Servir le peuple.” (Mao, Serve the People, 1944), flagged as a slogan, not a quotation.",
+   "rationale": "C4. No scholarly source for the movement was opened; the Wikipedia entries cite Bourg (2007) and Fields (1984).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mao-spontex",
+    "https://www.marxists.org/reference/archive/mao/selected-works/volume-3/mswv3_19.htm"
+   ]
+  },
+  {
+   "defect": "R67-D21",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Post-Autonomism",
+   "change": "Description and description source added; author line changed from “Antonio Negri” to “Michael Hardt and Antonio Negri”; quotation source added, saying plainly that the wording could not be found in Multitude and is probably a paraphrase.",
+   "rationale": "The nearest verified wording is “singularities that act in common” (Multitude, p. 105, as quoted by a Rosa Luxemburg Foundation policy paper). The book is by both authors.",
+   "sources": [
+    "https://core.ac.uk/download/71736715.pdf"
+   ]
+  },
+  {
+   "defect": "R67-D22",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Situationism",
+   "change": "Description and description source added; author line changed from “Guy-Ernest Debord 🚬” to “Guy Debord”; quotation source added (the 1963 letter reporting the 1953 graffito).",
+   "rationale": "The emoji is not part of any name (it was an open S3 item); “Never work.” is a graffito recorded in a letter, and the source says so.",
+   "sources": [
+    "https://www.marxists.org/reference/archive/debord/society.htm",
+    "https://www.marxists.org/reference/archive/debord/1963/never-work.htm"
+   ]
+  },
+  {
+   "defect": "R67-D23",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Spartacism (Luxemburgism)",
+   "change": "Description and description source added; quotation source added for the sentence already on the card.",
+   "rationale": "The sentence was found on marxists.org (The Russian Revolution, ch. 6).",
+   "sources": [
+    "https://www.marxists.org/archive/luxemburg/1918/russian-revolution/ch06.htm"
+   ]
+  },
+  {
+   "defect": "R67-D24",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Surrealism",
+   "change": "Description and description source added. Quotation wording changed from “…or it will not be at all.” to “Beauty will be CONVULSIVE or will not be at all.” Quotation source added (Nadja, final sentence; English wording secondary).",
+   "rationale": "The wording follows the English translation as printed in secondary sources; the printed translation was not opened.",
+   "sources": [
+    "https://www.marxists.org/francais/trotsky/oeuvres/1938/07/lt19380725c.htm",
+    "https://en.wikipedia.org/wiki/Nadja_(novel)"
+   ]
+  },
+  {
+   "defect": "R67-D25",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Vperedism",
+   "change": "Description and description source added; quotation source added, saying plainly that the wording could not be located in any Bogdanov text seen and may be a paraphrase.",
+   "rationale": "C4: listed UNVERIFIED rather than filled in.",
+   "sources": [
+    "https://Monoskop.org/images/4/40/Scherrer_Jutta_1989_The_Cultural_Hegemony_of_the_Proletariat_The_Origins_of_Bogdanovs_Vision_of_Proletarian_Culture.pdf",
+    "https://philarchive.org/archive/GENAAT-2v1"
+   ]
+  }
+ ],
+ "unverified": [
+  "Post-Autonomism: the card’s sentence (“The multitude is not a unity but a plurality of singularities acting in common.”) was not found in Multitude and is probably a paraphrase; kept and flagged. The nearest verified wording is “singularities that act in common” (p. 105, from a secondary quotation).",
+  "Vperedism: the card’s sentence about the revolution as a cultural and moral event was not found in any Bogdanov text seen; kept and flagged.",
+  "Mao-Spontex: the quotation is the slogan “Servir le peuple.”, the French form of the title of Mao’s 1944 speech; no French edition was opened.",
+  "Surrealism: the English wording of the last sentence of Nadja is taken from secondary sources; translator and edition unknown.",
+  "Communist Futurism: the full sentence and its translation credit come from Wikiquote; Anikst et al., Soviet Commercial Design of the Twenties (1987), p. 15, was not opened.",
+  "Communization (Chuang): page 9, the interview and the December 2021 / March 2022 dates come from a small-model extraction of the PDF; whether Chuang uses the label “communization” was not checked.",
+  "Communization (Tiqqun): thesis 1 comes from the Rhizome fragments; the Semiotext(e) wording was not compared.",
+  "Acid Communism: the quotation was read on an online reproduction; the printed book was not opened.",
+  "Invisible Committee: no translator is named in the portion read; the statements about communes and sabotage rest on secondary accounts.",
+  "Camattism: the later positions (party, proletariat) and the term Gemeinwesen are from memory; the formal-to-real-domination account is from Wikipedia.",
+  "Italian Left: the 1952 date of the break with Bordiga and the terms “invariant” and “organic centralism” are standard background, not re-read.",
+  "Council Communism, De Leonism, Gastevism, Workers’ Oppositionism: the descriptions were not re-checked against their sources this round (the quotations were verified in earlier rounds).",
+  "Surrealism: the dates of Breton’s membership of the Communist Party (late 1920s to the 1930s) are standard background, not re-read; the 1938 manifesto’s authorship and aims were checked on marxists.org and in Partisan Review (1995).",
+  "Situationism: the dates 1957 and 1972 and the practices of dérive and détournement are standard background, not re-read.",
+  "Spartacism: the phrase “unlimited democracy” was seen in a Goodreads extract, not on the marxists.org page; the League’s history was not re-read.",
+  "Autonomism: the account of operaismo is background (Steve Wright, Storming Heaven), not opened.",
+  "Libertarian Marxism, Troploin, Endnotes, Théorie Communiste, Programma, Battaglia, Camattism, Fisher: the descriptions were checked only in the extracts named in each source note."
+ ],
+ "decisions": {
+  "Dialectical Prometheanism and Immortalist Communism": "Both cards stay as they are. They are your own constructs, and a Drive search found no text of yours for them, so a description by me would be invention (rule 4). To finish them I need your own text for each (a paragraph, a document or a published statement) to describe from and cite.",
+  "Authors": "Debord: “Guy-Ernest Debord 🚬” -> “Guy Debord” (an open S3 item, fixed here only because the card was being rewritten). Troploin: “Gilles Dauvé & Karl Nesic” -> “Gilles Dauvé” (the text read names Dauvé alone). Post-Autonomism: “Antonio Negri” -> “Michael Hardt and Antonio Negri” (Multitude is by both). Say if you want any reverted.",
+  "Unmatched quotations": "Post-Autonomism and Vperedism keep sentences I could not find; Mao-Spontex has a slogan. The alternative is to replace them with verified sentences if you can supply a page or prefer a different quotation."
+ },
+ "openAfterDraft": {
+  "C4": "155 of 197 cards still lack a description, a quotation or a source for one of them (strict C4), including the 2 deferred cards in this family. Families still to do are listed under scope.",
+  "S1_suspects": [
+   "Nilssonianism: quotation not located in Nilsson's Anarcho-Fascism: Nature Reborn; the 'Aggressively' route answer not yet checked against the book (card left unchanged at the user's direction; a page reference or quotation from the user would settle it)"
+  ],
+  "S2": [
+   "Social Autocracy / Social Authoritarianism: name not established (to examine)",
+   "q_deuxCentQuaranteSixFromages is a false binary (Dirigism vs Paternalistic conservatism)",
+   "q_conservativeInsurance: loaded wording and a weak distinction for Cameralism (A4, B3)"
+  ],
+  "S3": [
+   "Political Futurism author given as 'Emilio Angelo Carlo Marinetti' while Fascist Futurism has 'Filippo Tommaso Marinetti'",
+   "'determinate' typo in q_utopianSchool",
+   "Ledesmaism alias unverified",
+   "Ba'athism 1947 vs 1963 tension",
+   "No Back button on Results and About views",
+   "q_proHeartland is worded in the first person ('Should we…')",
+   "Noocracy source link uses http instead of https",
+   "Posadism quotation is shown with a visible 'not confirmed' note until a primary text is found"
+  ],
+  "S4": [
+   "Joke internal ids (q_deuxCentQuaranteSixFromages, q_zeBugz, q_raceLarp, q_naziLarp, q_stalinCope)",
+   "Stale answerIconOverrides keys (not audited)",
+   "Orphaned assets from removed cards (Mesoconservatism flag and thumbnails; earlier: Avaritionism, Combatocracy, Left Marxism-Leninism)"
+  ]
+ },
+ "scoreboard": {
+  "S1": 1,
+  "S2": 4,
+  "S3": 8,
+  "S4": 3,
+  "note": "S1 = Nilssonianism (unverified, left at the user's direction); S2 = C4 (progress above), Social Autocracy name, q_deuxCentQuaranteSixFromages, q_conservativeInsurance; S3 = the eight above (the Debord emoji item is fixed in this draft); S4 as before. Clean-audit count: 0."
+ }
+}
