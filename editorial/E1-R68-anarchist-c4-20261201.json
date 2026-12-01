@@ -1,0 +1,394 @@
+{
+ "id": "E1-R68-anarchist-c4-20261201",
+ "edition": "U1.130",
+ "status": "draft, awaiting the user's review; not published",
+ "publishedDraftCommit": null,
+ "date": "2026-12-01",
+ "baseline": {
+  "publishedEdition": "U1.129",
+  "headCommit": "73df4e9"
+ },
+ "rubricNote": "C4 (approved by the user, exact wording): C4: Every result card carries a handcrafted description and a quotation from an adherent, primary text or leading scholar, each with a checked source; anything that cannot be verified is listed UNVERIFIED rather than filled in. B5 is applied as amended in R62; the re-pasted prompt shows the original B5 wording. The clean-audit count stays 0.",
+ "scope": "By family, one draft per round (the user's choice). This round: Anarchist, 26 cards, all completed. Families still to do: National-authoritarian (28), Liberal, conservative & corporatist (30), Other pro-property (25), Socialist (21), Sovereigntist (16), Other anti-property (4), Fictional regimes (3); plus the two Left communist cards that need the user's own text.",
+ "audit": {
+  "liveCheck": "Live site read in the built-in browser on 2026-12-01: data/quiz-data.json version U1.129 with the expected counts, index.html pins ?v=U1.129 for data, CSS and script, 42 cards with a description source; the Situationism card renders its description, description source, quotation (“Never work.”, Guy Debord) and quotation source with no console errors and no horizontal overflow. This closes the live check that R67 could not make.",
+  "routeTrace": "Draft U1.130: all 197 routes walked through the real quiz page by clicking each answer label in headless Chrome; every one ended on the expected result (197/197, no console or page errors). Graph and layout are unchanged from U1.129.",
+  "gaps": "Cards with description, description source, quotation and quotation source: 68 of 197 after this draft (42 before); all 26 Anarchist cards gained them. Cards with a description field: 92 -> 112. Cards with a description source: 42 -> 68. Cards with a quotation source: 120 -> 137. Real quotations still without a source: 75 -> 58. Cards showing an editorial description in the quotation slot: 37 -> 36.",
+  "newDefects": [
+   "S2 (C1, C2): five Anarchist quotations could not be traced to a primary source or did not speak for the tendency (Anarcho-communism, Anarcho-distributism, Anarcho-syndicalism, Geoanarchism, Synthesis Anarchism); fixed in this draft.",
+   "S2 (C2): three quotations were misquoted (Anarcho-collectivism: unmarked omission; Sorelianism: cut mid-sentence; Anarcho-capitalism: punctuation); fixed in this draft.",
+   "S3 (E1): the R67 record gives the quotation-source counts as 103 -> 119 and the unsourced quotations as 92 -> 76; these were counted before the Mao-Spontex source was added in the same draft. The published U1.129 figures are 120 and 75. Logged; not corrected, since S2 items remain open."
+  ],
+  "method": "Every quotation and every description claim was checked in the built-in browser by loading the cited page and searching its text for the exact wording (JavaScript text search), not by summaries. Search engines were used only to find pages.",
+  "accessibility": "axe-core 4 (WCAG 2.0/2.1 A and AA) on the National anarchism, Synthesis Anarchism, Anarcho-communism and Geoanarchism result cards with every source disclosure open, at 1366 and 360 px: no violations. All 26 Anarchist cards at 360, 768 and 1366 px: no horizontal overflow, no console errors, description, description source, quotation (as a blockquote) and quotation source present, all source links open in a new tab with rel noopener noreferrer.",
+  "tests": "15 test files, 71 tests, all pass (new: tests/r68-anarchist-c4.test.mjs).",
+  "limits": "Rendering checks ran in headless Google Chrome (Playwright) against the private preview bundle. Ingentaconnect’s page for Macklin (2005) is behind a bot check, so its abstract was read on a reproduction and matched against the publisher listings shown by the search engine."
+ },
+ "changes": [
+  {
+   "defect": "R68-D01",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Edition",
+   "change": "Edition U1.130. The version pins in index.html and ideosorter.js and the edition checks in the older tests move from U1.129 to U1.130; the R66 and R67 tests’ scope checks now allow description sources in the Anarchist family and count 36 editorial-description cards. No code, style, graph or layout change.",
+   "rationale": "A data change needs a new edition so browsers refetch.",
+   "sources": [
+    "git diff main..draft/e1-r68"
+   ]
+  },
+  {
+   "defect": "R68-D02",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Agorism",
+   "change": "Description and description source added (Konkin, New Libertarian Manifesto). Quotation and its source unchanged; the sentence was re-checked on the page.",
+   "rationale": "C4.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/samuel-edward-konkin-iii-new-libertarian-manifesto",
+    "https://theanarchistlibrary.org/library/samuel-edward-konkin-iii-new-libertarian-manifesto#toc8"
+   ]
+  },
+  {
+   "defect": "R68-D03",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Anarchism Without Adjectives",
+   "change": "Description and description source added (Avrich, An American Anarchist, ch. 6); quotation source added for the Malatesta sentence already on the card (note to Adamas, Pensiero e Volontà, 1 August 1924).",
+   "rationale": "The sentence was found word for word; Avrich is the leading scholarly account of the formula’s origin.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/paul-avrich-an-american-anarchist",
+    "https://theanarchistlibrary.org/library/errico-malatesta-note-to-the-article-individualism-and-anarchism-by-adamas"
+   ]
+  },
+  {
+   "defect": "R68-D04",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Anarcho-Monarchism",
+   "change": "Description source added for the description already on the card (Tolkien’s letter 52 as quoted by Philip Irving Mitchell), with a note that the voluntary-crown model is this sorter’s reading.",
+   "rationale": "C4. The letter was checked on the page; the printed Letters were not opened.",
+   "sources": [
+    "https://www.dbu.edu/mitchell/tolkien-medieval-tradition-resources/lor4.html"
+   ]
+  },
+  {
+   "defect": "R68-D05",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Anarcho-Nihilism",
+   "change": "Description and description source added; quotation source added for the Serafinski passage already on the card (Blessed is the Flame, 2016).",
+   "rationale": "The passage was found word for word.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/serafinski-blessed-is-the-flame"
+   ]
+  },
+  {
+   "defect": "R68-D06",
+   "severity": "S2",
+   "criterion": "C2, C4",
+   "node": "Result card: Anarcho-capitalism",
+   "change": "Description and description source added (Rothbard, Society without a State, 1974/75). Quotation source added (Rothbard, The Case for Radical Idealism, Mises Daily) and punctuation corrected to the source: “…and then says, “Limit yourself”; it is he who…”.",
+   "rationale": "The card had no source; the sentence was found on mises.org with different punctuation.",
+   "sources": [
+    "https://mises.org/mises-daily/society-without-state",
+    "https://mises.org/mises-daily/case-radical-idealism"
+   ]
+  },
+  {
+   "defect": "R68-D07",
+   "severity": "S2",
+   "criterion": "C2, C4",
+   "node": "Result card: Anarcho-collectivism",
+   "change": "Description and description source added (Jeff Stein, The Collectivist Tradition, 1992). Quotation corrected to the source with the omission marked (“In antiquity … slaves were, in all honesty, called slaves. In the Middle Ages, they took the name of serfs: nowadays they are called wage earners.”) and its source added (Bakunin, Federalism, Socialism, Anti-Theologism, 1867).",
+   "rationale": "The card dropped a clause without marking it and changed the punctuation.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/jeff-stein-the-collectivist-tradition",
+    "https://theanarchistlibrary.org/library/michail-bakunin-federalism-socialism-anti-theologism"
+   ]
+  },
+  {
+   "defect": "R68-D08",
+   "severity": "S2",
+   "criterion": "C2, C4",
+   "node": "Result card: Anarcho-communism",
+   "change": "Description and description source added. Quotation replaced: Kropotkin, Law and Authority (“The law has no claim to human respect…”) -> Kropotkin, The Conquest of Bread, ch. 1 (“All things are for all men, since all men have need of them…”). Quotation source added.",
+   "rationale": "The old wording was traced only to Wikiquote; the 1886 English text of Law and Authority reads differently. The replacement, found word for word, states the tendency’s core (distribution by need).",
+   "sources": [
+    "https://theanarchistlibrary.org/library/petr-kropotkin-the-conquest-of-bread"
+   ]
+  },
+  {
+   "defect": "R68-D09",
+   "severity": "S2",
+   "criterion": "C1, C4",
+   "node": "Result card: Anarcho-distributism",
+   "change": "Description and description source added (Catholic Worker Aims and Means; Christoyannopoulos, Christian Anarchism). Quotation replaced: Chesterton’s “One sees great things from the valley…” -> Dorothy Day, “Distributism Is Not Dead” (1956): “We feel that there are ways of combating the servile state, and working towards a restoration of property.” Author changed to Dorothy Day.",
+   "rationale": "The Chesterton line comes from a Father Brown story and says nothing about distributism or anarchism; Day co-founded the Catholic Worker, the movement’s main historical example.",
+   "sources": [
+    "https://catholicworker.org/aims-and-means/",
+    "https://catholicworker.org/244-html/"
+   ]
+  },
+  {
+   "defect": "R68-D10",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Anarcho-primitivism",
+   "change": "Description and description source added; quotation source added for the Zerzan sentence already on the card (“Agriculture”).",
+   "rationale": "The sentence was found word for word; the essay’s date is not on the page (flagged).",
+   "sources": [
+    "https://theanarchistlibrary.org/library/john-zerzan-agriculture"
+   ]
+  },
+  {
+   "defect": "R68-D11",
+   "severity": "S2",
+   "criterion": "C1, C2, C4",
+   "node": "Result card: Anarcho-syndicalism",
+   "change": "Description and description source added. Quotation replaced: Haywood’s “I’ve never read Marx’s Capital, but I’ve got the marks of capital all over my body.” -> Rudolf Rocker, Anarcho-Syndicalism: Theory and Practice (1938): “Anarcho-Syndicalists are convinced that a Socialist economic order cannot be created by the decrees and statutes of a government…”. Author changed to Rudolf Rocker.",
+   "rationale": "Tobias Higbie (2019) calls Haywood’s line “a saying attributed to” him and gives other wording; no primary source was found, and Haywood was an IWW leader rather than a theorist of anarcho-syndicalism. Rocker’s book is the tendency’s classic statement.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/rudolf-rocker-anarchosyndicalism"
+   ]
+  },
+  {
+   "defect": "R68-D12",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Anti-Civilization",
+   "change": "Description and description source added; quotation source added for the Landstreicher sentence already on the card (A Critique, Not a Program, 2007).",
+   "rationale": "The sentence was found word for word.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/wolfi-landstreicher-a-critique-not-a-program-for-a-non-primitivist-anti-civilization-critique"
+   ]
+  },
+  {
+   "defect": "R68-D13",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Especifismo",
+   "change": "Description and description source added (Felipe Corrêa, 2009); quotation source added for the FAU passage already on the card (Popular Power, English translation 2024).",
+   "rationale": "The passage was found word for word; the date of the Spanish original is not on the page (flagged).",
+   "sources": [
+    "https://theanarchistlibrary.org/library/felipe-correa-especifismo-and-synthesis-synthesism",
+    "https://theanarchistlibrary.org/library/federacion-anarquista-uruguaya-popular-power-people-s-ability-to-organise-their-own-society"
+   ]
+  },
+  {
+   "defect": "R68-D14",
+   "severity": "S2",
+   "criterion": "C2, C4",
+   "node": "Result card: Geoanarchism",
+   "change": "Description and description source added. Quotation replaced: “As no man made the land, so no man can claim a right of ownership in the land.” (attributed to Henry George) -> Fred Foldvary, “Geoanarchism” (2001): “The land rent due to nature ideally should belong to all humanity in equal shares.” Author changed to Fred Foldvary.",
+   "rationale": "The George line was found only on quotation websites. Foldvary’s essay is a statement of geoanarchism by an adherent and was read on the page.",
+   "sources": [
+    "https://cooperative-individualism.org/foldvary-fred_geoanarchism-2001.htm"
+   ]
+  },
+  {
+   "defect": "R68-D15",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Illegalism",
+   "change": "Description and description source added (Carl Tobias Frayne, 2022; Richard Parry, 1987); quotation source added for Bonnot’s lines (Parry, The Bonnot Gang); a stray leading space removed.",
+   "rationale": "The passage was found word for word in Parry’s English; the French original was not checked (flagged).",
+   "sources": [
+    "https://theanarchistlibrary.org/library/carl-tobias-frayne-individualist-anarchism-in-france-and-its-legacy",
+    "https://theanarchistlibrary.org/library/richard-parry-the-bonnot-gang-the-story-of-the-french-illegalists"
+   ]
+  },
+  {
+   "defect": "R68-D16",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Individualist Anarchism",
+   "change": "Description and description source added (Frayne, Individualist Anarchism in France and its Legacy, 2022). Quotation and its source (Wilde, R65) unchanged.",
+   "rationale": "C4.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/carl-tobias-frayne-individualist-anarchism-in-france-and-its-legacy",
+    "https://marxists.org/reference/archive/wilde-oscar/soul-man/"
+   ]
+  },
+  {
+   "defect": "R68-D17",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Insurrectionary Anarchism",
+   "change": "Description and description source added (Bonanno, The Insurrectional Project, 1998); quotation source added for the sentence already on the card (Bonanno, Armed Joy, 1977).",
+   "rationale": "The sentence was found word for word.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/alfredo-m-bonanno-the-insurrectional-project",
+    "https://theanarchistlibrary.org/library/alfredo-m-bonanno-armed-joy"
+   ]
+  },
+  {
+   "defect": "R68-D18",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Market anarchism (Carson)",
+   "change": "Description source added for the description already on the card (Carson, Studies in Mutualist Political Economy, 2007). Quotation and its source unchanged; the sentence was re-checked on c4ss.org.",
+   "rationale": "C4; one phrase of the description is flagged as not re-checked.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/kevin-carson-studies-in-mutualist-political-economy",
+    "https://c4ss.org/content/10498"
+   ]
+  },
+  {
+   "defect": "R68-D19",
+   "severity": "S2",
+   "criterion": "C1, C4",
+   "node": "Result card: National anarchism (Southgate, 2009)",
+   "change": "The editorial description that filled the quotation slot is replaced by a quotation from Troy Southgate (interview with Brett Stevens, 13 January 2009): “As far as we are concerned, a nation is constituted by blood, not wholly by territory and certainly not by a governmental administration (state).” The description is rewritten to carry the origin in the National Revolutionary Faction and Graham Macklin’s scholarly assessment, which the quotation slot previously held. Description source added.",
+   "rationale": "C4 requires a quotation, not editorial text, in the quotation slot. The scholarly characterisation moves into the description so that it stays on the card.",
+   "sources": [
+    "https://www.thetedkarchive.com/library/graham-d-macklin-co-opting-the-counter-culture",
+    "https://www.amerika.org/politics/interview-with-national-anarchist-writer-troy-southgate/"
+   ]
+  },
+  {
+   "defect": "R68-D20",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Platformism",
+   "change": "Description and description source added (Organisational Platform of the Libertarian Communists, 1926). Quotation and its source (Makhno, R65) unchanged.",
+   "rationale": "C4.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/dielo-truda-workers-cause-organisational-platform-of-the-libertarian-communists",
+    "https://theanarchistlibrary.org/library/nestor-makhno-the-abc-of-the-revolutionary-anarchist"
+   ]
+  },
+  {
+   "defect": "R68-D21",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Post-Civilization",
+   "change": "Description and description source added; quotation source added for the passage already on the card (Strangers in a Tangled Wilderness, Post-Civ!, 2008).",
+   "rationale": "The passage was found word for word.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/strangers-in-a-tangled-wilderness-post-civ-a-brief-philosophical-and-political-introduction-to"
+   ]
+  },
+  {
+   "defect": "R68-D22",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Post-Left Anarchism",
+   "change": "Description and description source added (Jason McQuinn; Bob Black); quotation source added for “No one should ever work.” (opening sentence of The Abolition of Work).",
+   "rationale": "The sentence was found word for word.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/jason-mcquinn-post-left-anarchy-leaving-the-left-behind",
+    "https://theanarchistlibrary.org/library/bob-black-the-abolition-of-work"
+   ]
+  },
+  {
+   "defect": "R68-D23",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Proudhonian Mutualism",
+   "change": "Description source added for the description already on the card (Proudhon, General Idea of the Revolution, 1851, sixth study). Quotation and its source unchanged; the sentence was re-checked on the page.",
+   "rationale": "Each claim of the description was found in the 1923 translation.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/pierre-joseph-proudhon-the-general-idea-of-the-revolution-in-the-19th-century",
+    "https://mondopolitico.com/library/pjproudhon/whatisproperty/firstmemoir.c5.htm"
+   ]
+  },
+  {
+   "defect": "R68-D24",
+   "severity": "S2",
+   "criterion": "C2, C4",
+   "node": "Result card: Sorelianism",
+   "change": "Description and description source added. Quotation completed: the card stopped at “his science.”; it now ends “…although he knows that the future will look upon it as antiquated.” Quotation source added (Sorel, Reflections on Violence, trans. T. E. Hulme, 1915, pp. 166–167).",
+   "rationale": "The cut removed the clause that gives the sentence its sense.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Page:Georges_Sorel,_Reflections_On_Violence_(1915).djvu/151",
+    "https://en.wikisource.org/wiki/Page:Georges_Sorel,_Reflections_On_Violence_(1915).djvu/181"
+   ]
+  },
+  {
+   "defect": "R68-D25",
+   "severity": "S2",
+   "criterion": "C1, C4",
+   "node": "Result card: Synthesis Anarchism",
+   "change": "Description and description source added. Quotation replaced: Malatesta’s “I think the question is not about communists and individualists…” -> Sébastien Faure, The Anarchist Synthesis: “These three elements — anarcho-syndicalist, libertarian communist and anarchist individualist (S.C.I.) — are made to combine…”. Author changed to Sébastien Faure.",
+   "rationale": "Malatesta’s sentence is genuine, but in context it argues that so-called anarchist individualism is a disguise of authoritarianism, which runs against the synthesis of currents; Faure’s text is the founding statement.",
+   "sources": [
+    "https://theanarchistlibrary.org/library/sebastien-faure-the-anarchist-synthesis"
+   ]
+  },
+  {
+   "defect": "R68-D26",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Tuckerite Mutualism",
+   "change": "Description source added for the description already on the card (Tucker, Solutions of the Labor Problem, 1891). Quotation and its source unchanged; the sentence was re-checked on the page.",
+   "rationale": "C4; the 1888–90 part of the description’s date range is flagged as not re-read.",
+   "sources": [
+    "https://fair-use.org/benjamin-tucker/instead-of-a-book/solutions-of-the-labor-problem"
+   ]
+  },
+  {
+   "defect": "R68-D27",
+   "severity": "S2",
+   "criterion": "C4",
+   "node": "Result card: Voluntaryism",
+   "change": "Description source added for the description already on the card (Watner, 2015). Quotation and its source unchanged; the sentence was re-checked on the page.",
+   "rationale": "C4.",
+   "sources": [
+    "https://voluntaryist.com/introduction-non-voting-series-november-2015/"
+   ]
+  }
+ ],
+ "unverified": [
+  "Anarcho-primitivism: “Agriculture” is undated on the page; its appearance in Elements of Refusal was seen in a search listing, not checked.",
+  "Especifismo: the date of the Spanish original of the FAU’s “Popular Power” is not on the page.",
+  "Illegalism: Bonnot’s lines are quoted in Richard Parry’s English; the French original was not checked.",
+  "Market anarchism (Carson): the description’s phrase “possession based on use” was not re-checked.",
+  "Post-Left Anarchism: McQuinn’s essay is undated on the page.",
+  "Tuckerite Mutualism: only the 1891 text was re-read; the 1888–90 part of the description’s date range was not.",
+  "National anarchism: only the abstract of Macklin (2005) was read; the full article was not.",
+  "Anarcho-Monarchism: Tolkien’s letter was read as quoted on Philip Irving Mitchell’s page, not in the printed Letters.",
+  "Anarcho-capitalism: the page for “The Case for Radical Idealism” does not say where the essay first appeared.",
+  "Synthesis Anarchism: The Anarchist Library dates Faure’s text 1927; Corrêa gives 1928.",
+  "Sorelianism: the Wikisource page used for the description is proofread but not validated (the page with the quotation is validated).",
+  "Anarcho-distributism: the label is rare; the one text found using it (Nicholas Evans, 2019) is not scholarship."
+ ],
+ "decisions": {
+  "Replaced quotations": "Five quotations are replaced (Anarcho-communism, Anarcho-distributism, Anarcho-syndicalism, Geoanarchism, Synthesis Anarchism) and the National anarchism quotation slot now holds Southgate’s words instead of editorial text. Four authors change accordingly (Day, Rocker, Foldvary, Faure; Southgate replaces “Editorial description”).",
+  "National anarchism quotation": "I chose Southgate’s sentence on the nation as a matter of blood rather than of state because it states the doctrine’s defining distinction in his own words. An alternative from the same interview is “Communities begin with the individual and then extend to the family, the tribe and, ultimately, the nation.”",
+  "Dialectical Prometheanism and Immortalist Communism": "Both cards stay as they are. They are your own constructs, and a Drive search found no text of yours for them, so a description by me would be invention (rule 4). To finish them I need your own text for each (a paragraph, a document or a published statement) to describe from and cite."
+ },
+ "openAfterDraft": {
+  "C4": "129 of 197 cards still lack a description, a quotation or a source for one of them (strict C4), including the 2 deferred Left communist cards. Families still to do are listed under scope.",
+  "S1_suspects": [
+   "Nilssonianism: quotation not located in Nilsson's Anarcho-Fascism: Nature Reborn; the 'Aggressively' route answer not yet checked against the book (card left unchanged at the user's direction; a page reference or quotation from the user would settle it)"
+  ],
+  "S2": [
+   "Social Autocracy / Social Authoritarianism: name not established (to examine)",
+   "q_deuxCentQuaranteSixFromages is a false binary (Dirigism vs Paternalistic conservatism)",
+   "q_conservativeInsurance: loaded wording and a weak distinction for Cameralism (A4, B3)"
+  ],
+  "S3": [
+   "Political Futurism author given as 'Emilio Angelo Carlo Marinetti' while Fascist Futurism has 'Filippo Tommaso Marinetti'",
+   "'determinate' typo in q_utopianSchool",
+   "Ledesmaism alias unverified",
+   "Ba'athism 1947 vs 1963 tension",
+   "No Back button on Results and About views",
+   "q_proHeartland is worded in the first person ('Should we…')",
+   "Noocracy source link uses http instead of https",
+   "Posadism quotation is shown with a visible 'not confirmed' note until a primary text is found",
+   "E1: R67 record counts of quotation sources (119) and unsourced quotations (76) should read 120 and 75"
+  ],
+  "S4": [
+   "Joke internal ids (q_deuxCentQuaranteSixFromages, q_zeBugz, q_raceLarp, q_naziLarp, q_stalinCope)",
+   "Stale answerIconOverrides keys (not audited)",
+   "Orphaned assets from removed cards (Mesoconservatism flag and thumbnails; earlier: Avaritionism, Combatocracy, Left Marxism-Leninism)"
+  ]
+ },
+ "scoreboard": {
+  "S1": 1,
+  "S2": 4,
+  "S3": 9,
+  "S4": 3,
+  "note": "S1 = Nilssonianism (unverified, left at the user's direction); S2 = C4 (progress above), Social Autocracy name, q_deuxCentQuaranteSixFromages, q_conservativeInsurance; S3 = the eight carried from R67 plus the R67 record counts; S4 as before. Clean-audit count: 0."
+ }
+}
