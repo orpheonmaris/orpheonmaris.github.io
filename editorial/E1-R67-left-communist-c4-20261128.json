@@ -1,8 +1,8 @@
 {
  "id": "E1-R67-left-communist-c4-20261128",
  "edition": "U1.129",
- "status": "draft, awaiting the user's review; not published",
- "publishedDraftCommit": null,
+ "status": "approved by the user on 2026-12-01 ('publish this draft', after review on the private test site); published as U1.129",
+ "publishedDraftCommit": "b36ce7b",
  "date": "2026-11-28",
  "baseline": {
   "publishedEdition": "U1.128",
@@ -358,5 +358,12 @@
   "S3": 8,
   "S4": 3,
   "note": "S1 = Nilssonianism (unverified, left at the user's direction); S2 = C4 (progress above), Social Autocracy name, q_deuxCentQuaranteSixFromages, q_conservativeInsurance; S3 = the eight above (the Debord emoji item is fixed in this draft); S4 as before. Clean-audit count: 0."
+ },
+ "publication": {
+  "approvedOn": "2026-12-01",
+  "mergedBy": "fast-forward of main from 374bbf6 to b36ce7b; no other change",
+  "pagesBuild": "pages build and deployment for b36ce7b completed with success (2026-12-01T20:25:52Z)",
+  "liveChecks": "None. The Pages build for the approved commit succeeded and 65 of 65 tests passed on main before the push.",
+  "notChecked": "The live data file, script pins and rendered result cards were not read after publication: the page-fetch tool's permission request went unanswered, and no browser was available. The same commit passed the 197/197 route walk, the card render checks at 360/768/1366 px and the axe checks on the private preview before publication."
  }
 }
