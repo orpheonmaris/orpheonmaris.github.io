@@ -12,7 +12,7 @@ const I=data.ideologies;
 const family=Object.entries(I).filter(([,v])=>v.family.startsWith('Vanguard')).map(([k])=>k);
 
 test('R66 edition and counts are unchanged apart from the version',()=>{
- assert.equal(data.version,'U1.129');
+ assert.equal(data.version,'U1.130');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[197,197,182]);
  assert.equal(family.length,18);
 });
@@ -79,7 +79,7 @@ test('C4: the description and its source are shown on the result card and are se
 });
 
 test('C4: scope of this round — the other families are untouched',()=>{
- const others=Object.entries(I).filter(([,v])=>!v.family.startsWith('Vanguard')&&!v.family.startsWith('Left communist'));
+ const others=Object.entries(I).filter(([,v])=>!v.family.startsWith('Vanguard')&&!v.family.startsWith('Left communist')&&v.family!=='Anarchist');
  assert.equal(others.filter(([,v])=>v.descriptionSource).length,0);
- assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,37);
+ assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,36);
 });

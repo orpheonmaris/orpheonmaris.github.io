@@ -1,0 +1,73 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {resolve,dirname} from 'node:path';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const data=JSON.parse(readFileSync(resolve(root,'data/quiz-data.json'),'utf8'));
+const js=readFileSync(resolve(root,'ideosorter.js'),'utf8');
+const html=readFileSync(resolve(root,'index.html'),'utf8');
+const I=data.ideologies;
+const FAM='Anarchist';
+const family=Object.entries(I).filter(([,v])=>v.family===FAM);
+
+test('R68: edition, pins and counts',()=>{
+ assert.equal(data.version,'U1.130');
+ assert.match(js,/assetVersion\s*=\s*"U1\.130"/);
+ assert.equal((html.match(/U1\.130/g)||[]).length,4);
+ assert.doesNotMatch(html,/U1\.129/);
+ assert.deepEqual(data.counts,{ideologies:197,questions:182,routes:197,shared:111,quarkOnly:12,leftOnly:40,curated:34});
+});
+
+test('R68: all 26 Anarchist cards carry description, description source, quotation and quotation source',()=>{
+ assert.equal(family.length,26);
+ for(const [n,c] of family){
+  assert.ok(c.description&&c.description.length>100,n+' description');
+  assert.ok(c.quote&&c.author,n+' quote/author');
+  assert.equal(c.quote,c.quote.trim(),n+' quote whitespace');
+  assert.notEqual(c.quoteKind,'description',n);
+  assert.notEqual(c.author,'Editorial description',n);
+  for(const key of ['descriptionSource','quoteSource']){
+   const s=c[key];
+   assert.ok(s&&s.label&&/^https:\/\//.test(s.url)&&s.citation&&s.citation.length>40,n+' '+key);
+   assert.doesNotMatch(s.url,/\s/,n);
+  }
+ }
+});
+
+test('R68: replaced quotations and authors',()=>{
+ const q=n=>I[n].quote, a=n=>I[n].author;
+ assert.match(q('Anarcho-communism'),/^All things are for all men, since all men have need of them/);
+ assert.equal(a('Anarcho-communism'),'Pyotr Alexeyevich Kropotkin');
+ assert.equal(a('Anarcho-distributism'),'Dorothy Day');
+ assert.equal(q('Anarcho-distributism'),'We feel that there are ways of combating the servile state, and working towards a restoration of property.');
+ assert.equal(a('Anarcho-syndicalism'),'Rudolf Rocker');
+ assert.match(q('Anarcho-syndicalism'),/^Anarcho-Syndicalists are convinced that a Socialist economic order cannot be created by the decrees and statutes of a government/);
+ assert.equal(a('Geoanarchism'),'Fred Foldvary');
+ assert.equal(q('Geoanarchism'),'The land rent due to nature ideally should belong to all humanity in equal shares.');
+ assert.equal(a('Synthesis Anarchism'),'Sébastien Faure');
+ assert.match(q('Synthesis Anarchism'),/anarcho-syndicalist, libertarian communist and anarchist individualist \(S\.C\.I\.\)/);
+ assert.equal(a('National anarchism (Southgate, 2009)'),'Troy Southgate');
+ assert.match(q('National anarchism (Southgate, 2009)'),/^As far as we are concerned, a nation is constituted by blood/);
+});
+
+test('R68: wording corrected to the sources',()=>{
+ const q=n=>I[n].quote;
+ assert.equal(q('Anarcho-capitalism'),'The man who puts all the guns and all the decision-making power into the hands of the central government and then says, “Limit yourself”; it is he who is truly the impractical utopian.');
+ assert.equal(q('Anarcho-collectivism'),'In antiquity … slaves were, in all honesty, called slaves. In the Middle Ages, they took the name of serfs: nowadays they are called wage earners.');
+ assert.match(q('Sorelianism'),/although he knows that the future will look upon it as antiquated\.$/);
+ assert.match(q('Illegalism'),/^I am not appreciated in this society\./);
+ assert.equal(q('Anarchism Without Adjectives').startsWith('In the anarchist milieu, communism, individualism, collectivism, mutualism'),true);
+});
+
+test('R68: unverified points are flagged on the card',()=>{
+ const flagged=n=>/UNVERIFIED/.test(JSON.stringify([I[n].quoteSource,I[n].descriptionSource]));
+ for(const n of ['Anarcho-primitivism','Especifismo','Illegalism','Market anarchism (Carson)','Post-Left Anarchism','Tuckerite Mutualism']) assert.ok(flagged(n),n);
+});
+
+test('R68: scope — description sources only in the three finished families',()=>{
+ const done=new Set(['Anarchist','Left communist & libertarian Marxist']);
+ const others=Object.entries(I).filter(([,v])=>!v.family.startsWith('Vanguard')&&!done.has(v.family));
+ assert.equal(others.filter(([,v])=>v.descriptionSource).length,0);
+ assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,36);
+});

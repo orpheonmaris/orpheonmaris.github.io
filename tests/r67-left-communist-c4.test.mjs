@@ -11,7 +11,7 @@ const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 const UNDONE=['Dialectical Prometheanism','Immortalist Communism'];
 
 test('R67: edition and counts',()=>{
- assert.equal(data.version,'U1.129');
+ assert.equal(data.version,'U1.130');
  assert.deepEqual(data.counts,{ideologies:197,questions:182,routes:197,shared:111,quarkOnly:12,leftOnly:40,curated:34});
  assert.equal(Object.keys(I).length,197);
 });
@@ -77,7 +77,7 @@ test('R67: no source links are repeated for different claims with the wrong labe
 });
 
 test('R67: scope — only the Vanguard and Left communist families have description sources',()=>{
- const others=Object.entries(I).filter(([,v])=>!v.family.startsWith('Vanguard')&&v.family!==FAM);
+ const others=Object.entries(I).filter(([,v])=>!v.family.startsWith('Vanguard')&&v.family!==FAM&&v.family!=='Anarchist');
  assert.equal(others.filter(([,v])=>v.descriptionSource).length,0);
- assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,37);
+ assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,36);
 });
