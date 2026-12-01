@@ -1,8 +1,8 @@
 {
  "id": "E1-R68-anarchist-c4-20261201",
  "edition": "U1.130",
- "status": "draft, awaiting the user's review; not published",
- "publishedDraftCommit": null,
+ "status": "approved by the user on 2026-12-01 ('publish this draft', after review on the private test site); published as U1.130",
+ "publishedDraftCommit": "2b0aa2d",
  "date": "2026-12-01",
  "baseline": {
   "publishedEdition": "U1.129",
@@ -390,5 +390,12 @@
   "S3": 9,
   "S4": 3,
   "note": "S1 = Nilssonianism (unverified, left at the user's direction); S2 = C4 (progress above), Social Autocracy name, q_deuxCentQuaranteSixFromages, q_conservativeInsurance; S3 = the eight carried from R67 plus the R67 record counts; S4 as before. Clean-audit count: 0."
+ },
+ "publication": {
+  "approvedOn": "2026-12-01",
+  "mergedBy": "fast-forward of main from 73df4e9 to 2b0aa2d; no other change",
+  "pagesBuild": "pages build and deployment for 2b0aa2d completed with success (2026-12-01T21:12:55Z)",
+  "liveChecks": "Read in the built-in browser after the build: the three published files (index.html, ideosorter.js, data/quiz-data.json) were fetched from ideology-sorter.com and their SHA-256 hashes equal the files in commit 2b0aa2d; the live version string in the data and all four version pins in index.html read U1.130; counts unchanged (197 ideologies, 182 questions, 197 routes). All 26 Anarchist result cards were reached by their routes on the live site at 360 px and 768 px (52 of 52 renders): each shows its description, description source, quotation as a blockquote, author and quotation source, with text equal to the live data, both source links opening in a new tab with noopener noreferrer, and no horizontal overflow. The six replaced or newly attributed quotations and authors (Anarcho-communism, Anarcho-distributism, Anarcho-syndicalism, Geoanarchism, Synthesis Anarchism, National anarchism) were read from the live data. A clean page load in a fresh tab produced no console messages. 71 of 71 tests passed on main before the push.",
+  "notChecked": "The 1366 px width and the axe accessibility run were not repeated on the live site (the shell cannot reach it); the same commit passed 1366 px card renders and axe on four cards on the private preview before publication. Mobile layouts were checked in same-origin frames at 360 px and 768 px, not on a physical device. One console error recorded during verification came from my own injected check script, not from the site, and did not recur in a fresh tab."
  }
 }
