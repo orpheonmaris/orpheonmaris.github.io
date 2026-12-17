@@ -1,0 +1,75 @@
+{
+ "id": "E1-R69-elected-branch-20261216",
+ "edition": "U1.131",
+ "status": "approved by the user in chat on 2026-12-16 ('Okay now make all of those changes in the live site'), after several rounds revising the branch plan in conversation; published directly as U1.131 without a private test-site draft, because the user ordered the live change",
+ "date": "2026-12-16",
+ "baseline": {
+  "publishedEdition": "U1.130",
+  "headCommit": "ffca890"
+ },
+ "trigger": "The user disliked the placement of Futarchy and many other results in the pro-state-intervention path under q_stateFunctions = Elected representatives.",
+ "scope": "The subtree under q_stateFunctions = Elected representatives (34 results). No other branch, card or result changes apart from one Jacobinism card clause.",
+ "changes": [
+  {
+   "defect": "R69-D01",
+   "node": "q_stateFunctions → Elected representatives",
+   "change": "Now leads to the new opening question q_abolish, “Should most welfare programmes and economic regulations be abolished?”, replacing q_domesticScope.",
+   "rationale": "User-approved plan. Social libertarianism, geolibertarianism and libertarian distributism must sit in the libertarian branch; the old public-programmes gate split them off."
+  },
+  {
+   "defect": "R69-D02",
+   "node": "Libertarian branch (q_abolish = Yes)",
+   "change": "Yes-for-result chain: q_rationalEgoism (Objectivism), q_geolibRent (Geolibertarianism), q_libDist (Libertarian distributism), new q_basicIncome “Should a universal basic income replace welfare programmes?” (Social libertarianism), q_bertWar (Neolibertarianism), q_bertTrad (Paleolibertarianism), q_minarchy (Minarchism / Right-libertarianism).",
+   "rationale": "User-approved plan; removes the artificial basis questions."
+  },
+  {
+   "defect": "R69-D03",
+   "node": "Conservative branch (q_abolish = No, q_trad = Yes)",
+   "change": "q_neoconWar (Neoconservatism); q_dist → q_distNeeds (Social distributism / Distributism); q_conNation, reusing the site's wording “Should national interests come before all other commitments?”, → q_identityLevel (National conservatism / Paleoconservatism); q_liberalPriority (Conservative Liberalism, or Traditional social norms → q_safetyNet); q_safetyNet Yes → Paternalistic conservatism, No → new q_hierarchy “Should inherited hierarchy have a place in public life?” (Classical / Liberal conservatism).",
+   "rationale": "User-approved plan. Conservatives no longer have to affirm an active state and then deny a safety net."
+  },
+  {
+   "defect": "R69-D04",
+   "node": "Reform branch (q_abolish = No, q_trad = No)",
+   "change": "New q_revolution “Should social reform be achieved through revolution?” (Jacobinism); q_creditDividend (Social Credit); q_lvt → q_geoWelf (Social georgism / Georgism); q_needs Yes → q_socCorp (Social corporatism) → new q_boardSeats “Should workers have seats on company boards?” (Social democracy / Social liberalism); q_needs No → new three-way q_investment “Who should direct major investment?” (State-owned companies → State capitalism; Private firms under national plans → Dirigism; Private firms and markets → q_regulation). q_regulation Yes → new q_rulesDiscretion “Should regulation follow fixed rules or official discretion?” (Fixed rules → Ordoliberalism; Official discretion → q_tripartite: Tripartite corporatism / Progressive liberalism); q_regulation No → q_nationalLiberalism, q_mobility, q_zeBugz, q_futarchy (Futarchy / Neoliberalism).",
+   "rationale": "User-approved plan. Futarchy is no longer the first question after the gate; Social liberalism no longer requires denying basic needs; Dirigism is decided by investment direction, Jacobinism by revolution."
+  },
+  {
+   "defect": "R69-D05",
+   "node": "Removed questions",
+   "change": "q_domesticScope, q_distributistMeans, q_geolibertarianBasis, q_soe, q_deuxCentQuaranteSixFromages, q_con, q_socialLibertarianBasis, q_organizedInterests, q_fairness, q_liberalJobs, q_hegemony, with their explanations. Question count stays 182; results 197, one route each.",
+   "rationale": "User-approved plan."
+  },
+  {
+   "defect": "R69-D06",
+   "node": "Result card: Jacobinism",
+   "change": "“the existing union question is a simplified route criterion” → “the sorter’s question on revolution is a simplified route criterion”. Nothing else in the card changed.",
+   "rationale": "The union question no longer exists, so the old clause would have been false. This wording was not separately shown to the user before publication; it is flagged for review."
+  },
+  {
+   "defect": "R69-D07",
+   "node": "data/tree-layout.json (pro)",
+   "change": "The 66 cells of the branch were re-placed by a search over free grid cells: every new edge is adjacent, no new diagonal crossings; recorded crossings 14 → 7; the one extended arrow (q_racism → q_total) is unchanged.",
+   "rationale": "buildTree draws arrows only between neighbouring cells."
+  },
+  {
+   "defect": "R69-D08",
+   "node": "Edition",
+   "change": "U1.130 → U1.131 in data, ideosorter.js and index.html; older tests' version pins updated; route assertions in r44, r58, r62, r64 and r65 that named removed questions now check the R69 routes; new tests/r69-elected-branch.test.mjs pins all 34 routes.",
+   "rationale": "A data change needs a new edition so browsers refetch."
+  }
+ ],
+ "audit": {
+  "routeTrace": "182 questions reached, 197 results, each reached once, no cycles",
+  "tests": "all 16 test files pass under node 22 (node --test tests/*.mjs)",
+  "browser": "headless Chrome: clicked through Futarchy, Social libertarianism, Jacobinism, Classical conservatism, Dirigism and Ordoliberalism to the correct cards; tree view rendered with no console errors"
+ },
+ "unverified": [
+  "The tree view's appearance was checked on one desktop-width screenshot only, not on mobile widths.",
+  "Explanations were not added for the seven new questions; whether any needs one is open."
+ ],
+ "openAfterPublication": [
+  "User review of the Jacobinism clause (R69-D06).",
+  "Whether any new question needs an explanation."
+ ]
+}

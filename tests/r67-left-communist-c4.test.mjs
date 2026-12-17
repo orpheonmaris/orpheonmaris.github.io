@@ -11,7 +11,7 @@ const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 const UNDONE=['Dialectical Prometheanism','Immortalist Communism'];
 
 test('R67: edition and counts',()=>{
- assert.equal(data.version,'U1.130');
+ assert.equal(data.version,'U1.131');
  assert.deepEqual(data.counts,{ideologies:197,questions:182,routes:197,shared:111,quarkOnly:12,leftOnly:40,curated:34});
  assert.equal(Object.keys(I).length,197);
 });

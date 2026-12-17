@@ -14,21 +14,19 @@ function dfs(id,path=[],active=new Set()){
 dfs(data.start);
 const answer=(name,id)=>paths.get(name)?.find(([q])=>q===id)?.[1];
 test('R44 graph has 197 endpoints and 182 reachable questions',()=>{
- assert.equal(data.version,'U1.130');assert.equal(paths.size,197);assert.equal(reached.size,182);
+ assert.equal(data.version,'U1.131');assert.equal(paths.size,197);assert.equal(reached.size,182);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
  assert.deepEqual([...reached].sort(),Object.keys(data.graph).sort());
  assert.equal(data.graph.q_statePriority,undefined);
 });
 test('all eight libertarian outcomes survive consistent public-programme answers',()=>{
- for(const n of ['Social libertarianism','Geolibertarianism','Libertarian distributism']){
-  assert.equal(answer(n,'q_stateFunctions'),'Elected representatives');assert.equal(answer(n,'q_domesticScope'),'Yes');
+ // R69: all eight libertarian outcomes now sit behind q_abolish=Yes (q_domesticScope and its basis questions were removed)
+ for(const n of ['Social libertarianism','Geolibertarianism','Libertarian distributism','Objectivism','Minarchism','Neolibertarianism','Paleolibertarianism','Right-libertarianism']){
+  assert.equal(answer(n,'q_stateFunctions'),'Elected representatives');assert.equal(answer(n,'q_abolish'),'Yes');
  }
- for(const n of ['Objectivism','Minarchism','Neolibertarianism','Paleolibertarianism','Right-libertarianism']){
-  assert.equal(answer(n,'q_stateFunctions'),'Elected representatives');assert.equal(answer(n,'q_domesticScope'),'No');
- }
- assert.equal(answer('Geolibertarianism','q_geolibertarianBasis'),'Yes');
- assert.equal(answer('Social libertarianism','q_socialLibertarianBasis'),'Yes');
- assert.equal(answer('Libertarian distributism','q_distributistMeans'),'Yes');
+ assert.equal(answer('Geolibertarianism','q_geolibRent'),'Yes');
+ assert.equal(answer('Social libertarianism','q_basicIncome'),'Yes');
+ assert.equal(answer('Libertarian distributism','q_libDist'),'Yes');
  assert.equal(answer('Right-libertarianism','q_minarchy'),'No');
  assert.equal(answer('Minarchism','q_minarchy'),'Yes');
 });

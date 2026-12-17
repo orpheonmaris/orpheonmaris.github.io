@@ -13,7 +13,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.130');
+ assert.equal(data.version,'U1.131');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[197,197,182,111,40]);
  assert.equal(Object.keys(I).length,197);assert.equal(paths.size,197);assert.equal(Object.keys(g).length,182);
  assert.match(html,/197 ideologies\. 182 questions\./);assert.ok(!/\b198\b/.test(html));
@@ -22,8 +22,9 @@ test('R65 edition and counts',()=>{
 test('B5/C1: Mesoconservatism and its one-answer question are gone; Neoconservatism stays reachable',()=>{
  assert.ok(!I.Mesoconservatism);assert.ok(!g.q_conIntervention);
  assert.ok(!JSON.stringify(g).includes('Mesoconservatism')&&!JSON.stringify(g).includes('q_conIntervention'));
- assert.deepEqual(g.q_safetyNet.choices.map(c=>[c.label,c.id]),[['Yes','q_deuxCentQuaranteSixFromages'],['No','q_con']]);
- assert.match(paths.get('Classical conservatism'),/q_safetyNet=No > q_con=Institutions$/);
+ // R69: q_safetyNet now ends in Paternalistic conservatism or the inherited-hierarchy question
+ assert.deepEqual(g.q_safetyNet.choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),[['Yes','Paternalistic conservatism'],['No','q_hierarchy']]);
+ assert.match(paths.get('Classical conservatism'),/q_safetyNet=No > q_hierarchy=Yes$/);
  assert.ok(paths.get('Neoconservatism'));
 });
 

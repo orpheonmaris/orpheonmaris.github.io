@@ -22,7 +22,7 @@ function visit(id,path=[],ancestry=new Set()){
 visit(d.start);
 const answer=(name,id)=>routes.get(name)?.find(([q])=>q===id)?.[1];
 test('197 outcomes, 182 fixed questions, 378 single-parent edges',()=>{
- assert.equal(d.version,'U1.130');assert.equal(d.counts.ideologies,197);assert.equal(d.counts.routes,197);assert.equal(d.counts.questions,182);
+ assert.equal(d.version,'U1.131');assert.equal(d.counts.ideologies,197);assert.equal(d.counts.routes,197);assert.equal(d.counts.questions,182);
  assert.equal(routes.size,197);assert.equal(questions.size,182);assert.equal(incoming.size,378);assert.ok([...incoming.values()].every(n=>n===1));
  assert.deepEqual([...routes.keys()].sort(),Object.keys(d.ideologies).sort());
  assert.deepEqual([...questions].sort(),Object.keys(d.graph).sort());
@@ -33,18 +33,16 @@ test('three adjacent results have distinct and correctly sourced descriptions',(
   assert.ok(card.quoteSource?.url?.startsWith('https://'));assert.ok(card.quoteSource?.citation?.length>150);
  }
  assert.ok(!d.ideologies.Jacobinism.quote.includes('Pity is treason'));
- assert.equal(answer('Jacobinism','q_organizedInterests'),'No');
- assert.equal(answer('Social democracy','q_organizedInterests'),'Yes');
- assert.equal(answer('Social corporatism','q_organizedInterests'),'Yes');
+ // R69: q_organizedInterests removed; Jacobinism is reached by q_revolution, Social democracy by q_boardSeats
+ assert.equal(answer('Jacobinism','q_revolution'),'Yes');
  assert.equal(answer('Social democracy','q_socCorp'),'No');
+ assert.equal(answer('Social democracy','q_boardSeats'),'Yes');
  assert.equal(answer('Social corporatism','q_socCorp'),'Yes');
 });
 test('two optional explanations added without new prompts, answer choices or routing',()=>{
- assert.equal(d.graph.q_organizedInterests.question,'Should independent trade unions have a political role?');
+ assert.equal(d.graph.q_organizedInterests,undefined); // R69: removed with its explanation
  assert.equal(d.graph.q_socCorp.question,'Should the state formally coordinate bargaining between labor and employers?');
- assert.deepEqual(d.graph.q_organizedInterests.choices.map(c=>c.label),['Yes','No']);
  assert.deepEqual(d.graph.q_socCorp.choices.map(c=>c.label),['Yes','No']);
- assert.match(d.graph.q_organizedInterests.explanation,/1791 Le Chapelier/);
  assert.match(d.graph.q_socCorp.explanation,/overlap/);
 });
 test('renamed author outcome, Immortalist Communism, q_weed, and R57 improvements remain',()=>{
