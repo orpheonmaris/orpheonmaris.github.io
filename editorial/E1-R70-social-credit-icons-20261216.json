@@ -1,7 +1,7 @@
 {
  "id": "E1-R70-social-credit-icons-20261216",
  "edition": "U1.132",
- "status": "draft on branch draft/e1-r70, awaiting the user's review on the private test site",
+ "status": "approved by the user on 2026-12-16 ('Publish to the live site', after review on the private test site); published as U1.132",
  "date": "2026-12-16",
  "baseline": {
   "publishedEdition": "U1.131",
@@ -77,5 +77,6 @@
  ],
  "openAfterDraft": [
   "R69-D06: the Jacobinism card clause still awaits the user's review."
- ]
+ ],
+ "publishedDraftCommit": "e322f5d"
 }
