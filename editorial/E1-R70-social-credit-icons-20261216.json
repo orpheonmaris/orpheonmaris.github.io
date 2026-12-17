@@ -1,0 +1,81 @@
+{
+ "id": "E1-R70-social-credit-icons-20261216",
+ "edition": "U1.132",
+ "status": "draft on branch draft/e1-r70, awaiting the user's review on the private test site",
+ "date": "2026-12-16",
+ "baseline": {
+  "publishedEdition": "U1.131",
+  "headCommit": "cada86d"
+ },
+ "requests": [
+  "'Just get rid of it' (Social Credit, after the user disliked its placement)",
+  "'And these need icons as well as any other missing ones' (q_investment and q_rulesDiscretion, shown in the user's screenshots)",
+  "'Also remember the standards for quote, description, explanation for questions, etc universally'"
+ ],
+ "changes": [
+  {
+   "defect": "R70-D01",
+   "severity": "S2",
+   "criterion": "B3",
+   "node": "Result: Social Credit; question q_creditDividend",
+   "change": "Result card, its only question and its artwork (thumbs, display, expanded flag) removed. q_revolution = No now leads straight to q_lvt. 196 results, 181 questions, one route each.",
+   "rationale": "The user's instruction."
+  },
+  {
+   "defect": "R70-D02",
+   "severity": "S2",
+   "criterion": "C3/D3",
+   "node": "q_investment, q_rulesDiscretion",
+   "change": "The five answers showed the placeholder '?' icon. New custom pictograms (site style: solid white, simple geometry, square canvas): state-enterprise (factory under a public-building pediment), planned-enterprise (factory beside a plan clipboard), fixed-rules (rulebook with padlock), official-discretion (adjustable sliders). 'Private firms and markets' reuses trade.svg, the icon already used for 'Through market competition'. A site-wide check found no other answer without an icon.",
+   "rationale": "User request; AGENTS.md icon rules."
+  },
+  {
+   "defect": "R70-D03",
+   "severity": "S2",
+   "criterion": "A1/A4",
+   "node": "q_abolish",
+   "change": "Explanation added: 'Answer Yes if you would end most existing welfare programmes and economic regulations, even if a basic income, a land-rent dividend or similar arrangement replaced them.'",
+   "rationale": "Without it, social libertarians and geolibertarians could read the question as rejecting their replacement schemes and leave the libertarian branch."
+  },
+  {
+   "defect": "R70-D04",
+   "severity": "S3",
+   "criterion": "A1",
+   "node": "q_hierarchy",
+   "change": "Explanation added: 'Inherited hierarchy means rank passed down by birth or long establishment, such as a monarchy, an aristocracy or an established church, holding a recognized place in public institutions.'",
+   "rationale": "Defines the term that separates classical from liberal conservatism."
+  },
+  {
+   "defect": "R70-D05",
+   "severity": "S3",
+   "criterion": "A1",
+   "node": "q_rulesDiscretion",
+   "change": "Explanation added: 'Fixed rules means a stable legal framework for competition that officials apply but do not adjust case by case. Official discretion means regulators may intervene as circumstances require.'",
+   "rationale": "The ordoliberal rule-based framework versus discretionary intervention is the distinction this question draws."
+  },
+  {
+   "defect": "R70-D06",
+   "severity": "S3",
+   "criterion": "D3",
+   "node": "data/tree-layout.json (pro)",
+   "change": "Removing two cells broke adjacency between q_revolution and q_lvt; no local repair existed, so the elected-representatives branch was re-placed again by search. All its arrows adjacent, recorded crossings stay 7, the one extended arrow is unchanged.",
+   "rationale": "buildTree draws arrows only between neighbouring cells."
+  },
+  {
+   "defect": "R70-D07",
+   "severity": "S3",
+   "criterion": "D5",
+   "node": "Edition and counts",
+   "change": "U1.131 → U1.132; page counts and meta descriptions 197/182 → 196/181; test pins updated; tests/r70-social-credit-icons.test.mjs added, including a site-wide icon check.",
+   "rationale": "A data change needs a new edition."
+  }
+ ],
+ "standardsCheck": "Cards: no card was added or rewritten in this round; C4 coverage stands at 68 of 196 cards (128 still to do, family by family: Liberal, conservative & corporatist 29, National-authoritarian 28, Other pro-property 25, Socialist 21, Sovereigntist 16, Other anti-property 4, Fictional regimes 3, Left communist 2). Questions: the seven questions new in R69 were reviewed against A1–A5; three got explanations, four (q_basicIncome, q_revolution, q_boardSeats, q_investment) were judged clear without one under A5.",
+ "unverified": [
+  "The four new pictograms were checked by eye at button size in a rendered contact sheet, not on a phone.",
+  "Answer icons are mapped only in ideosorter.js; app/page.tsx in source/ideology-sorter-source.zip is the old R35-era package and was not updated."
+ ],
+ "openAfterDraft": [
+  "R69-D06: the Jacobinism card clause still awaits the user's review."
+ ]
+}

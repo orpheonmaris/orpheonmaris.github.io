@@ -12,11 +12,11 @@ const FAM='Anarchist';
 const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 
 test('R68: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.131');
- assert.match(js,/assetVersion\s*=\s*"U1\.131"/);
- assert.equal((html.match(/U1\.131/g)||[]).length,4);
+ assert.equal(data.version,'U1.132');
+ assert.match(js,/assetVersion\s*=\s*"U1\.132"/);
+ assert.equal((html.match(/U1\.132/g)||[]).length,4);
  assert.doesNotMatch(html,/U1\.129/);
- assert.deepEqual(data.counts,{ideologies:197,questions:182,routes:197,shared:111,quarkOnly:12,leftOnly:40,curated:34});
+ assert.deepEqual(data.counts,{ideologies:196,questions:181,routes:196,shared:111,quarkOnly:12,leftOnly:40,curated:33});
 });
 
 test('R68: all 26 Anarchist cards carry description, description source, quotation and quotation source',()=>{

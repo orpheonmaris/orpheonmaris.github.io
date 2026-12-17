@@ -13,8 +13,8 @@ function dfs(id,path=[],active=new Set()){
 }
 dfs(data.start);
 const answer=(name,id)=>paths.get(name)?.find(([q])=>q===id)?.[1];
-test('R44 graph has 197 endpoints and 182 reachable questions',()=>{
- assert.equal(data.version,'U1.131');assert.equal(paths.size,197);assert.equal(reached.size,182);
+test('R44 graph has 196 endpoints and 181 reachable questions',()=>{
+ assert.equal(data.version,'U1.132');assert.equal(paths.size,196);assert.equal(reached.size,181);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
  assert.deepEqual([...reached].sort(),Object.keys(data.graph).sort());
  assert.equal(data.graph.q_statePriority,undefined);
@@ -45,6 +45,6 @@ test('all graph edges appear in visual layouts and no nodes overlap',()=>{
    const dist=Math.max(Math.abs(next.column-c.column),Math.abs(next.row-c.row));if(dist!==1)extended.push([side,c.key,target,dist]);
   }
  }
- assert.equal(all.size,378);
+ assert.equal(all.size,376);
  assert.deepEqual(extended,[['pro','question:q_racism','question:q_total',2]]);
 });

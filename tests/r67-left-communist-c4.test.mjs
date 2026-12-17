@@ -11,9 +11,9 @@ const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 const UNDONE=['Dialectical Prometheanism','Immortalist Communism'];
 
 test('R67: edition and counts',()=>{
- assert.equal(data.version,'U1.131');
- assert.deepEqual(data.counts,{ideologies:197,questions:182,routes:197,shared:111,quarkOnly:12,leftOnly:40,curated:34});
- assert.equal(Object.keys(I).length,197);
+ assert.equal(data.version,'U1.132');
+ assert.deepEqual(data.counts,{ideologies:196,questions:181,routes:196,shared:111,quarkOnly:12,leftOnly:40,curated:33});
+ assert.equal(Object.keys(I).length,196);
 });
 
 test('R67: 24 of the 26 family cards carry description, description source and quotation',()=>{

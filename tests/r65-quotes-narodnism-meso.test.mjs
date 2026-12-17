@@ -13,10 +13,10 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.131');
- assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[197,197,182,111,40]);
- assert.equal(Object.keys(I).length,197);assert.equal(paths.size,197);assert.equal(Object.keys(g).length,182);
- assert.match(html,/197 ideologies\. 182 questions\./);assert.ok(!/\b198\b/.test(html));
+ assert.equal(data.version,'U1.132');
+ assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[196,196,181,111,40]);
+ assert.equal(Object.keys(I).length,196);assert.equal(paths.size,196);assert.equal(Object.keys(g).length,181);
+ assert.match(html,/196 ideologies\. 181 questions\./);assert.ok(!/\b198\b/.test(html));
 });
 
 test('B5/C1: Mesoconservatism and its one-answer question are gone; Neoconservatism stays reachable',()=>{
@@ -89,7 +89,7 @@ test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
   const cr=[...diag.values()].filter(n=>n>1).length;
   assert.equal(layout[side].crossings,cr+(side==='pro'?1:0),side);
  }
- assert.equal(new Set(all).size,378);assert.equal(all.length,378);
+ assert.equal(new Set(all).size,376);assert.equal(all.length,376);
  const nodes=new Set([...Object.keys(g).map(q=>'question:'+q),...Object.keys(I).map(n=>'result:'+n)]);nodes.delete('question:'+data.start);
  assert.deepEqual([...nodes].sort(),[...new Set(all)].sort());
  const at=k=>['pro','anti'].flatMap(s=>layout[s].cells).find(c=>c.key===k);
