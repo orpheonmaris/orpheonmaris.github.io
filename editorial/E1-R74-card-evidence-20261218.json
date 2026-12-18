@@ -3,7 +3,7 @@
   "edition": "U1.136",
   "date": "2026-12-18",
   "title": "Card evidence: the National-authoritarian family",
-  "status": "draft for review on the private test site; not approved, not published",
+  "status": "approved by the user on 2026-12-18 ('publish to the live site', after review on the private test site); published as U1.136",
   "scope": "Complete the C4 card standard for every card in the National-authoritarian family. Questions, routes, layout, icons and banners are unchanged.",
   "cards": [
     "Agrarian nazism",
@@ -158,5 +158,6 @@
     "National syndicalism",
     "Strasserism",
     "Superfascism"
-  ]
+  ],
+  "publishedDraftCommit": "de0ea97"
 }
