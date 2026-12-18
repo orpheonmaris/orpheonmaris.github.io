@@ -12,9 +12,9 @@ const FAM='Anarchist';
 const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 
 test('R68: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.136');
- assert.match(js,/assetVersion\s*=\s*"U1\.136"/);
- assert.equal((html.match(/U1\.136/g)||[]).length,4);
+ assert.equal(data.version,'U1.137');
+ assert.match(js,/assetVersion\s*=\s*"U1\.137"/);
+ assert.equal((html.match(/U1\.137/g)||[]).length,4);
  assert.doesNotMatch(html,/U1\.129/);
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
 });
@@ -68,8 +68,8 @@ test('R68: unverified points are flagged on the card',()=>{
 test('R68: scope — description sources only in the three finished families',()=>{
  const done=new Set(['Anarchist','Left communist & libertarian Marxist']);
  const others=Object.entries(I).filter(([,v])=>!v.family.startsWith('Vanguard')&&!done.has(v.family));
- const R72_FAMILIES=new Set(["Socialist","Other anti-property","Fictional regimes","Liberal, conservative & corporatist","National-authoritarian"]); // R72–R74 complete these families
+ const R72_FAMILIES=new Set(["Socialist","Other anti-property","Fictional regimes","Liberal, conservative & corporatist","National-authoritarian","Other pro-property"]); // R72–R75 complete these families
 const r71=new Set(['Classical liberalism','Islamism','Christian democracy','Muslim democracy','Social conservatism','Religious nationalism','Gaullism','Kemalism','Green politics','Liberal feminism','Peronism','Eco-fascism','Guardianship of the Jurist','Salafi-jihadism','Caliphatism','Nasserism','Eco-socialism','Socialist feminism','Christian socialism','Revisionism','Fabianism','Ujamaa','Austromarxism','Anarcha-feminism','Christian anarchism','Zapatismo']); // R71 additions arrive with full C4 cards
  assert.equal(others.filter(([n,v])=>v.descriptionSource&&!r71.has(n)&&!R72_FAMILIES.has(v.family)).length,0);
- assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,50); // R71: +4; R73: +1 (Paleoconservatism); R74: +9
+ assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,52); // R71: +4; R73: +1; R74: +9; R75: +3 (one editorial card, Megacorporatocracy, already counted)
 });
