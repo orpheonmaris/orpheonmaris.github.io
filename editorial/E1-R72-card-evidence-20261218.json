@@ -3,7 +3,7 @@
   "edition": "U1.134",
   "date": "2026-12-18",
   "title": "Card evidence: the anti-property side",
-  "status": "draft for review on the private test site; not approved, not published",
+  "status": "approved by the user on 2026-12-18 ('publish to the live site', after review on the private test site); published as U1.134",
   "scope": "Complete the C4 card standard (description, quotation, and a checked source for each) for every card in the Socialist, Other anti-property and Fictional regimes families. Questions, routes, layout, icons and banners are unchanged.",
   "cards": [
     "Acéphaleism",
@@ -176,5 +176,6 @@
   "countsAfter": {
     "c4Complete": 122,
     "incomplete": 100
-  }
+  },
+  "publishedDraftCommit": "225b96e"
 }
