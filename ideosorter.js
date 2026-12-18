@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const assetVersion = "U1.132";
+  const assetVersion = "U1.133";
   const byId = (id) => document.getElementById(id);
   const viewNames = ["home", "quiz", "result", "results", "tree", "about"];
   const ambientProperties = ["--ambient-a", "--ambient-b", "--ambient-c", "--ambient-d", "--ambient-e", "--ambient-f"];
@@ -86,6 +86,9 @@
     "q_khrushBrezhnev:no": "/assets/quark/buttons/no.svg",
     "q_nazbol:revolutionary vanguard": "/assets/quark/buttons/vanguard.svg",
     "q_nazbol:representative parliament": "/assets/quark/buttons/parliament.svg",
+    "q_nazbol:popular leader": "/assets/quark/buttons/charisma.svg",
+    "q_nsCommunalInsurrection:christian love and nonresistance": "/assets/left/buttons/christianity.svg",
+    "q_nsConfederations:govern autonomously without it": "/assets/left/buttons/autonomous-communes.svg",
     "q_organic:organic centralism": "/assets/quark/buttons/group.svg",
     "q_organic:formal democratic organization": "/assets/quark/buttons/direct democracy.svg",
     "q_organic:no prescriptive organizational model": "/assets/left/buttons/none.svg",

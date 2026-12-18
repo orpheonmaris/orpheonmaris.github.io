@@ -15,10 +15,10 @@ walk(data.start);
 const route=(name)=>paths.get(name).map(([q,a])=>`${q}=${a}`).join(' > ');
 
 test('R62 edition and counts',()=>{
- assert.equal(data.version,'U1.132');
- assert.equal(data.counts.questions,181);
- assert.equal(Object.keys(g).length,181);
- assert.equal(paths.size,196);
+ assert.equal(data.version,'U1.133');
+ assert.equal(data.counts.questions,204);
+ assert.equal(Object.keys(g).length,204);
+ assert.equal(paths.size,222);
 });
 
 test('JONS result carries its correct name and no wrong alias',()=>{
@@ -36,7 +36,7 @@ test('national-revolutionary currents that keep market exchange sit on the marke
  assert.equal(route('Fiumanism'),`${base} > q_natSynd=Yes > q_fumivFascfu=Aesthetic myth and ritual`);
  assert.equal(route('Political Futurism'),`${base} > q_natSynd=Yes > q_fumivFascfu=A radical break from the past`);
  assert.match(route('Market socialism'),/q_natMarket=No > q_guilds=Through market competition$/);
- assert.deepEqual(g.q_nazbol.choices.map(c=>c.label),['Vanguard','Parliament']);
+ assert.deepEqual(g.q_nazbol.choices.map(c=>c.label),['Vanguard','Parliament','Popular leader']); // R71: Nasserism
 });
 
 test('Third International Theory leaves the centralized-state branch',()=>{
@@ -71,13 +71,13 @@ test('both diagrams hold one cell per node with adjacent edges',()=>{
  const key=c=>c.type==='question'?`question:${c.id}`:`result:${c.ideology}`;
  const cells=new Map();
  for(const side of ['pro','anti'])for(const c of layout[side].cells)cells.set(c.key,[side,c.column,c.row]);
- assert.equal(cells.size,376);
+ assert.equal(cells.size,425);
  assert.ok(!cells.has('question:q_classStruggleTool'));
  for(const [q,n] of Object.entries(g))for(const c of n.choices){
   const a=cells.get(`question:${q}`),b=cells.get(key(c));
   if(q===data.start)continue;
   assert.ok(a&&b,`${q} -> ${key(c)}`);
   const d=Math.max(Math.abs(a[1]-b[1]),Math.abs(a[2]-b[2]));
-  if(q==='q_racism'&&c.id==='q_total')assert.equal(d,2);else assert.equal(d,1,`${q} -> ${key(c)}`);
+  assert.equal(d,1,`${q} -> ${key(c)}`); // R71: no extended arrows remain
  }
 });

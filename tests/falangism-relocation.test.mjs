@@ -25,8 +25,8 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 const answer=(name,id)=>paths.get(name)?.find(([node])=>node===id)?.[1];
 test('the entire sorter remains complete',()=>{
-  assert.equal(questions.size,181); // R62: +1 (q_natMarket); R63: -3
-  assert.equal(paths.size,196);
+  assert.equal(questions.size,204); // R62: +1 (q_natMarket); R63: -3
+  assert.equal(paths.size,222);
   assert.deepEqual([...questions].sort(),Object.keys(data.graph).sort());
   assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
 });
@@ -70,10 +70,10 @@ test('both diagrams are complete and extended arrows are explicitly supported',(
         const to=byKey.get(key);
         assert.ok(to,`Missing visual edge ${cell.key} -> ${key}`);
         const distance=Math.max(Math.abs(to.column-cell.column),Math.abs(to.row-cell.row));
-        assert.ok(distance===1 || (side==='pro' && cell.id==='q_racism' && key==='question:q_total' && distance===2),`Unsupported visual edge ${cell.key} -> ${key}`);
+        assert.ok(distance===1,`Unsupported visual edge ${cell.key} -> ${key}`); // R71: the last extended arrow was removed
       }
     }
   }
-  assert.equal(occupied.size,376);
+  assert.equal(occupied.size,425);
   assert.deepEqual([...occupied].sort(),[...questions].filter(x=>x!==data.start).map(x=>'question:'+x).concat([...paths.keys()].map(x=>'result:'+x)).sort());
 });

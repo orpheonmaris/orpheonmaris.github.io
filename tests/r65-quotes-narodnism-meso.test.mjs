@@ -13,17 +13,17 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.132');
- assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[196,196,181,111,40]);
- assert.equal(Object.keys(I).length,196);assert.equal(paths.size,196);assert.equal(Object.keys(g).length,181);
- assert.match(html,/196 ideologies\. 181 questions\./);assert.ok(!/\b198\b/.test(html));
+ assert.equal(data.version,'U1.133');
+ assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[222,222,204,111,40]);
+ assert.equal(Object.keys(I).length,222);assert.equal(paths.size,222);assert.equal(Object.keys(g).length,204);
+ assert.match(html,/222 ideologies\. 204 questions\./);assert.ok(!/\b198\b/.test(html));
 });
 
 test('B5/C1: Mesoconservatism and its one-answer question are gone; Neoconservatism stays reachable',()=>{
  assert.ok(!I.Mesoconservatism);assert.ok(!g.q_conIntervention);
  assert.ok(!JSON.stringify(g).includes('Mesoconservatism')&&!JSON.stringify(g).includes('q_conIntervention'));
  // R69: q_safetyNet now ends in Paternalistic conservatism or the inherited-hierarchy question
- assert.deepEqual(g.q_safetyNet.choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),[['Yes','Paternalistic conservatism'],['No','q_hierarchy']]);
+ assert.deepEqual(g.q_safetyNet.choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),[['Yes','q_christianSocial'],['No','q_hierarchy']]);
  assert.match(paths.get('Classical conservatism'),/q_safetyNet=No > q_hierarchy=Yes$/);
  assert.ok(paths.get('Neoconservatism'));
 });
@@ -33,7 +33,7 @@ test('A3/B3: Narodnism is the village-commune branch of agrarian socialism, not 
  assert.ok(!/Terror/.test(JSON.stringify(g)));assert.ok(!js.includes('"q_transition:terror"'));
  assert.equal(g.q_peasantCommune.question,'Should socialism be built on the peasant village commune?');
  assert.ok(g.q_peasantCommune.explanation&&/obshchina/.test(g.q_peasantCommune.explanation));
- assert.match(paths.get('Narodnism'),/q_transition=Revolution > q_authSoc=No > q_agrSoc=Yes > q_peasantCommune=Yes$/);
+ assert.match(paths.get('Narodnism'),/q_transition=Revolution > q_authSoc=No > q_agrSoc=Yes > q_peasantCommune=Yes > q_villagisation=No$/);
  assert.match(paths.get('Agrarian socialism'),/q_agrSoc=Yes > q_peasantCommune=No$/);
  assert.match(paths.get('Blanquism'),/q_transition=Coup$/);
 });
@@ -82,17 +82,16 @@ test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
   const diag=new Map();
   for(const [k,p] of pos) for(const c of children[k]||[]) if(pos.has(c)){
    const q=pos.get(c),d=Math.max(Math.abs(p[0]-q[0]),Math.abs(p[1]-q[1]));
-   if(side==='pro'&&k==='question:q_racism'&&c==='question:q_total'){assert.equal(d,2);continue}
    assert.equal(d,1,`${side} ${k} -> ${c}`);
    if(p[0]!==q[0]&&p[1]!==q[1]){const b=Math.min(p[0],q[0])+','+Math.min(p[1],q[1]);diag.set(b,(diag.get(b)||0)+1)}
   }
   const cr=[...diag.values()].filter(n=>n>1).length;
-  assert.equal(layout[side].crossings,cr+(side==='pro'?1:0),side);
+  assert.equal(layout[side].crossings,cr,side); // R71: no extended arrow remains
  }
- assert.equal(new Set(all).size,376);assert.equal(all.length,376);
+ assert.equal(new Set(all).size,425);assert.equal(all.length,425);
  const nodes=new Set([...Object.keys(g).map(q=>'question:'+q),...Object.keys(I).map(n=>'result:'+n)]);nodes.delete('question:'+data.start);
  assert.deepEqual([...nodes].sort(),[...new Set(all)].sort());
  const at=k=>['pro','anti'].flatMap(s=>layout[s].cells).find(c=>c.key===k);
- assert.deepEqual([at('result:Narodnism').column,at('result:Narodnism').row],[5,2]);
- assert.deepEqual([at('question:q_peasantCommune').column,at('question:q_peasantCommune').row],[5,3]);
+ assert.deepEqual([at('result:Narodnism').column,at('result:Narodnism').row],[4,2]); // R71 relayout
+ assert.deepEqual([at('question:q_peasantCommune').column,at('question:q_peasantCommune').row],[3,4]);
 });

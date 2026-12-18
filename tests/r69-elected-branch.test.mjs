@@ -17,11 +17,11 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 
 test('R69: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.132');
- assert.match(js,/assetVersion\s*=\s*"U1\.132"/);
- assert.equal((html.match(/U1\.132/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
- assert.deepEqual(data.counts,{ideologies:196,questions:181,routes:196,shared:111,quarkOnly:12,leftOnly:40,curated:33});
- assert.equal(Object.keys(g).length,181);assert.equal(paths.size,196);
+ assert.equal(data.version,'U1.133');
+ assert.match(js,/assetVersion\s*=\s*"U1\.133"/);
+ assert.equal((html.match(/U1\.133/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
+ assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
+ assert.equal(Object.keys(g).length,204);assert.equal(paths.size,222);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
 });
 
@@ -41,22 +41,22 @@ test('R69: the elected-representatives branch follows the approved plan, one rou
  ["Neolibertarianism","q_abolish=Yes > q_rationalEgoism=No > q_geolibRent=No > q_libDist=No > q_basicIncome=No > q_bertWar=Yes"],
  ["Paleolibertarianism","q_abolish=Yes > q_rationalEgoism=No > q_geolibRent=No > q_libDist=No > q_basicIncome=No > q_bertWar=No > q_bertTrad=Yes"],
  ["Minarchism","q_abolish=Yes > q_rationalEgoism=No > q_geolibRent=No > q_libDist=No > q_basicIncome=No > q_bertWar=No > q_bertTrad=No > q_minarchy=Yes"],
- ["Right-libertarianism","q_abolish=Yes > q_rationalEgoism=No > q_geolibRent=No > q_libDist=No > q_basicIncome=No > q_bertWar=No > q_bertTrad=No > q_minarchy=No"],
+ ["Right-libertarianism","q_abolish=Yes > q_rationalEgoism=No > q_geolibRent=No > q_libDist=No > q_basicIncome=No > q_bertWar=No > q_bertTrad=No > q_minarchy=No > q_publicWorks=No"],
  ["Neoconservatism","q_abolish=No > q_trad=Yes > q_neoconWar=Yes"],
  ["Social distributism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=Yes > q_distNeeds=Yes"],
  ["Distributism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=Yes > q_distNeeds=No"],
- ["National conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=Yes > q_identityLevel=National"],
+ ["National conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=Yes > q_identityLevel=National > q_religiousHeritage=No > q_nationalPlans=No"],
  ["Paleoconservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=Yes > q_identityLevel=Regional"],
  ["Conservative Liberalism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Individual liberty"],
- ["Paternalistic conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_safetyNet=Yes"],
- ["Classical conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_safetyNet=No > q_hierarchy=Yes"],
- ["Liberal conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_safetyNet=No > q_hierarchy=No"],
- ["Jacobinism","q_abolish=No > q_trad=No > q_revolution=Yes"],
+ ["Paternalistic conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_sharia=No > q_safetyNet=Yes > q_christianSocial=No > q_islamicValues=No"],
+ ["Classical conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_sharia=No > q_safetyNet=No > q_hierarchy=Yes"],
+ ["Liberal conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_sharia=No > q_safetyNet=No > q_hierarchy=No > q_traditionalMorality=No"],
+ ["Jacobinism","q_abolish=No > q_trad=No > q_revolution=Yes > q_laicism=No"],
  ["Social georgism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=Yes > q_geoWelf=Yes"],
  ["Georgism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=Yes > q_geoWelf=No"],
- ["Social corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=Yes > q_socCorp=Yes"],
- ["Social democracy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes"],
- ["Social liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=Yes > q_socCorp=No > q_boardSeats=No"],
+ ["Social corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=Yes > q_ecoLimits=No > q_womenPrimary=No > q_socCorp=Yes"],
+ ["Social democracy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=Yes > q_ecoLimits=No > q_womenPrimary=No > q_socCorp=No > q_boardSeats=Yes"],
+ ["Social liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=Yes > q_ecoLimits=No > q_womenPrimary=No > q_socCorp=No > q_boardSeats=No"],
  ["State capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=No > q_investment=State-owned companies"],
  ["Dirigism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=No > q_investment=Private firms under national plans"],
  ["Ordoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=No > q_investment=Private firms and markets > q_regulation=Yes > q_rulesDiscretion=Fixed rules"],
@@ -68,7 +68,7 @@ test('R69: the elected-representatives branch follows the approved plan, one rou
  ["Futarchy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=No > q_investment=Private firms and markets > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=No > q_futarchy=Yes"],
  ["Neoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_needs=No > q_investment=Private firms and markets > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=No > q_futarchy=No"]
  ];
- assert.equal(expected.length,33); // R70: Social Credit removed
+ assert.equal(expected.length,33); // R70: Social Credit removed; R71 routes pass through the new questions
  for(const [name,route] of expected) assert.equal(paths.get(name),pre+route,name);
 });
 
@@ -91,10 +91,10 @@ test('R69: new and reused wordings',()=>{
  assert.match(data.ideologies.Jacobinism.description,/the sorter’s question on revolution is a simplified route criterion/);
 });
 
-test('R69: pro layout keeps every edge adjacent except the recorded one',()=>{
+test('R69: pro layout keeps every edge adjacent',()=>{
  const pos=new Map(layout.pro.cells.map(c=>[c.key,c]));
- assert.equal(pos.size,177); // R70
+ assert.equal(pos.size,207); // R71
  const sf=pos.get('question:q_stateFunctions'),ab=pos.get('question:q_abolish');
  assert.equal(Math.max(Math.abs(sf.column-ab.column),Math.abs(sf.row-ab.row)),1);
- assert.equal(layout.pro.crossings,7);
+ assert.equal(layout.pro.crossings,4); // R71 relayout
 });

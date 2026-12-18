@@ -1,0 +1,412 @@
+{
+ "id": "E1-R71-additions-20261217",
+ "edition": "U1.133",
+ "status": "draft awaiting the user's review; not published",
+ "date": "2026-12-17",
+ "baseline": {
+  "publishedEdition": "U1.132",
+  "headCommit": "36e8c5d"
+ },
+ "requests": [
+  "'Come up with a definite placement maximized for quality for all of those additions'",
+  "'Every question and answer for every ideology should be able to be answered at any point in time as a general political ideology not fixed to specific context. And make sure the placements and wordings are maximally naturally fitting'",
+  "'Now find flags/banners to use for all so we can put this on the main site'",
+  "'Can you find already existing flags for these and then adjust their style to match the site so as to make sure they’re maximally clean and good looking'",
+  "'Many still just don’t look clean with overlapping symbols and difficult to recognize iconography. Make them perfect'",
+  "'Now add them all to the live site' (handled as one draft for review under the standing approval rule)"
+ ],
+ "changes": {
+  "addedResults": [
+   "Classical liberalism",
+   "Islamism",
+   "Christian democracy",
+   "Muslim democracy",
+   "Social conservatism",
+   "Religious nationalism",
+   "Gaullism",
+   "Kemalism",
+   "Green politics",
+   "Liberal feminism",
+   "Peronism",
+   "Eco-fascism",
+   "Guardianship of the Jurist",
+   "Salafi-jihadism",
+   "Caliphatism",
+   "Nasserism",
+   "Eco-socialism",
+   "Socialist feminism",
+   "Christian socialism",
+   "Revisionism",
+   "Fabianism",
+   "Ujamaa",
+   "Austromarxism",
+   "Anarcha-feminism",
+   "Christian anarchism",
+   "Zapatismo"
+  ],
+  "questions": {
+   "q_armedCaliphate": [
+    "Should armed struggle be used to establish the caliphate?",
+    [
+     [
+      "Yes",
+      "Salafi-jihadism"
+     ],
+     [
+      "No",
+      "Caliphatism"
+     ]
+    ]
+   ],
+   "q_caliph": [
+    "Should one caliph rule all Muslims?",
+    [
+     [
+      "Yes",
+      "q_armedCaliphate"
+     ],
+     [
+      "No",
+      "Theocracy"
+     ]
+    ]
+   ],
+   "q_christianEthics": [
+    "Should socialism be grounded in Christian ethics?",
+    [
+     [
+      "Yes",
+      "Christian socialism"
+     ],
+     [
+      "No",
+      "q_gradualReform"
+     ]
+    ]
+   ],
+   "q_christianSocial": [
+    "Should Christian social teaching guide public policy?",
+    [
+     [
+      "Yes",
+      "Christian democracy"
+     ],
+     [
+      "No",
+      "q_islamicValues"
+     ]
+    ]
+   ],
+   "q_ecoLimits": [
+    "Should economic growth be limited to stay within ecological limits?",
+    [
+     [
+      "Yes",
+      "Green politics"
+     ],
+     [
+      "No",
+      "q_womenPrimary"
+     ]
+    ]
+   ],
+   "q_ecoLimitsLeft": [
+    "Should economic growth be limited to stay within ecological limits?",
+    [
+     [
+      "Yes",
+      "Eco-socialism"
+     ],
+     [
+      "No",
+      "q_womenPrimaryLeft"
+     ]
+    ]
+   ],
+   "q_gradualReform": [
+    "Should socialism arrive through gradual reforms within capitalism?",
+    [
+     [
+      "Yes",
+      "q_reformMarx"
+     ],
+     [
+      "No",
+      "Democratic socialism"
+     ]
+    ]
+   ],
+   "q_islamicValues": [
+    "Should Islamic values guide public policy in a democracy?",
+    [
+     [
+      "Yes",
+      "Muslim democracy"
+     ],
+     [
+      "No",
+      "Paternalistic conservatism"
+     ]
+    ]
+   ],
+   "q_jurist": [
+    "Should a senior religious jurist hold supreme authority?",
+    [
+     [
+      "Yes",
+      "Guardianship of the Jurist"
+     ],
+     [
+      "No",
+      "q_caliph"
+     ]
+    ]
+   ],
+   "q_labourMovement": [
+    "Should organized labour be the backbone of the ruling movement?",
+    [
+     [
+      "Yes",
+      "Peronism"
+     ],
+     [
+      "No",
+      "q_nationalEconomicPlan"
+     ]
+    ]
+   ],
+   "q_laicism": [
+    "Should the state strictly exclude religion from public life?",
+    [
+     [
+      "Yes",
+      "Kemalism"
+     ],
+     [
+      "No",
+      "Jacobinism"
+     ]
+    ]
+   ],
+   "q_nationalCulture": [
+    "Should national groups govern their own cultural affairs wherever their members live?",
+    [
+     [
+      "Yes",
+      "Austromarxism"
+     ],
+     [
+      "No",
+      "Orthodox Marxism"
+     ]
+    ]
+   ],
+   "q_nationalPlans": [
+    "Should private firms operate under national economic plans?",
+    [
+     [
+      "Yes",
+      "Gaullism"
+     ],
+     [
+      "No",
+      "National conservatism"
+     ]
+    ]
+   ],
+   "q_nsWomen": [
+    "Should ending women’s subordination be the primary aim of politics?",
+    [
+     [
+      "Yes",
+      "Anarcha-feminism"
+     ],
+     [
+      "No",
+      "q_nsCivilization"
+     ]
+    ]
+   ],
+   "q_publicWorks": [
+    "Should the state build public works that markets will not provide?",
+    [
+     [
+      "Yes",
+      "Classical liberalism"
+     ],
+     [
+      "No",
+      "Right-libertarianism"
+     ]
+    ]
+   ],
+   "q_reformMarx": [
+    "Should gradual socialist reform still build on Marx’s theory?",
+    [
+     [
+      "Yes",
+      "Revisionism"
+     ],
+     [
+      "No",
+      "Fabianism"
+     ]
+    ]
+   ],
+   "q_religiousHeritage": [
+    "Should national identity rest on a shared religious heritage?",
+    [
+     [
+      "Yes",
+      "Religious nationalism"
+     ],
+     [
+      "No",
+      "q_nationalPlans"
+     ]
+    ]
+   ],
+   "q_sharia": [
+    "Should Islamic law be the basis of legislation?",
+    [
+     [
+      "Yes",
+      "Islamism"
+     ],
+     [
+      "No",
+      "q_safetyNet"
+     ]
+    ]
+   ],
+   "q_traditionalMorality": [
+    "Should law uphold traditional morality on marriage and family?",
+    [
+     [
+      "Yes",
+      "Social conservatism"
+     ],
+     [
+      "No",
+      "Liberal conservatism"
+     ]
+    ]
+   ],
+   "q_villagisation": [
+    "Should the ruling party organize rural life into communal villages?",
+    [
+     [
+      "Yes",
+      "Ujamaa"
+     ],
+     [
+      "No",
+      "Narodnism"
+     ]
+    ]
+   ],
+   "q_wildNature": [
+    "Should preserving wild nature come before human economic needs?",
+    [
+     [
+      "Yes",
+      "Eco-fascism"
+     ],
+     [
+      "No",
+      "q_artaman"
+     ]
+    ]
+   ],
+   "q_womenPrimary": [
+    "Should ending women’s subordination be the primary aim of politics?",
+    [
+     [
+      "Yes",
+      "Liberal feminism"
+     ],
+     [
+      "No",
+      "q_socCorp"
+     ]
+    ]
+   ],
+   "q_womenPrimaryLeft": [
+    "Should ending women’s subordination be the primary aim of politics?",
+    [
+     [
+      "Yes",
+      "Socialist feminism"
+     ],
+     [
+      "No",
+      "q_transition"
+     ]
+    ]
+   ]
+  },
+  "newOptions": {
+   "q_nazbol": "Popular leader → Nasserism",
+   "q_nsCommunalInsurrection": "Christian love and nonresistance → Christian anarchism",
+   "q_nsConfederations": "Govern autonomously without it → Zapatismo"
+  },
+  "rewrites": {
+   "q_nepTime": "Should the transition to socialism keep markets and small private farms for decades? (explanation generalized)",
+   "q_chinaBourgeois": "Should Mao Zedong Thought be rejected as revisionist? (explanation rewritten)",
+   "q_dws": "Can nationalized property keep a state a workers’ state despite bureaucratic rule?",
+   "q_bureaucraticCollectivism": "Can a ruling bureaucracy form a new, noncapitalist exploiting class?",
+   "q_nsCulturalRevolution": "Should the party follow the spontaneous revolt of the masses?",
+   "q_nsEarlierRevolutions": "Was immediate communisation possible in earlier eras of capitalism?",
+   "q_nsChuang": "Can a revolution suspend capitalism without founding a new mode of production?",
+   "q_utopianSchool": "typo: 'determinate' → 'determine'"
+  },
+  "icons": {
+   "q_nazbol:popular leader": "/assets/quark/buttons/charisma.svg",
+   "q_nsCommunalInsurrection:christian love and nonresistance": "/assets/left/buttons/christianity.svg",
+   "q_nsConfederations:govern autonomously without it": "/assets/left/buttons/autonomous-communes.svg"
+  },
+  "banners": "26 hand-drawn SVGs in assets/editorial/flags (15 redrawn from documented flags or emblems, 4 original where the movement’s own insignia are terror, hate or regime symbols, 7 original where no flag exists), with 960×640 display and 360×240 thumbnail renders",
+  "layout": "Pro regions re-laid: q_abolish, q_racism, q_guelph; anti regions re-laid: q_authMarkSoc, q_reform, q_weed, q_nsClassStruggle. Every edge is now adjacent (the q_racism → q_total extended arrow is gone); diagonal crossings pro 6 → 4, anti 11 → 4. Grid size unchanged (15 × 18).",
+  "counts": {
+   "ideologies": 222,
+   "questions": 204,
+   "routes": 222,
+   "shared": 111,
+   "quarkOnly": 12,
+   "leftOnly": 40,
+   "curated": 59
+  }
+ },
+ "standardsCheck": {
+  "A (questions)": "New questions are yes/no except where the options are mutually exclusive; wordings are general and not tied to a period or country; explanations only where a term needs defining.",
+  "C4 (cards)": "Every new card has a description and a quotation, each with a linked source and citation; four cards use an editorial description in place of a quotation (Religious nationalism, Eco-fascism, Salafi-jihadism, Caliphatism).",
+  "Banners": "No generated artwork; terror and hate insignia not reproduced."
+ },
+ "unverified": [
+  "Classical liberalism (description): The defence and justice clauses rest on parts I–II of the same chapter, which were not re-opened: UNVERIFIED.",
+  "Islamism (quotation): Only this clause is quoted. The Arabic original and its first printed use were not inspected: UNVERIFIED.",
+  "Islamism (description): The general definition beyond the Brotherhood is an editorial summary and was not checked against a scholarly reference: UNVERIFIED.",
+  "Christian democracy (quotation): Checked only in Polidano’s quotation; Maritain’s edition was not opened: UNVERIFIED. The bracketed subject is supplied from Polidano’s sentence.",
+  "Christian democracy (description): The subsidiarity, solidarity and social-market clauses were not checked on this page: UNVERIFIED.",
+  "Social conservatism (quotation): Page number not confirmed: UNVERIFIED.",
+  "Social conservatism (description): The marriage-and-family emphasis is an editorial generalization: UNVERIFIED.",
+  "Gaullism (description): The independence and executive clauses were not checked on this page: UNVERIFIED.",
+  "Kemalism (description): The clause on strict state control of religion summarizes laiklik as practised and was not separately checked: UNVERIFIED.",
+  "Peronism (description): The organized-labour clause reflects the movement’s own description of the CGT as its “columna vertebral”, which was not checked in a primary text: UNVERIFIED.",
+  "Guardianship of the Jurist (description): Khomeini’s authorship of the doctrine (Islamic Government, 1970) was not checked on this page: UNVERIFIED.",
+  "Nasserism (quotation): The 1955 translation was not opened; the Cairo English edition words the passage differently: UNVERIFIED.",
+  "Nasserism (description): The land-reform and state-led development clauses were not checked on this page: UNVERIFIED.",
+  "Christian socialism (quotation): Page number not confirmed: UNVERIFIED.",
+  "Revisionism (description): The clause on keeping Marx’s analysis as a starting point summarizes the book as a whole: UNVERIFIED.",
+  "Fabianism (quotation): The conference report was not opened: UNVERIFIED as to the surrounding sentence.",
+  "Fabianism (description): The research and administration clause rests on general knowledge of the Fabian Society: UNVERIFIED.",
+  "Anarcha-feminism (description): The clause on linked hierarchies generalizes the later anarcha-feminist current: UNVERIFIED.",
+  "Zapatismo (description): The “command by obeying” clause rests on the movement’s slogan mandar obedeciendo, not checked in a primary text: UNVERIFIED.",
+  "Q_nsChuang: whether Endnotes would answer No (carried over from the plan)."
+ ],
+ "openAfterDraft": [
+  "Ari’s review of the R69 Jacobinism card clause",
+  "Neoliberalism card describes an income floor but is reached via q_needs = No",
+  "C4 rounds for the remaining 128 older cards"
+ ]
+}

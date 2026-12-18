@@ -11,9 +11,9 @@ const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 const UNDONE=['Dialectical Prometheanism','Immortalist Communism'];
 
 test('R67: edition and counts',()=>{
- assert.equal(data.version,'U1.132');
- assert.deepEqual(data.counts,{ideologies:196,questions:181,routes:196,shared:111,quarkOnly:12,leftOnly:40,curated:33});
- assert.equal(Object.keys(I).length,196);
+ assert.equal(data.version,'U1.133');
+ assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
+ assert.equal(Object.keys(I).length,222);
 });
 
 test('R67: 24 of the 26 family cards carry description, description source and quotation',()=>{
@@ -78,6 +78,7 @@ test('R67: no source links are repeated for different claims with the wrong labe
 
 test('R67: scope — only the Vanguard and Left communist families have description sources',()=>{
  const others=Object.entries(I).filter(([,v])=>!v.family.startsWith('Vanguard')&&v.family!==FAM&&v.family!=='Anarchist');
- assert.equal(others.filter(([,v])=>v.descriptionSource).length,0);
- assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,36);
+ const r71=new Set(['Classical liberalism','Islamism','Christian democracy','Muslim democracy','Social conservatism','Religious nationalism','Gaullism','Kemalism','Green politics','Liberal feminism','Peronism','Eco-fascism','Guardianship of the Jurist','Salafi-jihadism','Caliphatism','Nasserism','Eco-socialism','Socialist feminism','Christian socialism','Revisionism','Fabianism','Ujamaa','Austromarxism','Anarcha-feminism','Christian anarchism','Zapatismo']); // R71 additions arrive with full C4 cards
+ assert.equal(others.filter(([n,v])=>v.descriptionSource&&!r71.has(n)).length,0);
+ assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,40); // R71: +4 editorial descriptions
 });
