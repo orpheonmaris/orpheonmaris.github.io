@@ -12,9 +12,9 @@ const FAM='Anarchist';
 const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 
 test('R68: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.133');
- assert.match(js,/assetVersion\s*=\s*"U1\.133"/);
- assert.equal((html.match(/U1\.133/g)||[]).length,4);
+ assert.equal(data.version,'U1.134');
+ assert.match(js,/assetVersion\s*=\s*"U1\.134"/);
+ assert.equal((html.match(/U1\.134/g)||[]).length,4);
  assert.doesNotMatch(html,/U1\.129/);
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
 });
@@ -68,7 +68,8 @@ test('R68: unverified points are flagged on the card',()=>{
 test('R68: scope — description sources only in the three finished families',()=>{
  const done=new Set(['Anarchist','Left communist & libertarian Marxist']);
  const others=Object.entries(I).filter(([,v])=>!v.family.startsWith('Vanguard')&&!done.has(v.family));
- const r71=new Set(['Classical liberalism','Islamism','Christian democracy','Muslim democracy','Social conservatism','Religious nationalism','Gaullism','Kemalism','Green politics','Liberal feminism','Peronism','Eco-fascism','Guardianship of the Jurist','Salafi-jihadism','Caliphatism','Nasserism','Eco-socialism','Socialist feminism','Christian socialism','Revisionism','Fabianism','Ujamaa','Austromarxism','Anarcha-feminism','Christian anarchism','Zapatismo']); // R71 additions arrive with full C4 cards
- assert.equal(others.filter(([n,v])=>v.descriptionSource&&!r71.has(n)).length,0);
+ const R72_FAMILIES=new Set(["Socialist","Other anti-property","Fictional regimes"]); // R72 completes these families
+const r71=new Set(['Classical liberalism','Islamism','Christian democracy','Muslim democracy','Social conservatism','Religious nationalism','Gaullism','Kemalism','Green politics','Liberal feminism','Peronism','Eco-fascism','Guardianship of the Jurist','Salafi-jihadism','Caliphatism','Nasserism','Eco-socialism','Socialist feminism','Christian socialism','Revisionism','Fabianism','Ujamaa','Austromarxism','Anarcha-feminism','Christian anarchism','Zapatismo']); // R71 additions arrive with full C4 cards
+ assert.equal(others.filter(([n,v])=>v.descriptionSource&&!r71.has(n)&&!R72_FAMILIES.has(v.family)).length,0);
  assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,40); // R71: +4 editorial descriptions
 });

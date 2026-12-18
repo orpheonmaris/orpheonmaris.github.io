@@ -1,0 +1,180 @@
+{
+  "round": "R72",
+  "edition": "U1.134",
+  "date": "2026-12-18",
+  "title": "Card evidence: the anti-property side",
+  "status": "draft for review on the private test site; not approved, not published",
+  "scope": "Complete the C4 card standard (description, quotation, and a checked source for each) for every card in the Socialist, Other anti-property and Fictional regimes families. Questions, routes, layout, icons and banners are unchanged.",
+  "cards": [
+    "Acéphaleism",
+    "Agrarian socialism",
+    "Benefactorism",
+    "Blanquism",
+    "Classical Marxism",
+    "Democratic Confederalism",
+    "Democratic socialism",
+    "Ego-Communism",
+    "Eurocommunism",
+    "Fourierism",
+    "Guild socialism",
+    "Ingsoc",
+    "Langean socialism",
+    "Libertarian municipalism",
+    "Libertarian socialism",
+    "Market socialism",
+    "Narodnism",
+    "Neosocialism",
+    "Orthodox Marxism",
+    "Owenism",
+    "Participism",
+    "Saint-Simonianism",
+    "Socialism of the 21st Century",
+    "State socialism",
+    "Syndicalism",
+    "Technocracy",
+    "Third international theory",
+    "World State (Brave New World)"
+  ],
+  "quotationsReplaced": {
+    "Acéphaleism": {
+      "old": "We are ferociously religious.",
+      "oldAuthor": "Georges Bataille",
+      "new": "We are ferociously religious…",
+      "newAuthor": "Georges Bataille"
+    },
+    "Agrarian socialism": {
+      "old": "The land belongs to those who work it with their hands.",
+      "oldAuthor": "Emiliano Zapata Salazar",
+      "new": "…the lands, woods and waters usurped by the hacendados, científicos or caciques under the shadow of tyranny…",
+      "newAuthor": "Plan of Ayala (Emiliano Zapata and Otilio Montaño, 1911)"
+    },
+    "Blanquism": {
+      "old": "He who has iron, has bread.",
+      "oldAuthor": "Louis Auguste Blanqui",
+      "new": "Who has iron, has bread.",
+      "newAuthor": "Louis-Auguste Blanqui"
+    },
+    "Democratic Confederalism": {
+      "old": "Democratic Confederalism is a system that allows different peoples to live together in harmony and peace, respecting each other's cultures and identities.",
+      "oldAuthor": "Abdullah Öcalan",
+      "new": "Democratic confederalism is a non-state social paradigm. It is not controlled by a state.",
+      "newAuthor": "Abdullah Öcalan"
+    },
+    "Democratic socialism": {
+      "old": "The future belongs to the socialism which is democratic, to the democracy which is socialist.",
+      "oldAuthor": "Wilhelm Martin Philipp Christian Ludwig Liebknecht",
+      "new": "Socialism without democracy is pseudo-socialism, just as democracy without socialism is pseudo-democracy.",
+      "newAuthor": "Wilhelm Liebknecht"
+    },
+    "Fourierism": {
+      "old": "All repressed passion produces its counter-passion which is as malevolent as the natural passion would be beneficial.",
+      "oldAuthor": "François Marie Charles Fourier",
+      "new": "Far removed from the insipid calm whose charms are extolled by morality, the cabalistic spirit is the true destination of man.",
+      "newAuthor": "Charles Fourier"
+    },
+    "Langean socialism": {
+      "old": "Human needs, although originally derived from biological necessity, are thus a result of the existence of society and are conditioned by the stage of development which society has reached.",
+      "oldAuthor": "Oskar Ryszard Lange",
+      "new": "…it was his powerful challenge that forced the socialists to recognize the importance of an adequate system of economic accounting…",
+      "newAuthor": "Oskar Lange, on Ludwig von Mises"
+    },
+    "Libertarian municipalism": {
+      "old": "To speak of limits to growth under a capitalistic market economy is as meaningless as to speak of limits of warfare under a warrior society.",
+      "oldAuthor": "Murray Bookchin",
+      "new": "…a historically fundamental project, to render politics ethical in character and grassroots in organization.",
+      "newAuthor": "Murray Bookchin"
+    },
+    "Libertarian socialism": {
+      "old": "Socialism will be free, or it will not be at all.",
+      "oldAuthor": "Johann Rudolf Rocker",
+      "new": "Socialism will be free or it will not be at all.",
+      "newAuthor": "Rudolf Rocker"
+    },
+    "Owenism": {
+      "old": "Union and cooperation in war obviously increase the power of the individual a thousand fold. Is there the shadow of a reason why they should not produce equal effects in peace?",
+      "oldAuthor": "Robert Owen",
+      "new": "That manual labour, properly directed, is the source of all wealth, and of national prosperity.",
+      "newAuthor": "Robert Owen"
+    },
+    "Participism": {
+      "old": "There is nothing truthful, wise, humane, or strategic about confusing hostility to injustice and oppression, which is leftist, with hostility to science and rationality, which is nonsense.",
+      "oldAuthor": "Michael Albert",
+      "new": "Its guiding values are solidarity, diversity, equity, and self management.",
+      "newAuthor": "Michael Albert"
+    },
+    "Saint-Simonianism": {
+      "old": "Today, for the first time since the existence of societies, it is a matter of organizing a totally new system, of replacing the celestial with the terrestrial, the vague by the positive, and the poetic by the real.",
+      "oldAuthor": "Claude Henri de Rouvroy",
+      "new": "All men must behave as brothers toward one another.",
+      "newAuthor": "Henri de Saint-Simon"
+    },
+    "Socialism of the 21st Century": {
+      "old": "Capitalism is the road to hell, to the destruction of the world.",
+      "oldAuthor": "Hugo Chávez",
+      "new": "…we must have a new, renovated socialism of the 21st century, or we decide that life finishes on this planet.",
+      "newAuthor": "Hugo Chávez"
+    },
+    "Syndicalism": {
+      "old": "The proletariat alone embodies the creative forces of society. The bourgeoisie represents only the forces of decay.",
+      "oldAuthor": "Édouard Berth",
+      "new": "Socialism, i.e., revolutionary syndicalism, is a philosophy of the producers.",
+      "newAuthor": "Édouard Berth"
+    },
+    "Technocracy": {
+      "old": "We owe nothing in our origins to any political philosophers. We do owe a debt to a thousand American chemists, engineers, scientists, and technologists.",
+      "oldAuthor": "Howard Scott",
+      "new": "Technocracy has no political antecedents. It derives nothing from any of the historic political theorists such as Adam Smith, David Ricardo or Karl Marx.",
+      "newAuthor": "Technocracy Incorporated"
+    },
+    "Third international theory": {
+      "old": "For 40 years, I have not been the ruler. The authority has been with the people. They take nothing from me or add anything to me.",
+      "oldAuthor": "Muammar Muhammad Abu Minyar al-Gaddafi",
+      "new": "In this society, there are no wage-earners, but only partners.",
+      "newAuthor": "Muammar Gaddafi"
+    }
+  },
+  "descriptionsAdded": [
+    "Acéphaleism",
+    "Agrarian socialism",
+    "Benefactorism",
+    "Blanquism",
+    "Democratic Confederalism",
+    "Democratic socialism",
+    "Ego-Communism",
+    "Fourierism",
+    "Ingsoc",
+    "Libertarian municipalism",
+    "Libertarian socialism",
+    "Narodnism",
+    "Owenism",
+    "Participism",
+    "Saint-Simonianism",
+    "Socialism of the 21st Century",
+    "State socialism",
+    "Syndicalism",
+    "Technocracy",
+    "Third international theory",
+    "World State (Brave New World)"
+  ],
+  "cardsWithUnverifiedParts": [
+    "Agrarian socialism",
+    "Blanquism",
+    "Classical Marxism",
+    "Democratic Confederalism",
+    "Ego-Communism",
+    "Fourierism",
+    "Market socialism",
+    "Narodnism",
+    "Owenism",
+    "Participism",
+    "Technocracy"
+  ],
+  "leftForTheUser": {
+    "Dialectical Prometheanism": "Quotation by Orphéon Maris; only the user can give its source.",
+    "Immortalist Communism": "Curated card beside Dialectical Prometheanism on q_nsWorldwideParty. Its quotation matches Phil A. Neel, “Theory of the Party”, Ill Will, 6 September 2025 (https://illwill.com/theory-of-the-party); left for the user to confirm."
+  },
+  "countsAfter": {
+    "c4Complete": 122,
+    "incomplete": 100
+  }
+}
