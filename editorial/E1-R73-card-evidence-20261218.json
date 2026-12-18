@@ -1,0 +1,142 @@
+{
+  "round": "R73",
+  "edition": "U1.135",
+  "date": "2026-12-18",
+  "title": "Card evidence: the Liberal, conservative & corporatist family",
+  "status": "draft for review on the private test site; not approved, not published",
+  "scope": "Complete the C4 card standard for every card in the Liberal, conservative & corporatist family. Questions, routes, layout, icons and banners are unchanged.",
+  "cards": [
+    "Bismarckism",
+    "Classical conservatism",
+    "Conservative Liberalism",
+    "Dirigism",
+    "Distributism",
+    "Georgism",
+    "Liberal conservatism",
+    "Libertarian distributism",
+    "National conservatism",
+    "National distributism",
+    "National georgism",
+    "National liberalism",
+    "Neoconservatism",
+    "Neoliberalism",
+    "Ordoliberalism",
+    "Paleoconservatism",
+    "Paternalistic conservatism",
+    "Progressive liberalism",
+    "Religious Corporatism",
+    "Social corporatism",
+    "Social distributism",
+    "Social georgism",
+    "Social liberalism",
+    "Stakeholder capitalism",
+    "State capitalism",
+    "State corporatism",
+    "Third way",
+    "Tripartite corporatism",
+    "Yellow socialism"
+  ],
+  "quotationsReplacedOrCorrected": {
+    "Bismarckism": {
+      "old": "Preventive war is like committing suicide out of fear of death.",
+      "oldAuthor": "Otto Eduard Leopold von Bismarck",
+      "new": "As soon as the state concerns itself with these matters at all, however—and I believe that it is the state’s duty to concern itself—it must strive for the least expensive form…",
+      "newAuthor": "Otto von Bismarck"
+    },
+    "Classical conservatism": {
+      "old": "When ancient opinions and rules of life are taken away, the loss cannot possibly be estimated. From that moment, we have no compass to govern us, nor can we know distinctly to what port to steer.",
+      "oldAuthor": "Edmund Burke",
+      "new": "When ancient opinions and rules of life are taken away, the loss cannot possibly be estimated. From that moment we have no compass to govern us, nor can we know distinctly to what port we steer.",
+      "newAuthor": "Edmund Burke"
+    },
+    "Distributism": {
+      "old": "Men feel that cruelty to the poor is a kind of cruelty to animals. They never feel that it is an injustice to equals.",
+      "oldAuthor": "Gilbert Keith Chesterton",
+      "new": "Men feel that the cruelty to the poor is a kind of cruelty to animals. They never feel that it is injustice to equals; nay, it is treachery to comrades.",
+      "newAuthor": "Gilbert Keith Chesterton"
+    },
+    "Georgism": {
+      "old": "There are three ways by which an individual can get wealth: By work, by gift, and by theft. And, clearly, the reasons why the workers get so little is that the beggars and thieves get so much.",
+      "oldAuthor": "Henry George",
+      "new": "It is not necessary to confiscate land; it is only necessary to confiscate rent.",
+      "newAuthor": "Henry George"
+    },
+    "National liberalism": {
+      "old": "God grants liberty only to those who love it and are always ready to guard and defend it.",
+      "oldAuthor": "Daniel Webster",
+      "new": "…the German state and German freedom must be achieved simultaneously and through the same means.",
+      "newAuthor": "National Liberal Party, founding programme (1867)"
+    },
+    "Ordoliberalism": {
+      "old": "The processes peculiar to economic life in a free society make evident the fundamental superiority of the spontaneous order over the commanded order.",
+      "oldAuthor": "Wilhelm Röpke",
+      "new": "…the market economy is not everything. It must find its place within a higher order of things which is not ruled by supply and demand, free prices, and competition.",
+      "newAuthor": "Wilhelm Röpke"
+    },
+    "Paleoconservatism": {
+      "old": "A government's denial to its citizens of their right to limit citizenship on any grounds they see fit indicates not a democratic but an imperial order.",
+      "oldAuthor": "Paul Edward Gottfried",
+      "new": "This result follows Paul Gottfried’s account of paleoconservatism: a fixed human nature, an organic and cohesive idea of the good society, scepticism about mass democracy, deep suspicion of the modern administrative state, and a call for a radical change in foreign policy.",
+      "newAuthor": "Editorial description"
+    },
+    "Social distributism": {
+      "old": "To be clever enough to get all that money, one must be stupid enough to want it.",
+      "oldAuthor": "Gilbert Keith Chesterton",
+      "new": "To be smart enough to get all that money you must be dull enough to want it.",
+      "newAuthor": "Gilbert Keith Chesterton"
+    },
+    "Social georgism": {
+      "old": "Man is the only animal whose desires increase as they are fed, the only animal that is never satisfied.",
+      "oldAuthor": "Henry George",
+      "new": "…he is the only animal whose desires increase as they are fed; the only animal that is never satisfied.",
+      "newAuthor": "Henry George"
+    },
+    "Social liberalism": {
+      "old": "True individual freedom cannot exist without economic security and independence. People who are hungry and out of a job are the stuff of which dictatorships are made.",
+      "oldAuthor": "Franklin Delano Roosevelt",
+      "new": "We have come to a clear realization of the fact that true individual freedom cannot exist without economic security and independence. “Necessitous men are not free men.” People who are hungry and out of a job are the stuff of which dictatorships are made.",
+      "newAuthor": "Franklin Delano Roosevelt"
+    },
+    "Tripartite corporatism": {
+      "old": "Labor is not fighting for a larger slice of the national pie. Labor is fighting for a larger pie.",
+      "oldAuthor": "Walter Philip Reuther",
+      "new": "…the representatives of workers and employers, enjoying equal status with those of Governments, join with them in free discussion and democratic decision with a view to the promotion of the common welfare.",
+      "newAuthor": "International Labour Conference, Declaration of Philadelphia (1944)"
+    }
+  },
+  "descriptionsAdded": [
+    "Classical conservatism",
+    "Dirigism",
+    "Distributism",
+    "Georgism",
+    "Liberal conservatism",
+    "National conservatism",
+    "National distributism",
+    "National georgism",
+    "National liberalism",
+    "Neoconservatism",
+    "Neoliberalism",
+    "Ordoliberalism",
+    "Paleoconservatism",
+    "Paternalistic conservatism",
+    "Progressive liberalism",
+    "Social distributism",
+    "Social georgism",
+    "Social liberalism",
+    "Stakeholder capitalism",
+    "State capitalism",
+    "State corporatism",
+    "Third way",
+    "Tripartite corporatism",
+    "Yellow socialism"
+  ],
+  "cardsWithUnverifiedParts": [
+    "Conservative Liberalism",
+    "Liberal conservatism",
+    "National liberalism",
+    "Tripartite corporatism"
+  ],
+  "newEditorialDescriptions": [
+    "Paleoconservatism"
+  ]
+}
