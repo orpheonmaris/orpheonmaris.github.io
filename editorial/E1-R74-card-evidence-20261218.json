@@ -1,0 +1,162 @@
+{
+  "round": "R74",
+  "edition": "U1.136",
+  "date": "2026-12-18",
+  "title": "Card evidence: the National-authoritarian family",
+  "status": "draft for review on the private test site; not approved, not published",
+  "scope": "Complete the C4 card standard for every card in the National-authoritarian family. Questions, routes, layout, icons and banners are unchanged.",
+  "cards": [
+    "Agrarian nazism",
+    "Ba'athism",
+    "Bonapartism",
+    "Clerical Fascism",
+    "Esoteric Nazism",
+    "Falangism",
+    "Fascism",
+    "Fascist Futurism",
+    "Fiumanism",
+    "Fourth Political Theory",
+    "Left-eurasianism",
+    "Legionarism",
+    "Limonovism",
+    "National bolshevism",
+    "National Bolshevism (Laufenberg)",
+    "National Bolshevism (NBF)",
+    "National Bolshevism (Paetel)",
+    "National socialism",
+    "National syndicalism",
+    "Nazi maoism",
+    "Niekischism",
+    "Political Futurism",
+    "Reactionary Esotericism",
+    "Siegism",
+    "Strasserism",
+    "Superfascism",
+    "Tridemism",
+    "National syndicalism (JONS)"
+  ],
+  "quotationsReplacedOrCorrected": {
+    "Ba'athism": {
+      "old": "We did not adopt socialism out of books, abstractions, humanism, or pity, but rather out of need for the Arab working class is the mover of history in this period.",
+      "oldAuthor": "Michel Aflaq",
+      "new": "One Arab nation with an immortal mission.",
+      "newAuthor": "Arab Ba’ath Party, slogan prefacing the 1947 constitution"
+    },
+    "Falangism": {
+      "old": "One achieves true human dignity only when one serves. Only he is great who subjects himself to taking part in the achievement of a great task.",
+      "oldAuthor": "Jose Antonio Primo de Rivera",
+      "new": "Our State will be a totalitarian instrument in the service of the integrity of the Fatherland.",
+      "newAuthor": "Falange Española de las JONS, programme (1934)"
+    },
+    "Fascist Futurism": {
+      "old": "We love the indomitable bellicose patriotism that sets you apart; we love the national pride that guides your muscularly courageous race; we love the potent individualism that doesn't prevent you from opening your arms to individualists of every land, whether libertarians or anarchists.",
+      "oldAuthor": "Filippo Tommaso Marinetti",
+      "new": "This result follows Futurism as it merged into Italian Fascism: Marinetti’s nationalism and cult of technology, speed and war, with national identity built around a radically modern future rather than a restored past.",
+      "newAuthor": "Editorial description"
+    },
+    "Fourth Political Theory": {
+      "old": "Every society believes in its own myths and at the same time considers the myths of other peoples to be ridiculous nonsense.",
+      "oldAuthor": "Aleksandr Gelyevich Dugin",
+      "new": "This result follows Aleksandr Dugin’s “Fourth Political Theory” (2009): a proposed ideology beyond liberalism, communism and fascism that takes Dasein, rather than the individual, class or nation, as the subject of politics and opposes a unipolar liberal order with a world of civilizations.",
+      "newAuthor": "Editorial description"
+    },
+    "Left-eurasianism": {
+      "old": "People of different nations differ not so much in their way of life as in their attitude toward death.",
+      "oldAuthor": "Lev Nikolayevich Gumilev",
+      "new": "This result follows the pro-Soviet left wing of the émigré Eurasian movement, centred on Pyotr Suvchinsky and D. S. Mirsky in Paris (the Clamart group, 1928–29), which joined the idea of Russia-Eurasia as a distinct civilization to Marxism and support for Soviet socialism.",
+      "newAuthor": "Editorial description"
+    },
+    "Legionarism": {
+      "old": "A legionary Romania has thrust its roots, like those of a tree, into the flesh of our hearts.",
+      "oldAuthor": "Corneliu Zelea Codreanu",
+      "new": "This result follows the Legion of the Archangel Michael (Iron Guard) of Corneliu Zelea Codreanu: Romanian fascist politics of national rebirth through Orthodox Christian spirituality, disciplined militancy and sacrifice, joined to antisemitism and political violence.",
+      "newAuthor": "Editorial description"
+    },
+    "Limonovism": {
+      "old": "There's no longer any left or right. There's the system and the enemies of the system.",
+      "oldAuthor": "Eduard Veniaminovich Limonov",
+      "new": "This result follows Eduard Limonov and his National Bolshevik Party (1993–2007): radical nationalist and anti-capitalist provocation in avant-garde style, which in the 2000s turned to alliance with the liberal opposition in defence of free assembly and speech.",
+      "newAuthor": "Editorial description"
+    },
+    "National Bolshevism (NBF)": {
+      "old": "Russia! Nation! Empire!",
+      "oldAuthor": "National Bolshevik Front",
+      "new": "This result follows the Russian National Bolshevik Front, founded in 2006 by members who left Limonov’s party over its cooperation with the liberal opposition: national-imperial politics, alignment with Dugin’s Eurasianists and anti-liberal radicalism, with imperial power before socialist transformation.",
+      "newAuthor": "Editorial description"
+    },
+    "National syndicalism": {
+      "old": "Without the action of fascism, which has broken the hegemony of the reds and whites, our union movement would not exist.",
+      "oldAuthor": "Edmondo Rossoni",
+      "new": "This result follows Edmondo Rossoni’s fascist syndicalism of the 1920s: workers and employers joined in national syndicates of producers within one organization that kept its own power instead of becoming an organ of the state, until Rossoni’s confederation was broken up in 1928.",
+      "newAuthor": "Editorial description"
+    },
+    "Political Futurism": {
+      "old": "We intend to free this nation from its fetid cancer of professors, archaeologists, tour guides, and antiquarians.",
+      "oldAuthor": "Emilio Angelo Carlo Marinetti",
+      "new": "…we want to free this country from its fetid gangrene of professors, archaeologists, ciceroni and antiquarians.",
+      "newAuthor": "Filippo Tommaso Marinetti"
+    },
+    "Strasserism": {
+      "old": "We must take from the right nationalism without capitalism and from the left socialism without internationalism.",
+      "oldAuthor": "Gregor Strasser",
+      "new": "This result follows Otto Strasser’s “German socialism” and his Black Front (from 1930): a nationalist and socialist revolution against both the Weimar system and Hitler, with major industry and large estates taken out of private capitalist hands. Like Nazism, it was antisemitic.",
+      "newAuthor": "Editorial description"
+    },
+    "Superfascism": {
+      "old": "The legionary spirit is that fire of one who will choose the hardest road, who will fight to the death even when all is already lost.",
+      "oldAuthor": "Giulio Cesare Andrea Evola",
+      "new": "This result follows Julius Evola’s “superfascism”: an attempt to push Fascism beyond its modern and populist side toward Tradition, a sacred and hierarchical order led by an aristocratic, warrior elite.",
+      "newAuthor": "Editorial description"
+    },
+    "Tridemism": {
+      "old": "For forty years, I have devoted myself to the cause of the people's revolution with but one aim in view - the elevation of China to a position of freedom and equality among the nations.",
+      "oldAuthor": "Sun Yat-sen",
+      "new": "For forty years I have devoted myself to the cause of the people’s revolution with but one end in view, the elevation of China to a position of freedom and equality among the nations.",
+      "newAuthor": "Sun Yat-sen"
+    }
+  },
+  "newEditorialDescriptions": [
+    "Fascist Futurism",
+    "Fourth Political Theory",
+    "Left-eurasianism",
+    "Legionarism",
+    "Limonovism",
+    "National Bolshevism (NBF)",
+    "National syndicalism",
+    "Strasserism",
+    "Superfascism"
+  ],
+  "descriptionsAdded": [
+    "Agrarian nazism",
+    "Ba'athism",
+    "Clerical Fascism",
+    "Esoteric Nazism",
+    "Falangism",
+    "Fascism",
+    "Fascist Futurism",
+    "Fiumanism",
+    "Fourth Political Theory",
+    "Left-eurasianism",
+    "Limonovism",
+    "National bolshevism",
+    "National socialism",
+    "National syndicalism",
+    "Nazi maoism",
+    "Niekischism",
+    "Political Futurism",
+    "Siegism",
+    "Strasserism",
+    "Superfascism",
+    "Tridemism"
+  ],
+  "cardsWithUnverifiedParts": [
+    "Ba'athism",
+    "Bonapartism",
+    "Legionarism",
+    "National bolshevism",
+    "National Bolshevism (NBF)",
+    "National syndicalism",
+    "Strasserism",
+    "Superfascism"
+  ]
+}
