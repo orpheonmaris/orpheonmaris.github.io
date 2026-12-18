@@ -1,7 +1,7 @@
 {
  "id": "E1-R71-additions-20261217",
  "edition": "U1.133",
- "status": "draft awaiting the user's review; not published",
+ "status": "approved by the user on 2026-12-17 ('publish to the live site', after review on the private test site); published as U1.133",
  "date": "2026-12-17",
  "baseline": {
   "publishedEdition": "U1.132",
@@ -408,5 +408,6 @@
   "Ari’s review of the R69 Jacobinism card clause",
   "Neoliberalism card describes an income floor but is reached via q_needs = No",
   "C4 rounds for the remaining 128 older cards"
- ]
+ ],
+ "publishedDraftCommit": "305a386"
 }
