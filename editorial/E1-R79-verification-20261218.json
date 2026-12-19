@@ -1,0 +1,87 @@
+{
+  "round": "R79",
+  "edition": "U1.141",
+  "date": "2026-12-18",
+  "title": "Verification: UNVERIFIED notes in the National-authoritarian and Liberal, conservative & corporatist families",
+  "status": "draft for review on the private test site; not approved, not published",
+  "scope": "Check every UNVERIFIED note in two families against primary or authoritative sources; clear each note the check supports, and narrow or withdraw each clause it does not. Questions, routes, layout, icons and banners are unchanged.",
+  "cards": [
+    "Ba'athism",
+    "Bonapartism",
+    "Conservative Liberalism",
+    "Legionarism",
+    "Liberal conservatism",
+    "National bolshevism",
+    "National Bolshevism (NBF)",
+    "National liberalism",
+    "National syndicalism",
+    "Strasserism",
+    "Superfascism",
+    "Tripartite corporatism",
+    "Classical liberalism",
+    "Christian democracy",
+    "Social conservatism",
+    "Gaullism",
+    "Peronism",
+    "Nasserism"
+  ],
+  "notesCleared": [
+    "Ba'athism",
+    "Bonapartism",
+    "Conservative Liberalism",
+    "Legionarism",
+    "Liberal conservatism",
+    "National bolshevism",
+    "National Bolshevism (NBF)",
+    "National liberalism",
+    "National syndicalism",
+    "Strasserism",
+    "Superfascism",
+    "Tripartite corporatism",
+    "Classical liberalism",
+    "Christian democracy",
+    "Social conservatism",
+    "Gaullism",
+    "Peronism",
+    "Nasserism"
+  ],
+  "quotationsReplacedOrCorrected": {
+    "Legionarism": {
+      "old": "This result follows the Legion of the Archangel Michael (Iron Guard) of Corneliu Zelea Codreanu: Romanian fascist politics of national rebirth through Orthodox Christian spirituality, disciplined militancy and sacrifice, joined to antisemitism and political violence.",
+      "new": "This result follows the Legion of the Archangel Michael (Iron Guard) of Corneliu Zelea Codreanu: Romanian fascism rooted in nationalist, antisemitic and anti-communist milieus, joined to Orthodox Christian devotion and a cult of its martyrs."
+    },
+    "Superfascism": {
+      "old": "This result follows Julius Evola’s “superfascism”: an attempt to push Fascism beyond its modern and populist side toward Tradition, a sacred and hierarchical order led by an aristocratic, warrior elite.",
+      "new": "This result follows Julius Evola’s “superfascism”: an attempt to push Fascism beyond its modern and populist side toward Tradition, a sacred order opposed to modernity, liberalism, egalitarianism and democracy."
+    },
+    "Christian democracy": {
+      "old": "[Democracy] springs in its essentials from the inspiration of the Gospel and cannot subsist without it.",
+      "new": "Not only does the democratic state of mind stem from the inspiration of the Gospel, but it cannot exist without it."
+    },
+    "Nasserism": {
+      "old": "Within the Arab circle, there is a role wandering aimlessly in search of a hero.",
+      "new": "…a role wandering aimlessly about seeking an actor to play it."
+    }
+  },
+  "descriptionsNarrowed": [
+    "Legionarism",
+    "National bolshevism",
+    "National liberalism",
+    "Superfascism",
+    "Christian democracy",
+    "Social conservatism",
+    "Peronism",
+    "Nasserism"
+  ],
+  "withdrawnClaims": {
+    "Legionarism": "national rebirth; disciplined militancy; political violence",
+    "Superfascism": "aristocratic, warrior elite",
+    "Peronism": "labour as the movement's 'backbone'",
+    "Nasserism": "state-led development; 1955 translation wording",
+    "National liberalism": "protection for strategic national industries",
+    "Christian democracy": "solidarity; market economy with a social state",
+    "Social conservatism": "family (beyond marriage)"
+  },
+  "cardsWithUnverifiedParts": [],
+  "unverifiedCardsRemainingSiteWide": 44
+}

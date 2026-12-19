@@ -8,7 +8,7 @@ const U = v => JSON.stringify([v.quoteSource, v.descriptionSource]).includes('UN
 const FAMS = ['Sovereigntist', 'Other anti-property', 'Other pro-property'];
 
 test('R78: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.140');
+  assert.equal(data.version, 'U1.141');
   assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
 });
 test('R78: no UNVERIFIED note remains in the three families', () => {
@@ -23,5 +23,5 @@ test('R78: corrections and withdrawn claims', () => {
   assert.doesNotMatch(I['Megacorporatocracy'].quote, /company states/);
   assert.doesNotMatch(I['Nilssonianism'].description, /by force/);
   for (const n of ['Archeofuturism', 'Megacorporatocracy']) assert.equal(I[n].description, I[n].quote, n);
-  assert.equal(rec.unverifiedCardsRemainingSiteWide, 62);
+  assert.equal(rec.unverifiedCardsRemainingSiteWide, 62); // at R78
 });
