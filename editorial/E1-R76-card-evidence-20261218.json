@@ -3,7 +3,7 @@
   "edition": "U1.138",
   "date": "2026-12-18",
   "title": "Card evidence: the Sovereigntist family",
-  "status": "draft for review on the private test site; not approved, not published",
+  "status": "approved by the user on 2026-12-18 ('publish to the live site', after review on the private test site); published as U1.138",
   "scope": "Complete the C4 card standard for every card in the Sovereigntist family. Questions, routes, layout, icons and banners are unchanged.",
   "cards": [
     "Absolute monarchy",
@@ -48,5 +48,6 @@
   ],
   "verificationNotes": {
     "Noocracy": "Shorey wording at Republic 1.347c read directly on the Perseids page; the earlier UNVERIFIED note is cleared."
-  }
+  },
+  "publishedDraftCommit": "f7c9d6b"
 }
