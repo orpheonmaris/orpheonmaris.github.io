@@ -3,7 +3,7 @@
   "edition": "U1.140",
   "date": "2026-12-18",
   "title": "Verification: UNVERIFIED notes in the Sovereigntist, Other anti-property and Other pro-property families",
-  "status": "draft for review on the private test site; not approved, not published",
+  "status": "approved by the user on 2026-12-18 ('publish to the live site', after review on the private test site); published as U1.140",
   "scope": "Check every UNVERIFIED note in three families against primary or authoritative sources; clear each note that the check supports, and narrow or withdraw each clause it does not. Questions, routes, layout, icons and banners are unchanged.",
   "cards": [
     "Absolute monarchy",
@@ -62,5 +62,6 @@
     "Left-rothbardianism": "opposition to war"
   },
   "cardsWithUnverifiedParts": [],
-  "unverifiedCardsRemainingSiteWide": 62
+  "unverifiedCardsRemainingSiteWide": 62,
+  "publishedDraftCommit": "8bf8628"
 }
