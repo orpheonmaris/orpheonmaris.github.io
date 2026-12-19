@@ -8,15 +8,15 @@ const data=JSON.parse(readFileSync(resolve(root,'data/quiz-data.json'),'utf8'));
 const I=data.ideologies;
 const FAM='Left communist & libertarian Marxist';
 const family=Object.entries(I).filter(([,v])=>v.family===FAM);
-const UNDONE=['Dialectical Prometheanism','Immortalist Communism'];
+const UNDONE=[]; // R77: the two cards left for the user are now complete
 
 test('R67: edition and counts',()=>{
- assert.equal(data.version,'U1.138');
+ assert.equal(data.version,'U1.139');
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
  assert.equal(Object.keys(I).length,222);
 });
 
-test('R67: 24 of the 26 family cards carry description, description source and quotation',()=>{
+test('R67/R77: all 26 family cards carry description, description source and quotation',()=>{
  assert.equal(family.length,26);
  for(const [n,c] of family){
   if(UNDONE.includes(n)) continue;

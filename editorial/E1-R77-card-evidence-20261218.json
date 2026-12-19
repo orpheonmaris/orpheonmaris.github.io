@@ -1,0 +1,24 @@
+{
+  "round": "R77",
+  "edition": "U1.139",
+  "date": "2026-12-18",
+  "title": "Card evidence: the two cards left for the user",
+  "status": "draft for review on the private test site; not approved, not published",
+  "scope": "Complete the C4 card standard for Dialectical Prometheanism and Immortalist Communism after the user's confirmation of their sources. With this round every one of the 222 cards meets C4. Questions, routes, layout, icons and banners are unchanged.",
+  "cards": [
+    "Dialectical Prometheanism",
+    "Immortalist Communism"
+  ],
+  "userConfirmation": {
+    "Dialectical Prometheanism": "2026-12-18: the quotation is the user's own (Orphéon Maris) and is not published anywhere else; the card is its first publication.",
+    "Immortalist Communism": "2026-12-18: the user confirmed the quotation is from Phil A. Neel, 'Theory of the Party' (Ill Will, 6 September 2025); wording checked on the Ill Will page."
+  },
+  "quotationsReplacedOrCorrected": {},
+  "newEditorialDescriptions": [],
+  "descriptionsAdded": [
+    "Dialectical Prometheanism",
+    "Immortalist Communism"
+  ],
+  "cardsWithUnverifiedParts": [],
+  "c4Complete": "222 of 222"
+}

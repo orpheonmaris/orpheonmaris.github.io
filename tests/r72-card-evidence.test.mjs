@@ -8,7 +8,7 @@ const FAMILIES = ['Socialist', 'Other anti-property', 'Fictional regimes'];
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R72: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.138');
+  assert.equal(data.version, 'U1.139');
   assert.deepEqual(data.counts, { ideologies: 222, questions: 204, routes: 222, shared: 111, quarkOnly: 12, leftOnly: 40, curated: 59 });
 });
 test('R72: every card in the three families meets C4', () => {
@@ -33,9 +33,9 @@ test('R72: corrected quotations', () => {
 test('R72: editorial descriptions match their quotations', () => {
   for (const [n, v] of Object.entries(I)) if (v.quoteKind === 'description' && FAMILIES.includes(v.family)) assert.equal(v.description, v.quote, n);
 });
-test('R72: cards left for the user are untouched', () => {
+test('R72: cards left for the user were recorded, and R77 has since completed them', () => {
   for (const n of ['Dialectical Prometheanism', 'Immortalist Communism']) {
-    assert.ok(!I[n].quoteSource && !I[n].descriptionSource, n);
+    assert.ok(I[n].quoteSource && I[n].descriptionSource, n);
     assert.ok(rec.leftForTheUser[n], n);
   }
 });
