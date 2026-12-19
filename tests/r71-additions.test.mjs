@@ -14,8 +14,8 @@ const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
 
 test('R71: edition and counts',()=>{
- assert.equal(data.version,'U1.139');
- assert.match(js,/assetVersion\s*=\s*"U1\.139"/);
+ assert.equal(data.version,'U1.140');
+ assert.match(js,/assetVersion\s*=\s*"U1\.140"/);
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
  assert.match(html,/222 ideologies\. 204 questions\./);
  assert.equal(paths.size,222);

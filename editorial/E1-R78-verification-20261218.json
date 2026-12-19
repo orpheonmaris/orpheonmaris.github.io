@@ -1,0 +1,66 @@
+{
+  "round": "R78",
+  "edition": "U1.140",
+  "date": "2026-12-18",
+  "title": "Verification: UNVERIFIED notes in the Sovereigntist, Other anti-property and Other pro-property families",
+  "status": "draft for review on the private test site; not approved, not published",
+  "scope": "Check every UNVERIFIED note in three families against primary or authoritative sources; clear each note that the check supports, and narrow or withdraw each clause it does not. Questions, routes, layout, icons and banners are unchanged.",
+  "cards": [
+    "Absolute monarchy",
+    "Archeofuturism",
+    "Democratic Confederalism",
+    "Left-rothbardianism",
+    "Megacorporatocracy",
+    "Nilssonianism",
+    "Personal autocracy",
+    "Schmittianism",
+    "Islamism",
+    "Kemalism",
+    "Guardianship of the Jurist",
+    "Zapatismo"
+  ],
+  "notesCleared": [
+    "Absolute monarchy",
+    "Archeofuturism",
+    "Democratic Confederalism",
+    "Left-rothbardianism",
+    "Megacorporatocracy",
+    "Nilssonianism",
+    "Personal autocracy",
+    "Schmittianism",
+    "Islamism",
+    "Kemalism",
+    "Guardianship of the Jurist",
+    "Zapatismo"
+  ],
+  "quotationsReplacedOrCorrected": {
+    "Absolute monarchy": {
+      "old": "The prince is not subject to his law, nor to the laws of his predecessors, but well to his own just and reasonable conventions.",
+      "new": "The prince is not subject to his laws, nor to the laws of his predecessors, but well to his own just and reasonable conventions."
+    },
+    "Archeofuturism": {
+      "old": "This result follows Guillaume Faye’s Archeofuturism (1998): a reconciliation of archaic, hierarchical and ethnic values with radical techno-scientific futurism, expected to arise from the chaos of converging catastrophes and to be led by a technological elite.",
+      "new": "This result follows Guillaume Faye’s Archeofuturism (1998): a reconciliation of archaic, hierarchical and ethnic values with radical techno-scientific futurism, expected to arise from the chaos of converging catastrophes with openly inegalitarian social hierarchies."
+    },
+    "Megacorporatocracy": {
+      "old": "A deliberately constructed extreme case of corporate rule: one corporation or tightly controlled conglomerate holds both governing authority and extensive economic control, as in neoreactionary proposals for sovereign corporations (“Gov-Corps”) and historical company states.",
+      "new": "A deliberately constructed extreme case of corporate rule: one corporation or tightly controlled conglomerate holds both governing authority and extensive economic control, as in neoreactionary proposals for sovereign corporations (“Gov-Corps”)."
+    }
+  },
+  "descriptionsNarrowed": [
+    "Archeofuturism",
+    "Democratic Confederalism",
+    "Left-rothbardianism",
+    "Megacorporatocracy",
+    "Nilssonianism"
+  ],
+  "withdrawnClaims": {
+    "Archeofuturism": "led by a technological elite",
+    "Megacorporatocracy": "historical company states",
+    "Nilssonianism": "readiness to separate from rival communities by force",
+    "Democratic Confederalism": "communes and councils; coexistence of peoples",
+    "Left-rothbardianism": "opposition to war"
+  },
+  "cardsWithUnverifiedParts": [],
+  "unverifiedCardsRemainingSiteWide": 62
+}
