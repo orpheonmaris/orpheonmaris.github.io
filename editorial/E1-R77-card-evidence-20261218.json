@@ -3,7 +3,7 @@
   "edition": "U1.139",
   "date": "2026-12-18",
   "title": "Card evidence: the two cards left for the user",
-  "status": "draft for review on the private test site; not approved, not published",
+  "status": "approved by the user on 2026-12-18 ('publish to the live site', after review on the private test site); published as U1.139",
   "scope": "Complete the C4 card standard for Dialectical Prometheanism and Immortalist Communism after the user's confirmation of their sources. With this round every one of the 222 cards meets C4. Questions, routes, layout, icons and banners are unchanged.",
   "cards": [
     "Dialectical Prometheanism",
@@ -20,5 +20,6 @@
     "Immortalist Communism"
   ],
   "cardsWithUnverifiedParts": [],
-  "c4Complete": "222 of 222"
+  "c4Complete": "222 of 222",
+  "publishedDraftCommit": "096e46e"
 }
