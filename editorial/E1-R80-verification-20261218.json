@@ -3,7 +3,7 @@
   "edition": "U1.142",
   "date": "2026-12-18",
   "title": "Verification: UNVERIFIED notes in the Socialist and Anarchist families",
-  "status": "draft for review on the private test site; not approved, not published",
+  "status": "approved by the user on 2026-12-18 ('publish the live site', after review on the private test site); published as U1.142",
   "scope": "Check every UNVERIFIED note in two families against primary or authoritative sources; clear each note the check supports, and narrow or withdraw each clause it does not. Questions, routes, layout, icons and banners are unchanged.",
   "cards": [
     "Agrarian socialism",
@@ -75,5 +75,6 @@
     "Anarcha-feminism": "capitalism as a third linked hierarchy"
   },
   "cardsWithUnverifiedParts": [],
-  "unverifiedCardsRemainingSiteWide": 24
+  "unverifiedCardsRemainingSiteWide": 24,
+  "publishedDraftCommit": "16ef1ea"
 }
