@@ -1,0 +1,52 @@
+{
+  "round": "R76",
+  "edition": "U1.138",
+  "date": "2026-12-18",
+  "title": "Card evidence: the Sovereigntist family",
+  "status": "draft for review on the private test site; not approved, not published",
+  "scope": "Complete the C4 card standard for every card in the Sovereigntist family. Questions, routes, layout, icons and banners are unchanged.",
+  "cards": [
+    "Absolute monarchy",
+    "Aristocracy",
+    "Aristotelian timocracy",
+    "Caesaropapism",
+    "Cameralism",
+    "Distributist Reactionaryism",
+    "Divine monarchy",
+    "Feudal monarchy",
+    "Hereditary Monarchy",
+    "Kraterocracy",
+    "Neocameralism",
+    "Noocracy",
+    "Platonic timocracy",
+    "Reactionaryism",
+    "Schmittianism",
+    "Theocracy"
+  ],
+  "quotationsReplacedOrCorrected": {
+    "Feudal monarchy": {
+      "old": "The modern absolutism, which we find the most natural thing in the world, would have been quite beyond the dreams of the most absolute of kings.",
+      "oldAuthor": "Bertrand de Jouvenel des Ursins",
+      "new": "The king ought not to be subject to man, but to God, and to the law; for the law maketh the king.",
+      "newAuthor": "Henry de Bracton"
+    }
+  },
+  "newEditorialDescriptions": [],
+  "descriptionsAdded": [
+    "Absolute monarchy",
+    "Caesaropapism",
+    "Cameralism",
+    "Divine monarchy",
+    "Feudal monarchy",
+    "Hereditary Monarchy",
+    "Noocracy",
+    "Theocracy"
+  ],
+  "cardsWithUnverifiedParts": [
+    "Absolute monarchy",
+    "Schmittianism"
+  ],
+  "verificationNotes": {
+    "Noocracy": "Shorey wording at Republic 1.347c read directly on the Perseids page; the earlier UNVERIFIED note is cleared."
+  }
+}
