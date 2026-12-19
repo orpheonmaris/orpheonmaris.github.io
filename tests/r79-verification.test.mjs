@@ -8,14 +8,14 @@ const U = v => JSON.stringify([v.quoteSource, v.descriptionSource]).includes('UN
 const FAMS = ['National-authoritarian', 'Liberal, conservative & corporatist', 'Sovereigntist', 'Other anti-property', 'Other pro-property'];
 
 test('R79: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.141');
+  assert.equal(data.version, 'U1.142');
   assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
 });
 test('R79: no UNVERIFIED note remains in the five checked families', () => {
   for (const [n, v] of Object.entries(I)) if (FAMS.includes(v.family)) assert.ok(!U(v), n);
   assert.equal(rec.cards.length, 18);
   assert.equal(rec.notesCleared.length, 18);
-  assert.equal(rec.unverifiedCardsRemainingSiteWide, 44);
+  assert.equal(rec.unverifiedCardsRemainingSiteWide, 44); // at R79
 });
 test('R79: replaced quotations read in primary texts', () => {
   assert.match(I['Nasserism'].quote, /seeking an actor to play it/);

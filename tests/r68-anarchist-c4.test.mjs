@@ -12,9 +12,9 @@ const FAM='Anarchist';
 const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 
 test('R68: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.141');
- assert.match(js,/assetVersion\s*=\s*"U1\.141"/);
- assert.equal((html.match(/U1\.141/g)||[]).length,4);
+ assert.equal(data.version,'U1.142');
+ assert.match(js,/assetVersion\s*=\s*"U1\.142"/);
+ assert.equal((html.match(/U1\.142/g)||[]).length,4);
  assert.doesNotMatch(html,/U1\.129/);
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
 });
@@ -60,9 +60,9 @@ test('R68: wording corrected to the sources',()=>{
  assert.equal(q('Anarchism Without Adjectives').startsWith('In the anarchist milieu, communism, individualism, collectivism, mutualism'),true);
 });
 
-test('R68: unverified points are flagged on the card',()=>{
- const flagged=n=>/UNVERIFIED/.test(JSON.stringify([I[n].quoteSource,I[n].descriptionSource]));
- for(const n of ['Anarcho-primitivism','Especifismo','Illegalism','Market anarchism (Carson)','Post-Left Anarchism','Tuckerite Mutualism']) assert.ok(flagged(n),n);
+test('R68: points flagged UNVERIFIED at R68 were cleared by the R80 verification round',()=>{
+ const r80=JSON.parse(readFileSync(new URL('../editorial/E1-R80-verification-20261218.json',import.meta.url),'utf8'));
+ for(const n of ['Anarcho-primitivism','Especifismo','Illegalism','Market anarchism (Carson)','Post-Left Anarchism','Tuckerite Mutualism']) assert.ok(r80.notesCleared.includes(n),n);
 });
 
 test('R68: scope — description sources only in the three finished families',()=>{
