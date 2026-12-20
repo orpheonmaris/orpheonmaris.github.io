@@ -1,0 +1,29 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const data = JSON.parse(fs.readFileSync(new URL('../data/quiz-data.json', import.meta.url)));
+const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R83-question-explanations-20261220.json', import.meta.url)));
+const g = data.graph;
+
+test('R83: edition, counts and coverage', () => {
+  assert.equal(data.version, 'U1.145');
+  assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
+  assert.equal(Object.keys(rec.explanationsAdded).length, 90);
+  assert.equal(Object.values(g).filter(n => n.explanation).length, 142);
+});
+test('R83: each added explanation is on the live question and is short', () => {
+  for (const [q, t] of Object.entries(rec.explanationsAdded)) {
+    assert.equal(g[q].explanation, t, q);
+    assert.ok(t.length <= 260, q);
+  }
+  for (const q of rec.consideredAndLeftWithout) assert.equal(g[q].explanation, undefined, q);
+});
+test('R83: questions with the same wording carry the same explanation', () => {
+  const by = {};
+  for (const [q, n] of Object.entries(g)) (by[n.question] ||= []).push(n.explanation);
+  for (const [w, ex] of Object.entries(by)) assert.equal(new Set(ex).size, 1, w);
+});
+test('R83: explanations do not name results', () => {
+  const names = Object.keys(data.ideologies).filter(n => n.length > 6);
+  for (const [q, t] of Object.entries(rec.explanationsAdded)) for (const n of names) assert.ok(!t.includes(n), `${q}: ${n}`);
+});

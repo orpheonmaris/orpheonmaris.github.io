@@ -17,9 +17,9 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 
 test('R69: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.144');
- assert.match(js,/assetVersion\s*=\s*"U1\.144"/);
- assert.equal((html.match(/U1\.144/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
+ assert.equal(data.version,'U1.145');
+ assert.match(js,/assetVersion\s*=\s*"U1\.145"/);
+ assert.equal((html.match(/U1\.145/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
  assert.equal(Object.keys(g).length,204);assert.equal(paths.size,222);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
@@ -86,7 +86,9 @@ test('R69: new and reused wordings',()=>{
  // same wording, distinct nodes
  assert.equal(q('q_neoconWar'),q('q_bertWar'));assert.equal(q('q_geolibRent'),q('q_lvt'));assert.equal(q('q_libDist'),q('q_dist'));
  assert.equal(q('q_conNation'),q('q_natMarket'));
- for(const id of ['q_basicIncome','q_revolution','q_boardSeats','q_investment','q_neoconWar','q_geolibRent','q_libDist','q_conNation']) assert.equal(g[id].explanation,undefined,id);
+ for(const id of ['q_basicIncome','q_revolution','q_boardSeats','q_investment','q_neoconWar','q_libDist']) assert.equal(g[id].explanation,undefined,id);
+ // R83: q_geolibRent and q_conNation share their wording, and now their explanation, with q_lvt and q_natSocAuth
+ assert.equal(g.q_geolibRent.explanation,g.q_lvt.explanation);assert.equal(g.q_conNation.explanation,g.q_natSocAuth.explanation);
  // R70: q_abolish, q_hierarchy and q_rulesDiscretion gained explanations
  assert.match(data.ideologies.Jacobinism.description,/the sorter’s questions on revolution and on religion in public life are simplified route criteria/); // R82
 });

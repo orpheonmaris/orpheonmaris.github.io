@@ -12,7 +12,7 @@ const I=data.ideologies;
 const family=Object.entries(I).filter(([,v])=>v.family.startsWith('Vanguard')).map(([k])=>k);
 
 test('R66 edition and counts are unchanged apart from the version',()=>{
- assert.equal(data.version,'U1.144');
+ assert.equal(data.version,'U1.145');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[222,222,204]);
  assert.equal(family.length,18);
 });
