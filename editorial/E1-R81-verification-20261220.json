@@ -3,7 +3,7 @@
   "edition": "U1.143",
   "date": "2026-12-20",
   "title": "Verification: UNVERIFIED notes in the Left communist & libertarian Marxist family",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-20 ('publish to the live site', after review on the private test site); published as U1.143",
   "scope": "Check every UNVERIFIED note in the last family against primary or authoritative sources; clear each note the check supports, and narrow, replace or withdraw each clause it does not. Questions, routes, layout, icons and banners are unchanged.",
   "cards": [
     "Acid Communism",
@@ -96,5 +96,5 @@
     "Acid Communism": "read on the online reproduction and the Polish translation’s record, not in the printed K-PUNK"
   },
   "unverifiedCardsRemainingSiteWide": 0,
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "d2b31f4"
 }
