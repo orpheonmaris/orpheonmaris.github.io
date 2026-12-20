@@ -12,7 +12,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R64 edition and counts',()=>{
- assert.equal(data.version,'U1.143');
+ assert.equal(data.version,'U1.144');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared],[222,222,204,111]);
  assert.equal(paths.size,222);
 });
@@ -27,7 +27,7 @@ test('A4: State capitalism no longer requires choosing one powerful leader',()=>
  const p=paths.get('State capitalism');
  assert.match(p,/q_stateFunctions=Elected representatives/);
  assert.match(p,/q_needs=No > q_investment=State-owned companies$/); // R69: q_soe replaced by q_investment
- assert.match(paths.get('Social democracy'),/q_trad=No > q_revolution=No > .*q_needs=Yes > q_ecoLimits=No > q_womenPrimary=No > q_socCorp=No > q_boardSeats=Yes$/);
+ assert.match(paths.get('Social democracy'),/q_trad=No > q_revolution=No > .*q_ecoLimits=No > q_womenPrimary=No > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes$/); // R82: ecology and women's questions come before q_needs
  assert.match(paths.get('Autocratic capitalism'),/q_authWelf=No > q_klepto=No$/);
 });
 
@@ -62,5 +62,5 @@ test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
  const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));
  assert.equal(new Set(cells).size,425);
  assert.ok(cells.includes('result:Nilssonianism')&&cells.includes('question:q_separation'));
- assert.equal(layout.pro.crossings,4); // R71 relayout
+ assert.equal(layout.pro.crossings,5); // R71 relayout; R82: +1
 });

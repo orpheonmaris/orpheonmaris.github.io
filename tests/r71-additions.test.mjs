@@ -14,8 +14,8 @@ const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
 
 test('R71: edition and counts',()=>{
- assert.equal(data.version,'U1.143');
- assert.match(js,/assetVersion\s*=\s*"U1\.143"/);
+ assert.equal(data.version,'U1.144');
+ assert.match(js,/assetVersion\s*=\s*"U1\.144"/);
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
  assert.match(html,/222 ideologies\. 204 questions\./);
  assert.equal(paths.size,222);
@@ -25,7 +25,8 @@ test('R71: the 23 new questions match the approved wording and branching',()=>{
  assert.equal(Object.keys(spec).length,23);
  for(const [id,[q,choices]] of Object.entries(spec)){
   assert.equal(g[id].question,q,id);
-  assert.deepEqual(g[id].choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),choices,id);
+  const want=id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_needs']]:choices; // R82: q_needs now follows q_womenPrimary
+  assert.deepEqual(g[id].choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),want,id);
  }
  // shared wordings reused with separate nodes
  assert.equal(g.q_ecoLimitsLeft.question,g.q_ecoLimits.question);
@@ -47,7 +48,7 @@ test('R71: every new result has one route at the planned place',()=>{
   'Religious nationalism':/q_identityLevel=National > q_religiousHeritage=Yes$/,
   'Gaullism':/q_religiousHeritage=No > q_nationalPlans=Yes$/,
   'Kemalism':/q_revolution=Yes > q_laicism=Yes$/,
-  'Green politics':/q_needs=Yes > q_ecoLimits=Yes$/,
+  'Green politics':/q_lvt=No > q_ecoLimits=Yes$/, // R82
   'Liberal feminism':/q_ecoLimits=No > q_womenPrimary=Yes$/,
   'Peronism':/q_corpo=Yes > q_labourMovement=Yes$/,
   'Eco-fascism':/q_raceLarp=No > q_wildNature=Yes$/,
@@ -114,5 +115,5 @@ test('R71: new answers have their own icons and the layout has no extended arrow
   for(const [q,n] of Object.entries(g)){const a=pos.get('question:'+q);if(!a)continue;
    for(const c of n.choices){const b=pos.get(key(c));assert.ok(b,key(c));assert.equal(Math.max(Math.abs(a.column-b.column),Math.abs(a.row-b.row)),1,`${q} -> ${key(c)}`)}}
  }
- assert.equal(layout.pro.crossings,4);assert.equal(layout.anti.crossings,4);
+ assert.equal(layout.pro.crossings,5);assert.equal(layout.anti.crossings,4); // R82: pro +1
 });

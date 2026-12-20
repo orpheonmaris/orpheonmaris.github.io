@@ -8,7 +8,7 @@ const U = v => JSON.stringify([v.quoteSource, v.descriptionSource]).includes('UN
 const FAMS = ['National-authoritarian', 'Liberal, conservative & corporatist', 'Sovereigntist', 'Other anti-property', 'Other pro-property'];
 
 test('R79: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.143');
+  assert.equal(data.version, 'U1.144');
   assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
 });
 test('R79: no UNVERIFIED note remains in the five checked families', () => {

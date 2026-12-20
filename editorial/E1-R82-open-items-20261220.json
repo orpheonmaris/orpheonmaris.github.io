@@ -1,0 +1,47 @@
+{
+  "round": "R82",
+  "edition": "U1.144",
+  "date": "2026-12-20",
+  "title": "Open items: Jacobinism route clause, the basic-needs question, and the place of Green politics and Liberal feminism",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "decisions": "Chosen by the user on 2026-12-20 from three options put to him: name both route questions on the Jacobinism card; explain the basic-needs question rather than change the Neoliberalism card; ask the ecology and women's-subordination questions before the basic-needs question.",
+  "changes": [
+    {
+      "item": "R69-D06 Jacobinism clause",
+      "change": "“the sorter’s question on revolution is a simplified route criterion” → “the sorter’s questions on revolution and on religion in public life are simplified route criteria”, since the route also passes q_laicism = No."
+    },
+    {
+      "item": "Neoliberalism / q_needs",
+      "change": "q_needs gains an explanation: Yes means guaranteeing basic needs such as health care, housing and a decent income as a matter of right; a modest cash floor alone, such as a negative income tax, counts as No. The Neoliberalism card (Friedman’s negative income tax) is unchanged, and no route moves."
+    },
+    {
+      "item": "Green politics and Liberal feminism",
+      "change": "q_lvt No → q_ecoLimits (Yes → Green politics) → q_womenPrimary (Yes → Liberal feminism) → q_needs (Yes → q_socCorp; No → q_investment). Both results are now reachable whatever the answer on basic needs; the thirteen results after q_needs gain two No answers on their routes."
+    },
+    {
+      "item": "Tree layout (pro)",
+      "change": "Seven cells moved to keep every edge adjacent: q_ecoLimits (3,7), Green politics (3,8), q_needs (1,6), q_investment (2,7), Dirigism (2,8), Jacobinism (5,8), Kemalism (3,6). Diagonal crossings rise from 4 to 5; no layout with 4 was found by an exhaustive search over the moved subtrees."
+    }
+  ],
+  "unchanged": "Questions 204, results 222, one route each; no card text changes other than the Jacobinism clause.",
+  "affectedRoutes": [
+    "Dirigism",
+    "Futarchy",
+    "Green politics",
+    "Liberal feminism",
+    "National liberalism",
+    "Neoliberalism",
+    "Ordoliberalism",
+    "Progressive liberalism",
+    "Social corporatism",
+    "Social democracy",
+    "Social liberalism",
+    "Stakeholder capitalism",
+    "State capitalism",
+    "Third way",
+    "Tripartite corporatism",
+    "Jacobinism",
+    "Kemalism"
+  ],
+  "publishedDraftCommit": null
+}
