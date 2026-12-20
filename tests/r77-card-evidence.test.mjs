@@ -7,7 +7,7 @@ const I = data.ideologies;
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R77: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.142');
+  assert.equal(data.version, 'U1.143');
   assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
 });
 test('R77: every one of the 222 cards meets C4', () => {
