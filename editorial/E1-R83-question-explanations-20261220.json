@@ -3,7 +3,7 @@
   "edition": "U1.145",
   "date": "2026-12-20",
   "title": "Question explanations",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-20 ('publish to the live site', after review on the private test site); published as U1.145",
   "request": "“Explaining the questions. Only 52 of the 204 questions have an explanation” Work on this.",
   "criteria": "A1 (a newcomer can answer every question honestly) weighed against A5 (no needless explanation). An explanation was added only where it defines a term the wording relies on, or draws a line the wording does not show; explanations that would only restate the question were not added.",
   "method": "All 152 unexplained questions were drafted, each checked against the results its answers lead to so that the explanation describes the line the route actually draws without naming or steering toward a result. 62 drafts were then withdrawn under A5 as restating the question, including the four R70 had judged clear (q_basicIncome, q_revolution, q_boardSeats, q_investment). Questions that share a wording share an explanation.",
@@ -168,5 +168,5 @@
     "q_authSoc = No leads to Ujamaa, whose villages were in practice formed under a party-state; whether Ujamaa belongs on the centralized branch is a routing question, not changed here.",
     "q_privateProperty = No also leads to Tridemism and the Fiume and Futurist programmes, which kept much private property; the explanation describes the line as social, public or cooperative ownership being the economy’s basis, and the placement of those results is left for a routing round."
   ],
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "62cec08"
 }
