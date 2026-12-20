@@ -3,7 +3,7 @@
   "edition": "U1.144",
   "date": "2026-12-20",
   "title": "Open items: Jacobinism route clause, the basic-needs question, and the place of Green politics and Liberal feminism",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-20 ('publish to the live site', after review on the private test site); published as U1.144",
   "decisions": "Chosen by the user on 2026-12-20 from three options put to him: name both route questions on the Jacobinism card; explain the basic-needs question rather than change the Neoliberalism card; ask the ecology and women's-subordination questions before the basic-needs question.",
   "changes": [
     {
@@ -43,5 +43,5 @@
     "Jacobinism",
     "Kemalism"
   ],
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "73c27f9"
 }
