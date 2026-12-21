@@ -3,7 +3,7 @@
   "edition": "U1.148",
   "date": "2026-12-20",
   "title": "Adherent route test, part 3: De Leonism, the traditions and nation questions, investment before basic needs, and four results removed",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-20 ('Upload to the live site', after review on the private test site); published as U1.148",
   "request": "“Testing real views against the tree.” Continue this. Then, after review: “Get rid of green politics and liberalism feminism as they are entirely compatible with multiple already existing ideologies. For De Leonism bear in mind that dictatorship of the proletariat doesn’t mean traditional dictatorship, would they support the Marxian concept? The new question on traditions and institutions is better but the “new social order” part makes it sound inherently revolutionary and like it doesn’t allow for liberalism. Get rid of eco-socialism and socialist feminism for the same reason as the liberal ones.”",
   "changes": [
     {
@@ -77,5 +77,5 @@
   ],
   "remainingFindings": [],
   "unchanged": "Results 218 and questions 200 after the four removals (one question also removed and one added for De Leonism); one route each; no other card text changed.",
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "32fab4c"
 }
