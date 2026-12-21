@@ -15,9 +15,9 @@ walk(data.start);
 const route=(name)=>paths.get(name).map(([q,a])=>`${q}=${a}`).join(' > ');
 
 test('R62 edition and counts',()=>{
- assert.equal(data.version,'U1.149');
- assert.equal(data.counts.questions,200);
- assert.equal(Object.keys(g).length,200);
+ assert.equal(data.version,'U1.150');
+ assert.equal(data.counts.questions,199);
+ assert.equal(Object.keys(g).length,199);
  assert.equal(paths.size,218);
 });
 
@@ -40,8 +40,8 @@ test('national-revolutionary currents that keep market exchange sit on the marke
 });
 
 test('Third International Theory leaves the centralized-state branch',()=>{
- assert.match(route('Third international theory'),/q_markets=No > .*q_authSoc=No > .*q_unions=No > q_natSocLib=Yes$/);
- assert.match(route('Libertarian socialism'),/q_unions=No > q_natSocLib=No$/);
+ assert.match(route('Third international theory'),/q_markets=No > .*q_authSoc=No > .*q_participation=No > q_natSocLib=Yes$/ /* R88: q_unions removed */);
+ assert.match(route('Libertarian socialism'),/q_participation=No > q_natSocLib=No$/);
  assert.equal(g.q_classStruggleTool,undefined);
  assert.match(route('National Bolshevism (Paetel)'),/q_natSocAuth=Yes > q_nationalCouncils=Yes$/);
 });
@@ -56,7 +56,7 @@ test('no new question wording: the two new nodes repeat the site’s own questio
 
 test('Spartacism moves to the council side; parliament question separates it from KAPD-style dualism',()=>{
  assert.match(route('Spartacism (Luxemburgism)'),/q_demCent=No > q_councilNationalWar=No > q_partyElites=Yes > q_parliamentaryAgitation=Yes$/);
- assert.match(route('Council Communism (Organizational Dualism)'),/q_partyElites=Yes > q_parliamentaryAgitation=No > q_councilCulture=No$/); // R85: Situationism now splits here
+ assert.match(route('Council Communism (Organizational Dualism)'),/q_partyElites=Yes > q_parliamentaryAgitation=No$/); // R85: Situationism split here; R88: it splits from Unitarism instead
  assert.match(route('Italian Left-Communism (Battaglia)'),/q_demCent=Yes > .*q_organic=No$/);
 });
 
@@ -71,7 +71,7 @@ test('both diagrams hold one cell per node with adjacent edges',()=>{
  const key=c=>c.type==='question'?`question:${c.id}`:`result:${c.ideology}`;
  const cells=new Map();
  for(const side of ['pro','anti'])for(const c of layout[side].cells)cells.set(c.key,[side,c.column,c.row]);
- assert.equal(cells.size,417);
+ assert.equal(cells.size,416);
  assert.ok(!cells.has('question:q_classStruggleTool'));
  for(const [q,n] of Object.entries(g))for(const c of n.choices){
   const a=cells.get(`question:${q}`),b=cells.get(key(c));

@@ -8,9 +8,9 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R85: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.149');
-  assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
-  assert.equal(paths.size, 218); assert.equal(Object.keys(g).length, 200);
+  assert.equal(data.version, 'U1.150');
+  assert.deepEqual(data.counts, {ideologies:218,questions:199,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,199);
 });
 test('R85: the conservative welfare question asks about broad social protection', () => {
   assert.equal(g.q_safetyNet.question, 'Should the state provide broad social protection beyond a minimal safety net?');
@@ -19,18 +19,18 @@ test('R85: the conservative welfare question asks about broad social protection'
   for (const n of ['Paternalistic conservatism', 'Christian democracy', 'Muslim democracy']) assert.match(paths.get(n), /q_safetyNet=Yes/, n);
 });
 test('R85: Situationism sits with the council communists', () => {
-  assert.match(paths.get('Situationism'), /q_dotp=Yes > .*q_partyElites=Yes > q_parliamentaryAgitation=No > q_councilCulture=Yes$/);
-  assert.match(paths.get('Council Communism (Organizational Dualism)'), /q_councilCulture=No$/);
+  assert.match(paths.get('Situationism'), /q_dotp=Yes > .*q_partyElites=No > q_councilCulture=Yes$/ /* R88 */);
+  assert.match(paths.get('Council Communism (Organizational Dualism)'), /q_parliamentaryAgitation=No$/ /* R88 */);
   assert.equal(g.q_councilCulture.question, g.q_nsCulture.question);
   assert.equal(g.q_councilCulture.explanation, g.q_nsCulture.explanation);
   assert.equal(g.q_nsCulturalRevolt, undefined);
-  assert.match(paths.get('Acid Communism'), /q_nsCulture=Yes > q_nsDreams=No$/);
+  assert.match(paths.get('Acid Communism'), /q_nsCulture=Yes$/ /* R88: Surrealism moved */);
 });
 test('R85: the transitional-power question names the dictatorship of the proletariat, not a state', () => {
   assert.equal(g.q_dotp.question, 'Should a transitional power of the working class, a dictatorship of the proletariat, rule after the revolution?');
-  assert.match(g.q_dotp.explanation, /through a party state or through workers’ councils\. No means the revolution should abolish class rule at once/);
+  assert.match(g.q_dotp.explanation, /through a party state or through workers’ councils\. .*The third means the revolution should abolish class rule at once/ /* R88 */);
   for (const n of ['Council Communism (Organizational Unitarism)', 'Council Communism (Organizational Dualism)', 'Situationism', 'Marxism-Leninism', 'Orthodox Trotskyism']) assert.match(paths.get(n), /q_dotp=Yes/, n);
-  for (const n of ['Anarcho-communism', 'Communization (Endnotes)', 'Camattism']) assert.match(paths.get(n), /q_dotp=No/, n);
+  for (const n of ['Anarcho-communism', 'Communization (Endnotes)', 'Camattism']) assert.match(paths.get(n), /q_dotp=No: class rule/, n); // R88: three answers
 });
 test('R85: Mao-Spontex sits with the Maoists', () => {
   assert.match(paths.get('Mao-Spontex'), /q_dotp=Yes > .*q_laborAristocracy=No > q_nsCulturalRevolution=Yes$/);
@@ -44,5 +44,5 @@ test('R85: layout adjacency and crossings', () => {
     assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1);
   }
   assert.ok(!at.has('question:q_nsCulturalRevolt'));
-  assert.equal(layout.anti.crossings, 5); assert.equal(layout.pro.crossings, 5);
+  assert.equal(layout.anti.crossings,0); assert.equal(layout.pro.crossings, 5);
 });

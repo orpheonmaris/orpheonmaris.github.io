@@ -12,10 +12,10 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R63 edition and counts (updated for R64)',()=>{
- assert.equal(data.version,'U1.149');
- assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[218,218,200]);
- assert.equal(Object.keys(I).length,218);assert.equal(paths.size,218);assert.equal(Object.keys(g).length,200);
- const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));assert.equal(new Set(cells).size,417);
+ assert.equal(data.version,'U1.150');
+ assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[218,218,199]);
+ assert.equal(Object.keys(I).length,218);assert.equal(paths.size,218);assert.equal(Object.keys(g).length,199);
+ const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));assert.equal(new Set(cells).size,416);
 });
 
 test('B5: joke results and their single-answer questions are gone',()=>{
@@ -23,7 +23,7 @@ test('B5: joke results and their single-answer questions are gone',()=>{
  for(const q of ['q_leninism','q_redMarket','q_weak'])assert.equal(g[q],undefined);
  assert.match(paths.get('Kraterocracy'),/q_sovereignType=Strength$/);
  assert.match(paths.get('Agorism'),/q_withdrawalStrategy=Counter-economic trade$/);
- assert.match(paths.get('Leninism'),/q_unionAdministration=No > q_natLib=Yes > q_peasantPower=Yes$/);
+ assert.match(paths.get('Leninism'),/q_unionAdministration=No > q_unitedFront=Yes > q_sovietBureaucracy=No$/ /* R88 */);
 });
 
 test('rewritten cards carry sources',()=>{
@@ -46,5 +46,5 @@ test('replacement banners exist and are referenced with a new cache key',()=>{
 test('D5: byline in footer and author metadata',()=>{
  assert.match(html,/<meta name="author" content="Orphéon Maris">/);
  assert.match(html,/Ideology Sorter · by Orphéon Maris · GPL-3\.0 · 2026/);
- assert.match(html,/218 ideologies\. 200 questions\./);
+ assert.match(html,/218 ideologies\. 199 questions\./);
 });
