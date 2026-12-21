@@ -3,7 +3,7 @@
   "edition": "U1.149",
   "date": "2026-12-20",
   "title": "Second, independent route audit, part 1: pro-property findings",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-20 ('Okay now publish the draft to the live site', after review on the private test site); published as U1.149",
   "request": "“A second, independent route audit” Do this now. Decisions given on 2026-12-20: Neoliberalism — rescope the card; Nazi maoism — verify, then move; Rothbard split — reword the question; removals of Megacorporatocracy, Autocratic capitalism, Corporatocracy and Tripartite corporatism — not chosen (all kept).",
   "method": "Two independent agents, given no earlier findings, walked every route of the pro-property (108 results) and anti-property (110 results) trees against the rubric (A1–A4, B3) and checked doctrine against sources. Their findings were checked again before any change; this round makes the pro-property changes that were confirmed and decided. The anti-property findings follow in R88.",
   "changes": [
@@ -130,5 +130,5 @@
     "IA-P36 Ordoliberalism"
   ],
   "unchanged": "Results 218, questions 200, one route each.",
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "c31ab63"
 }
