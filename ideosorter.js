@@ -122,8 +122,6 @@
     "q_investment:private firms and markets": "/assets/left/buttons/trade.svg",
     "q_rulesDiscretion:fixed rules": "/assets/icons/custom/fixed-rules.svg",
     "q_rulesDiscretion:official discretion": "/assets/icons/custom/official-discretion.svg",
-    "q_dotp:no: a pluralist democratic state should carry the transition": "/assets/quark/buttons/parliament.svg",
-    "q_dotp:no: class rule should be abolished at once": "/assets/quark/buttons/nostate.svg",
   };
 
 

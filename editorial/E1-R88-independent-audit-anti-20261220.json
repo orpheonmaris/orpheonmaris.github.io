@@ -11,25 +11,25 @@
       "id": "IA-A1",
       "severity": "S1",
       "criterion": "A4",
-      "node": "q_dotp; Eurocommunism",
-      "change": "The dictatorship-of-the-proletariat question now has three answers: Yes; “No: a pluralist democratic state should carry the transition” (⇒ Eurocommunism); “No: class rule should be abolished at once” (→ the existing non-state branch). q_pluralistAlliance is removed; q_stalinCope = Yes now leads to q_socialistMarkets. Before, a Eurocommunist had to affirm the dictatorship of the proletariat that the French, Italian and Spanish parties had renounced.",
+      "node": "q_dotp, q_democraticState; Eurocommunism",
+      "change": "q_dotp keeps two answers; its explanation now says No covers both a democratic transition with competing parties and the abolition of class rule at once. New question at q_dotp = No: “Should the transition to socialism run through a democratic state in which rival parties go on competing?” Yes ⇒ Eurocommunism; No → the existing non-state branch (q_nsClassStruggle). q_pluralistAlliance is removed; q_stalinCope = Yes now leads to q_socialistMarkets. Before, a Eurocommunist had to affirm the dictatorship of the proletariat that the French, Italian and Spanish parties had renounced. (A first version gave q_dotp three answers; replaced at the user’s request on 2026-12-20.)",
       "evidence": "Louis Althusser, “On the 22nd Congress of the French Communist Party” (1977), marxists.org: the congress dealt with the crisis of the movement “in the guise of ‘abandonment of the dictatorship of the proletariat’”. Contemporary anti-revisionist records on marxists.org (Encyclopedia of Anti-Revisionism On-Line) report that the 22nd Congress (February 1976) formally dropped the slogan for “a democratic road to socialism”. Cambridge Review of Politics article “How the Eurocommunists Interpret Democracy”: the communists of Italy, France and Spain banished the phrase (extract only read)."
     },
     {
       "id": "IA-A2",
       "severity": "S2",
       "criterion": "A4",
-      "node": "q_natLib, q_unitedFront; Italian Left-Communism (Programma), (Battaglia)",
-      "change": "q_natLib (“Can national liberation still advance proletarian revolution…?”) removed. It forced Programma to deny the support Bordiga’s current gave anti-colonial revolutions. New question at q_unionAdministration = No: “Should communist parties make united fronts with reformist workers’ parties?” No → q_organic (Programma / Battaglia); Yes → the Leninist and Trotskyist results.",
-      "evidence": "Rome Theses (Bordiga and Terracini, 1922), Spanish text on marxists.org, theses 36 and 40: the party proposes a “frente único sindical” and avoids “ofrecer una alianza a los socialdemócratas” and joint leading committees with other parties. Internationalist Communist Tendency, “Trotsky and the Internationalist Communist Left” (leftcom.org, 2000): the Italian Left fought the Comintern’s united front with social-democratic leaders and applied only the “united front from below”. Comintern, Theses on the United Front (December 1922). Not reviewed: the 1944 PCInt appeal for a “United Proletarian Front Against the War” (leftcom.org), which should be read to confirm Battaglia’s later answer."
+      "node": "q_unitedFront, q_natLib; Italian Left-Communism (Programma), (Battaglia)",
+      "change": "New question at q_unionAdministration = No: “Should communist parties make united fronts with reformist workers’ parties?” Yes → q_peasantPower (Leninism and the Trotskyist results); No → q_natLib. q_natLib is reworded without “still” (“Can national liberation struggles of colonized or oppressed peoples advance the proletarian revolution?”) and now separates the two Italian Left results: Yes ⇒ Programma, No ⇒ Battaglia. It replaces q_organic. Before, q_natLib = No was required for both, which forced Programma to deny the colonial revolutions Bordiga’s 1952 platform supported. (The user asked on 2026-12-20 that national liberation stay a question in the test.)",
+      "evidence": "Rome Theses (Bordiga and Terracini, 1922), Spanish text on marxists.org, theses 36 and 40: the party proposes a “frente único sindical” and avoids “ofrecer una alianza a los socialdemócratas” and joint leading committees with other parties. Internationalist Communist Tendency, “Trotsky and the Internationalist Communist Left” (leftcom.org, 2000): the Italian Left fought the Comintern’s united front with social-democratic leaders and applied only the “united front from below”. Comintern, Theses on the United Front (December 1922). Not reviewed: the 1944 PCInt appeal for a “United Proletarian Front Against the War” (leftcom.org), which should be read to confirm Battaglia’s later answer. Bordiga’s 1952 platform, point II.9, as quoted by Damen (“Points of Disagreement…”, Battaglia Comunista no. 5, March 1952, marxists.org): linking the Russian struggle to mobilising “the colonial peoples against white imperialism”. Battaglia’s basic positions include that Rosa Luxemburg, not Lenin, was right on the national question (Wikipedia summary, citing the party’s positions; primary text not read)."
     },
     {
       "id": "IA-A3",
       "severity": "S2",
       "criterion": "A4",
-      "node": "q_peasantPower, q_sovietBureaucracy; Leninism",
-      "change": "q_peasantPower (“Can the peasantry exercise independent revolutionary power alongside the proletariat?”) replaced by “Did a bureaucracy take political power from the working class in the Soviet Union after Lenin?” (No ⇒ Leninism; Yes → q_dws and the Trotskyist results). The old question tied Leninism to the 1905 formula that Lenin himself dropped in April 1917.",
-      "evidence": "V. I. Lenin, Letters on Tactics (April 1917), First Letter, marxists.org: of the “revolutionary-democratic dictatorship of the proletariat and the peasantry”, “This formula is already antiquated.”"
+      "node": "q_peasantPower; Leninism and the Trotskyist results",
+      "change": "q_peasantPower restored as the split between Leninism and the Trotskyist results, now with an explanation, and moved to q_unitedFront = Yes: Yes ⇒ Leninism; No → q_dws. The first R88 version replaced it with a question about the Soviet bureaucracy after Lenin, which presupposed Lenin’s answer to events after his death; replaced at the user’s request. On re-reading, the audit’s claim that Lenin dropped the peasant formula overstated the case: in April 1917 he called it antiquated because it had already become a reality in the soviets.",
+      "evidence": "V. I. Lenin, Letters on Tactics (April 1917), marxists.org: “The revolutionary-democratic dictatorship of the proletariat and the peasantry” has already become a reality in the Russian revolution; “This formula is already antiquated.” Leon Trotsky, The Permanent Revolution (1930), ch. 10, marxists.org: however great the revolutionary role of the peasantry, “it nevertheless cannot be an independent role and even less a leading one”; ch. 3 names this counterposing of slogans as the difference between the permanent and the Leninist standpoints."
     },
     {
       "id": "IA-A4",
@@ -60,7 +60,7 @@
       "severity": "S3",
       "criterion": "layout",
       "node": "Anti-property tree layout",
-      "change": "The q_nsLeadership and q_foco subtrees were re-placed with the R71 solver and several small groups placed by local search. Every edge adjacent; anti-tree crossings fall from 5 to 0; size stays 15 × 18. Two new answer icons mapped by meaning (parliament; no state)."
+      "change": "The q_nsLeadership, q_foco and q_nsWomen subtrees were re-placed with the R71 solver and several small groups placed by local search. Every edge adjacent; anti-tree crossings fall from 5 to 1; size stays 15 × 18."
     }
   ],
   "checkedAndKept": [
@@ -79,6 +79,6 @@
       "reason": "q_communism’s three-part wording, q_weed’s “all conflict”, Saint-Simonianism vs Technocracy, Bellamy, Agrarian socialism vs Narodnism, anarchist gating, Individualist Anarchism, Khrushchev/Brezhnev, Limonovism, q_markets “lasting”, Classical vs Orthodox Marxism, Mao-Spontex, Battaglia and Chuang cards, and minor items."
     }
   ],
-  "unchanged": "Results 218 (one route each). Questions 199 (four removed, three added).",
+  "unchanged": "Results 218 (one route each). Questions 200 (q_pluralistAlliance, q_organic and q_unions removed; q_unitedFront, q_democraticState and q_unionNeutrality added; q_nsDreams renamed q_dreams).",
   "publishedDraftCommit": null
 }

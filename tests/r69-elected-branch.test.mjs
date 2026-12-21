@@ -20,8 +20,8 @@ test('R69: edition, pins and counts',()=>{
  assert.equal(data.version,'U1.150');
  assert.match(js,/assetVersion\s*=\s*"U1\.150"/);
  assert.equal((html.match(/U1\.150/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
- assert.deepEqual(data.counts,{ideologies:218,questions:199,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
- assert.equal(Object.keys(g).length,199);assert.equal(paths.size,218);
+ assert.deepEqual(data.counts,{ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+ assert.equal(Object.keys(g).length,200);assert.equal(paths.size,218);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
 });
 

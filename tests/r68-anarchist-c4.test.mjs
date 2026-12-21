@@ -16,7 +16,7 @@ test('R68: edition, pins and counts',()=>{
  assert.match(js,/assetVersion\s*=\s*"U1\.150"/);
  assert.equal((html.match(/U1\.150/g)||[]).length,4);
  assert.doesNotMatch(html,/U1\.129/);
- assert.deepEqual(data.counts,{ideologies:218,questions:199,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+ assert.deepEqual(data.counts,{ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
 });
 
 test('R68: all 28 Anarchist cards carry description, description source, quotation and quotation source',()=>{

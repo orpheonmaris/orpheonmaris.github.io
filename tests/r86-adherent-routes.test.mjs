@@ -9,11 +9,11 @@ const paths = new Map();
 
 test('R86: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.150');
-  assert.deepEqual(data.counts, {ideologies:218,questions:199,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
-  assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,199);
+  assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,200);
 });
 test('R86: De Leonism rejects a transitional dictatorship and contests elections', () => {
-  assert.match(paths.get('De Leonism'), /q_dotp=No: class rule should be abolished at once > .*q_nsLeadership=Yes > q_nsParty=No > q_partyBallot=Yes$/);
+  assert.match(paths.get('De Leonism'), /q_dotp=No > q_democraticState=No > .*q_nsLeadership=Yes > q_nsParty=No > q_partyBallot=Yes$/);
   assert.equal(g.q_partyBallot.question, g.q_reform.question);
   assert.equal(g.q_partyBallot.explanation, g.q_reform.explanation);
   assert.equal(g.q_deLeon, undefined);
@@ -55,5 +55,5 @@ test('R86: layout adjacency and crossings', () => {
       assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1, c.key);
     }
   }
-  assert.equal(layout.pro.crossings, 5); assert.equal(layout.anti.crossings,0);
+  assert.equal(layout.pro.crossings, 5); assert.equal(layout.anti.crossings,1);
 });

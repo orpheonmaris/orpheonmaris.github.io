@@ -9,7 +9,7 @@ const paths = new Map();
 
 test('R82: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.150');
-  assert.deepEqual(data.counts, {ideologies:218,questions:199,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(paths.size, 218);
 });
 test('R82: ecology and women’s questions come before the basic-needs question', () => {
