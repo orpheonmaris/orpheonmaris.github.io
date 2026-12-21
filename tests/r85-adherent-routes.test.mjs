@@ -35,7 +35,7 @@ test('R85: the transitional-power question names the dictatorship of the proleta
 test('R85: Mao-Spontex sits with the Maoists', () => {
   assert.match(paths.get('Mao-Spontex'), /q_dotp=Yes > .*q_laborAristocracy=No > q_nsCulturalRevolution=Yes$/);
   assert.match(paths.get('Maoism'), /q_nsCulturalRevolution=No > q_peopleWar=Yes > q_universalPPW=No$/);
-  assert.match(paths.get('Dialectical Prometheanism'), /q_nsParty=Yes > q_nsWorldwideParty=/);
+  assert.match(paths.get('Dialectical Prometheanism'), /q_nsParty=Yes > q_democraticState=No > q_nsWorldwideParty=/ /* R88 */);
 });
 test('R85: layout adjacency and crossings', () => {
   const at = new Map(layout.anti.cells.map(c => [c.key, c]));
@@ -44,5 +44,5 @@ test('R85: layout adjacency and crossings', () => {
     assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1);
   }
   assert.ok(!at.has('question:q_nsCulturalRevolt'));
-  assert.equal(layout.anti.crossings,0); assert.equal(layout.pro.crossings, 5);
+  assert.equal(layout.anti.crossings,1); assert.equal(layout.pro.crossings, 5);
 });

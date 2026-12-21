@@ -15,8 +15,10 @@ test('R88: edition and counts', () => {
 });
 test('R88: Eurocommunism rejects the dictatorship of the proletariat', () => {
   assert.deepEqual(g.q_dotp.choices.map(c => c.label), ['Yes','No']);
-  assert.match(paths.get('Eurocommunism'), /q_dotp=No > q_nsClassStruggle=Yes > q_democraticState=Yes$/);
-  assert.match(paths.get('Anarcho-communism'), /q_dotp=No > q_nsClassStruggle=Yes > q_democraticState=No/);
+  assert.match(paths.get('Eurocommunism'), /q_dotp=No > q_nsClassStruggle=Yes > q_nsCulture=No > q_nsLeadership=Yes > q_nsParty=Yes > q_democraticState=Yes$/);
+  assert.match(paths.get('Anarcho-communism'), /q_dotp=No > q_nsClassStruggle=Yes > q_nsCulture=No/);
+  assert.match(paths.get('Dialectical Prometheanism'), /q_nsParty=Yes > q_democraticState=No > q_nsWorldwideParty=/);
+  assert.match(g.q_nsCulture.explanation, /through a party or unions counts as No/);
   assert.match(paths.get('Titoism'), /q_stalinCope=Yes > q_socialistMarkets=Yes/);
 });
 test('R88: Italian Left, Leninism and Trotskyism', () => {
@@ -40,7 +42,7 @@ test('R88: council communism, Situationism, Surrealism, syndicalism', () => {
 });
 test('R88: anti layout adjacency, size and crossings', () => {
   const side = layout.anti; const at = new Map(side.cells.map(c => [c.key, c]));
-  assert.equal(side.width, 15); assert.equal(side.height, 18); assert.equal(side.crossings, 0);
+  assert.equal(side.width, 15); assert.equal(side.height, 18); assert.equal(side.crossings, 1);
   for (const c of side.cells) { assert.ok(c.column >= 0 && c.column < 15 && c.row >= 0 && c.row < 18, c.key);
     if (c.key.startsWith('question:')) for (const ch of g[c.key.slice(9)].choices) {
       const o = at.get(ch.type === 'question' ? 'question:' + ch.id : 'result:' + ch.ideology); assert.ok(o, c.key);

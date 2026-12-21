@@ -47,5 +47,5 @@ test('R87: layout adjacency and crossings', () => {
       assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1, c.key);
     }
   }
-  assert.equal(layout.pro.crossings, 5); assert.equal(layout.anti.crossings,0);
+  assert.equal(layout.pro.crossings, 5); assert.equal(layout.anti.crossings,1);
 });

@@ -12,7 +12,7 @@
       "severity": "S1",
       "criterion": "A4",
       "node": "q_dotp, q_democraticState; Eurocommunism",
-      "change": "q_dotp keeps two answers; its explanation now says No covers both a democratic transition with competing parties and the abolition of class rule at once. New question at q_nsClassStruggle = Yes: “Should the transition to socialism run through a democratic state in which rival parties go on competing?” Yes ⇒ Eurocommunism; No → q_nsCulture and the rest of the class-struggle branch. q_pluralistAlliance is removed; q_stalinCope = Yes now leads to q_socialistMarkets. Before, a Eurocommunist had to affirm the dictatorship of the proletariat that the French, Italian and Spanish parties had renounced. (Revisions at the user’s request on 2026-12-20: a three-answer q_dotp was replaced, and the new question was moved below the class-struggle question, since Eurocommunists keep class struggle primary.)",
+      "change": "q_dotp keeps two answers; its explanation now says No covers both a democratic transition with competing parties and the abolition of class rule at once. New question in the communist-party branch, at q_nsParty = Yes: “Should the transition to socialism run through a democratic state in which rival parties go on competing?” Yes ⇒ Eurocommunism; No → q_nsWorldwideParty (Dialectical Prometheanism, Immortalist Communism). The culture questions (q_nsCulture, q_councilCulture) now add that winning cultural influence through a party or unions counts as No, so a Gramscian strategy of hegemony through the party is not sent to Acid Communism. q_pluralistAlliance is removed; q_stalinCope = Yes now leads to q_socialistMarkets. Before, a Eurocommunist had to affirm the dictatorship of the proletariat that the French, Italian and Spanish parties had renounced. (Revisions at the user’s request on 2026-12-20: a three-answer q_dotp was replaced; the new question was first placed below class struggle, then moved into the communist-party branch.)",
       "evidence": "Louis Althusser, “On the 22nd Congress of the French Communist Party” (1977), marxists.org: the congress dealt with the crisis of the movement “in the guise of ‘abandonment of the dictatorship of the proletariat’”. Contemporary anti-revisionist records on marxists.org (Encyclopedia of Anti-Revisionism On-Line) report that the 22nd Congress (February 1976) formally dropped the slogan for “a democratic road to socialism”. Cambridge Review of Politics article “How the Eurocommunists Interpret Democracy”: the communists of Italy, France and Spain banished the phrase (extract only read)."
     },
     {
@@ -60,7 +60,7 @@
       "severity": "S3",
       "criterion": "layout",
       "node": "Anti-property tree layout",
-      "change": "The anti-property subtrees under q_foco, q_nsLeadership and q_democraticState were re-placed with the R71 solver and small groups placed by local search. Every edge adjacent; anti-tree crossings fall from 5 to 0; size stays 15 × 18."
+      "change": "The anti-property subtrees under q_foco, q_nsLeadership and q_nsClassStruggle were re-placed with the R71 solver and small groups placed by local search. Every edge adjacent; anti-tree crossings fall from 5 to 1; size stays 15 × 18."
     }
   ],
   "checkedAndKept": [
