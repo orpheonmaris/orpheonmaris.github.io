@@ -3,7 +3,7 @@
   "edition": "U1.153",
   "date": "2026-12-21",
   "title": "Second, independent route audit, part 5: Legionarism and the hereditary monarch",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-21 ('publish to the live site', after review on the private test site); published as U1.153",
   "request": "“The next round would be R89, the remaining audit findings.” Continue to do this now. (Taken as the round after R90.)",
   "changes": [
     {
@@ -38,5 +38,5 @@
     }
   ],
   "unchanged": "Results 218 (one route each); questions 200.",
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "4b276ed"
 }
