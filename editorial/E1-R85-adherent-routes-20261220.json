@@ -3,7 +3,7 @@
   "edition": "U1.147",
   "date": "2026-12-20",
   "title": "Adherent route test, part 2: the conservative safety net, Situationism and Mao-Spontex",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-20 ('Publish to the live site', after review on the private test site); published as U1.147",
   "request": "“Testing real views against the tree.” Continue this. For every draft have definite changes made and explained. Then: “Implement that new wording into the draft” (the q_dotp rewording).",
   "changes": [
     {
@@ -76,5 +76,5 @@
     "R84-F08 De Leonism under a transitional state-form"
   ],
   "unchanged": "Questions 204 (one removed, one added), results 222, one route each; no card text changed.",
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "002b32f"
 }
