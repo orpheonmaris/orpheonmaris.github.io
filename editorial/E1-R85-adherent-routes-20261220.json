@@ -1,0 +1,64 @@
+{
+  "round": "R85",
+  "edition": "U1.147",
+  "date": "2026-12-20",
+  "title": "Adherent route test, part 2: the conservative safety net, Situationism and Mao-Spontex",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "request": "“Testing real views against the tree.” Continue this. For every draft have definite changes made and explained.",
+  "changes": [
+    {
+      "defect": "R84-F02",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_safetyNet; Liberal, Classical and Social conservatism",
+      "problem": "The three results required answering No to “Should the state guarantee a minimum social safety net?”. A liberal or social conservative who accepts minimal public relief, while wanting limited government (Liberal conservatism’s card), could not answer honestly without being sent to Christian democracy, Muslim democracy or Paternalistic conservatism.",
+      "change": "Same node, same routes, new wording: “Should the state provide broad social protection beyond a minimal safety net?” New explanation: “Broad social protection means public pensions, health care, unemployment support and similar programmes, not only last-resort relief for the destitute. Answer No if welfare should rest mainly on families, churches, charity and the market, with the state as a last resort.” The line now falls where the cards put it: Paternalistic conservatism’s state that provides “social protection and reform”, against Liberal conservatism’s limited government that leaves virtue to families, churches and civil society."
+    },
+    {
+      "defect": "R84-F03a",
+      "severity": "S2",
+      "criterion": "A4/B3",
+      "node": "Situationism",
+      "problem": "Council communists answer Yes to “Should the transitional period take on a state-form?”, but Situationism sat on the No side, although the SI defined a revolutionary organization as one working for “the international realization of the absolute power of the workers councils” (Minimum Definition of Revolutionary Organizations, 7th SI Conference, July 1966). The two council currents answered the same question in opposite ways.",
+      "change": "Situationism moves to the council branch: after q_partyElites = Yes (the SI was an organization distinct from the councils) and q_parliamentaryAgitation = No, a new node q_councilCulture, reusing the wording and explanation of “Should organization center on changing everyday culture and consciousness?”, separates it (Yes; the Minimum Definition aims at “the complete decolonization of everyday life”) from Gorter’s dualism (No). q_nsCulturalRevolt (“Should cultural revolt be linked to participation in parliamentary struggles?”), which only separated Situationism from Acid Communism, is removed; q_nsDreams = No now leads to Acid Communism.",
+      "sources": [
+        "Situationist International, Minimum Definition of Revolutionary Organizations (July 1966; Internationale Situationniste 11, 1967), trans. Ken Knabb, Bureau of Public Secrets and the Anarchist Library"
+      ]
+    },
+    {
+      "defect": "R84-F03b",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "Mao-Spontex",
+      "problem": "Mao-Spontex sat on the No side of the transitional state-form question, among anarchists and libertarian Marxists. The Gauche prolétarienne was a Maoist organization whose 1969 pamphlet Blow for Blow opens with Mao: “The central task and the supreme form of the revolution is the conquest of power by armed struggle”.",
+      "change": "The question that defines it, “Should the party follow the spontaneous revolt of the masses?” (q_nsCulturalRevolution), moves into the Maoist branch after q_laborAristocracy = No: Yes ⇒ Mao-Spontex; No → q_peopleWar (Maoism, MLM, Juche, National Communism, Marxism-Leninism, each one question longer). In the old place q_nsParty = Yes now leads straight to q_nsWorldwideParty.",
+      "sources": [
+        "Gauche prolétarienne, Blow for Blow (supplement to La Cause du peuple no. 20, 1969), trans. Mitchell Abidor, marxists.org",
+        "Marxists Internet Archive introduction: GP as heirs to the Maoist UJC(ml)"
+      ]
+    },
+    {
+      "defect": "R85-D04",
+      "severity": "S3",
+      "criterion": "layout",
+      "node": "Anti tree",
+      "change": "Nine cells placed or moved (q_councilCulture, Situationism, Council Communism (Organizational Dualism), Acid Communism, q_nsWorldwideParty, Immortalist Communism, q_peopleWar, q_nsCulturalRevolution, Mao-Spontex). Every edge stays adjacent. Anti-tree crossings rise from 4 to 5 (a Yes and a No arrow in the Maoist area); two exhaustive searches found no layout with 4."
+    }
+  ],
+  "checkedAndKept": [
+    {
+      "node": "Surrealism",
+      "finding": "Left on the No side: the card does not commit Surrealism to a transitional state, and Breton’s alliance with Trotsky (1938) does not settle what a Surrealist would answer. Not changed this round."
+    }
+  ],
+  "remainingFindings": [
+    "R84-F01 Eco-socialism and Socialist feminism unreachable for communists",
+    "R84-F04 Distributism and Islamism under institutional continuity",
+    "R84-F05 Dirigism and Tripartite corporatism under no basic-needs guarantee",
+    "R84-F06 Religious nationalism under nation before all commitments",
+    "R84-F07 Classical liberalism under abolishing most welfare",
+    "R84-F08 De Leonism under a transitional state-form"
+  ],
+  "unchanged": "Questions 204 (one removed, one added), results 222, one route each; no card text changed.",
+  "publishedDraftCommit": null
+}

@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R84: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.146');
+  assert.equal(data.version, 'U1.147');
   assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
   assert.equal(paths.size, 222);
   assert.equal(Object.keys(g).length, 204);
@@ -37,5 +37,5 @@ test('R84: layout keeps every edge adjacent and crossings unchanged', () => {
       }
     }
   }
-  assert.equal(layout.pro.crossings, 5); assert.equal(layout.anti.crossings, 4);
+  assert.equal(layout.pro.crossings, 5); assert.equal(layout.anti.crossings, 5); // R85: anti +1
 });

@@ -15,7 +15,7 @@ walk(data.start);
 const route=(name)=>paths.get(name).map(([q,a])=>`${q}=${a}`).join(' > ');
 
 test('R62 edition and counts',()=>{
- assert.equal(data.version,'U1.146');
+ assert.equal(data.version,'U1.147');
  assert.equal(data.counts.questions,204);
  assert.equal(Object.keys(g).length,204);
  assert.equal(paths.size,222);
@@ -56,7 +56,7 @@ test('no new question wording: the two new nodes repeat the site’s own questio
 
 test('Spartacism moves to the council side; parliament question separates it from KAPD-style dualism',()=>{
  assert.match(route('Spartacism (Luxemburgism)'),/q_demCent=No > q_councilNationalWar=No > q_partyElites=Yes > q_parliamentaryAgitation=Yes$/);
- assert.match(route('Council Communism (Organizational Dualism)'),/q_partyElites=Yes > q_parliamentaryAgitation=No$/);
+ assert.match(route('Council Communism (Organizational Dualism)'),/q_partyElites=Yes > q_parliamentaryAgitation=No > q_councilCulture=No$/); // R85: Situationism now splits here
  assert.match(route('Italian Left-Communism (Battaglia)'),/q_demCent=Yes > .*q_organic=No$/);
 });
 

@@ -6,17 +6,17 @@ const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R83-question-exp
 const g = data.graph;
 
 test('R83: edition, counts and coverage', () => {
-  assert.equal(data.version, 'U1.146');
+  assert.equal(data.version, 'U1.147');
   assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
   assert.equal(Object.keys(rec.explanationsAdded).length, 90);
-  assert.equal(Object.values(g).filter(n => n.explanation).length, 142);
+  assert.equal(Object.values(g).filter(n => n.explanation).length, 143); // R85: q_councilCulture shares q_nsCulture's explanation
 });
 test('R83: each added explanation is on the live question and is short', () => {
   for (const [q, t] of Object.entries(rec.explanationsAdded)) {
-    if (q !== 'q_villagisation') assert.equal(g[q].explanation, t, q); // R84 shortened q_villagisation's after its move
+    if (q !== 'q_villagisation' && q !== 'q_safetyNet') assert.equal(g[q].explanation, t, q); // R84 shortened q_villagisation's after its move; R85 rewrote q_safetyNet's with its new wording
     assert.ok(t.length <= 260, q);
   }
-  for (const q of rec.consideredAndLeftWithout) assert.equal(g[q].explanation, undefined, q);
+  for (const q of rec.consideredAndLeftWithout) if (g[q]) assert.equal(g[q].explanation, undefined, q); // R85 removed q_nsCulturalRevolt
 });
 test('R83: questions with the same wording carry the same explanation', () => {
   const by = {};

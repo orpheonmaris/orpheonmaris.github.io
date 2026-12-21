@@ -14,8 +14,8 @@ const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
 
 test('R71: edition and counts',()=>{
- assert.equal(data.version,'U1.146');
- assert.match(js,/assetVersion\s*=\s*"U1\.146"/);
+ assert.equal(data.version,'U1.147');
+ assert.match(js,/assetVersion\s*=\s*"U1\.147"/);
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
  assert.match(html,/222 ideologies\. 204 questions\./);
  assert.equal(paths.size,222);
@@ -115,5 +115,5 @@ test('R71: new answers have their own icons and the layout has no extended arrow
   for(const [q,n] of Object.entries(g)){const a=pos.get('question:'+q);if(!a)continue;
    for(const c of n.choices){const b=pos.get(key(c));assert.ok(b,key(c));assert.equal(Math.max(Math.abs(a.column-b.column),Math.abs(a.row-b.row)),1,`${q} -> ${key(c)}`)}}
  }
- assert.equal(layout.pro.crossings,5);assert.equal(layout.anti.crossings,4); // R82: pro +1
+ assert.equal(layout.pro.crossings,5);assert.equal(layout.anti.crossings,5); // R82: pro +1; R85: anti +1
 });
