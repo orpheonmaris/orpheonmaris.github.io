@@ -112,5 +112,5 @@ test('R71: new answers have their own icons and the layout has no extended arrow
   for(const [q,n] of Object.entries(g)){const a=pos.get('question:'+q);if(!a)continue;
    for(const c of n.choices){const b=pos.get(key(c));assert.ok(b,key(c));assert.equal(Math.max(Math.abs(a.column-b.column),Math.abs(a.row-b.row)),1,`${q} -> ${key(c)}`)}}
  }
- assert.equal(layout.pro.crossings,5);assert.equal(layout.anti.crossings,1); // R82: pro +1; R85: anti +1
+ assert.equal(layout.pro.crossings,5);assert.equal(layout.anti.crossings,0); // R82: pro +1; R85: anti +1
 });

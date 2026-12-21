@@ -30,7 +30,7 @@ test('R85: the transitional-power question names the dictatorship of the proleta
   assert.equal(g.q_dotp.question, 'Should a transitional power of the working class, a dictatorship of the proletariat, rule after the revolution?');
   assert.match(g.q_dotp.explanation, /through a party state or through workers’ councils\. No covers both .* and the abolition of class rule at once/ /* R88 */);
   for (const n of ['Council Communism (Organizational Unitarism)', 'Council Communism (Organizational Dualism)', 'Situationism', 'Marxism-Leninism', 'Orthodox Trotskyism']) assert.match(paths.get(n), /q_dotp=Yes/, n);
-  for (const n of ['Anarcho-communism', 'Communization (Endnotes)', 'Camattism']) assert.match(paths.get(n), /q_dotp=No > q_democraticState=No/, n); // R88
+  for (const n of ['Anarcho-communism', 'Communization (Endnotes)', 'Camattism']) assert.match(paths.get(n), /q_dotp=No > q_nsClassStruggle=/, n); // R88
 });
 test('R85: Mao-Spontex sits with the Maoists', () => {
   assert.match(paths.get('Mao-Spontex'), /q_dotp=Yes > .*q_laborAristocracy=No > q_nsCulturalRevolution=Yes$/);
@@ -44,5 +44,5 @@ test('R85: layout adjacency and crossings', () => {
     assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1);
   }
   assert.ok(!at.has('question:q_nsCulturalRevolt'));
-  assert.equal(layout.anti.crossings,1); assert.equal(layout.pro.crossings, 5);
+  assert.equal(layout.anti.crossings,0); assert.equal(layout.pro.crossings, 5);
 });

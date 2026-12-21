@@ -13,7 +13,7 @@ test('R83: edition, counts and coverage', () => {
 });
 test('R83: each added explanation is on the live question and is short', () => {
   for (const [q, t] of Object.entries(rec.explanationsAdded)) {
-    if (!['q_villagisation','q_safetyNet','q_dotp','q_trad','q_conNation','q_coop','q_pragmaticStrongman','q_distNeeds','q_separation','q_temporalReligion','q_verticalSyndicates','q_stateFunctions','q_pluralistAlliance','q_natLib','q_unions','q_partyElites','q_peasantPower','q_organic'].includes(q) && g[q]) assert.equal(g[q].explanation, t, q); // R84 shortened q_villagisation's after its move; R85 rewrote q_safetyNet's and q_dotp's with their new wording
+    if (!['q_villagisation','q_safetyNet','q_dotp','q_trad','q_conNation','q_coop','q_pragmaticStrongman','q_distNeeds','q_separation','q_temporalReligion','q_verticalSyndicates','q_stateFunctions','q_pluralistAlliance','q_natLib','q_unions','q_partyElites','q_peasantPower','q_organic','q_natLib'].includes(q) && g[q]) assert.equal(g[q].explanation, t, q); // R84 shortened q_villagisation's after its move; R85 rewrote q_safetyNet's and q_dotp's with their new wording
     assert.ok(t.length <= 260, q);
   }
   for (const q of rec.consideredAndLeftWithout) if (g[q] && !['q_religiousHeritage','q_peasantPower','q_natLib'].includes(q)) assert.equal(g[q].explanation, undefined, q); // R85 removed q_nsCulturalRevolt

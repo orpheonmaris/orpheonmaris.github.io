@@ -23,7 +23,7 @@ test('B5: joke results and their single-answer questions are gone',()=>{
  for(const q of ['q_leninism','q_redMarket','q_weak'])assert.equal(g[q],undefined);
  assert.match(paths.get('Kraterocracy'),/q_sovereignType=Strength$/);
  assert.match(paths.get('Agorism'),/q_withdrawalStrategy=Counter-economic trade$/);
- assert.match(paths.get('Leninism'),/q_unionAdministration=No > q_unitedFront=Yes > q_peasantPower=Yes$/ /* R88 */);
+ assert.match(paths.get('Leninism'),/q_unionAdministration=No > q_natLib=Yes > q_peasantPower=Yes$/);
 });
 
 test('rewritten cards carry sources',()=>{

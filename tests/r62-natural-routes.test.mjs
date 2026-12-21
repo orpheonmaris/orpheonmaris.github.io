@@ -57,7 +57,7 @@ test('no new question wording: the two new nodes repeat the site’s own questio
 test('Spartacism moves to the council side; parliament question separates it from KAPD-style dualism',()=>{
  assert.match(route('Spartacism (Luxemburgism)'),/q_demCent=No > q_councilNationalWar=No > q_partyElites=Yes > q_parliamentaryAgitation=Yes$/);
  assert.match(route('Council Communism (Organizational Dualism)'),/q_partyElites=Yes > q_parliamentaryAgitation=No$/); // R85: Situationism split here; R88: it splits from Unitarism instead
- assert.match(route('Italian Left-Communism (Battaglia)'),/q_demCent=Yes > .*q_natLib=No$/ /* R88: q_organic replaced by q_natLib */);
+ assert.match(route('Italian Left-Communism (Battaglia)'),/q_demCent=Yes > .*q_natLib=No > q_organic=No$/ /* R88 */);
 });
 
 test('Stakeholder capitalism leaves the strongman branch for the elected market-liberal chain',()=>{

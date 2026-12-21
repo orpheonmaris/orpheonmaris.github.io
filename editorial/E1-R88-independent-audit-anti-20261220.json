@@ -12,16 +12,16 @@
       "severity": "S1",
       "criterion": "A4",
       "node": "q_dotp, q_democraticState; Eurocommunism",
-      "change": "q_dotp keeps two answers; its explanation now says No covers both a democratic transition with competing parties and the abolition of class rule at once. New question at q_dotp = No: “Should the transition to socialism run through a democratic state in which rival parties go on competing?” Yes ⇒ Eurocommunism; No → the existing non-state branch (q_nsClassStruggle). q_pluralistAlliance is removed; q_stalinCope = Yes now leads to q_socialistMarkets. Before, a Eurocommunist had to affirm the dictatorship of the proletariat that the French, Italian and Spanish parties had renounced. (A first version gave q_dotp three answers; replaced at the user’s request on 2026-12-20.)",
+      "change": "q_dotp keeps two answers; its explanation now says No covers both a democratic transition with competing parties and the abolition of class rule at once. New question at q_nsClassStruggle = Yes: “Should the transition to socialism run through a democratic state in which rival parties go on competing?” Yes ⇒ Eurocommunism; No → q_nsCulture and the rest of the class-struggle branch. q_pluralistAlliance is removed; q_stalinCope = Yes now leads to q_socialistMarkets. Before, a Eurocommunist had to affirm the dictatorship of the proletariat that the French, Italian and Spanish parties had renounced. (Revisions at the user’s request on 2026-12-20: a three-answer q_dotp was replaced, and the new question was moved below the class-struggle question, since Eurocommunists keep class struggle primary.)",
       "evidence": "Louis Althusser, “On the 22nd Congress of the French Communist Party” (1977), marxists.org: the congress dealt with the crisis of the movement “in the guise of ‘abandonment of the dictatorship of the proletariat’”. Contemporary anti-revisionist records on marxists.org (Encyclopedia of Anti-Revisionism On-Line) report that the 22nd Congress (February 1976) formally dropped the slogan for “a democratic road to socialism”. Cambridge Review of Politics article “How the Eurocommunists Interpret Democracy”: the communists of Italy, France and Spain banished the phrase (extract only read)."
     },
     {
       "id": "IA-A2",
       "severity": "S2",
       "criterion": "A4",
-      "node": "q_unitedFront, q_natLib; Italian Left-Communism (Programma), (Battaglia)",
-      "change": "New question at q_unionAdministration = No: “Should communist parties make united fronts with reformist workers’ parties?” Yes → q_peasantPower (Leninism and the Trotskyist results); No → q_natLib. q_natLib is reworded without “still” (“Can national liberation struggles of colonized or oppressed peoples advance the proletarian revolution?”) and now separates the two Italian Left results: Yes ⇒ Programma, No ⇒ Battaglia. It replaces q_organic. Before, q_natLib = No was required for both, which forced Programma to deny the colonial revolutions Bordiga’s 1952 platform supported. (The user asked on 2026-12-20 that national liberation stay a question in the test.)",
-      "evidence": "Rome Theses (Bordiga and Terracini, 1922), Spanish text on marxists.org, theses 36 and 40: the party proposes a “frente único sindical” and avoids “ofrecer una alianza a los socialdemócratas” and joint leading committees with other parties. Internationalist Communist Tendency, “Trotsky and the Internationalist Communist Left” (leftcom.org, 2000): the Italian Left fought the Comintern’s united front with social-democratic leaders and applied only the “united front from below”. Comintern, Theses on the United Front (December 1922). Not reviewed: the 1944 PCInt appeal for a “United Proletarian Front Against the War” (leftcom.org), which should be read to confirm Battaglia’s later answer. Bordiga’s 1952 platform, point II.9, as quoted by Damen (“Points of Disagreement…”, Battaglia Comunista no. 5, March 1952, marxists.org): linking the Russian struggle to mobilising “the colonial peoples against white imperialism”. Battaglia’s basic positions include that Rosa Luxemburg, not Lenin, was right on the national question (Wikipedia summary, citing the party’s positions; primary text not read)."
+      "node": "q_natLib; Italian Left-Communism (Programma), (Battaglia)",
+      "change": "q_natLib stays the split between the Leninist and Trotskyist results (Yes → q_peasantPower) and the Italian Left (No → q_organic: Yes ⇒ Programma, No ⇒ Battaglia). Its question now says “today”, and a new explanation states that it asks about the present, so that No fits those who hold, like Bordiga in his time, that national revolutions could advance the proletarian revolution in an earlier period. The audit’s objection (Bordiga supported anti-colonial revolutions) is met by this time scope rather than by a new branch. A united-front question proposed in the first R88 version was withdrawn, since it split the same families.",
+      "evidence": "Bordiga’s 1952 platform, point II.9, as quoted by Damen (“Points of Disagreement…”, Battaglia Comunista no. 5, March 1952, marxists.org): linking the Russian struggle to mobilising “the colonial peoples against white imperialism”. Battaglia’s own history (PCInt, libcom.org) says the Programma group abandoned the position that national liberation struggles were no longer progressive. Battaglia’s basic positions include that Rosa Luxemburg, not Lenin, was right on the national question (Wikipedia summary; primary text not read). Not verified this round: the user’s point that most present-day organizations descended from Programma Comunista no longer support national liberation struggles; a primary text of one such organization should be read."
     },
     {
       "id": "IA-A3",
@@ -60,7 +60,7 @@
       "severity": "S3",
       "criterion": "layout",
       "node": "Anti-property tree layout",
-      "change": "The q_nsLeadership, q_foco and q_nsWomen subtrees were re-placed with the R71 solver and several small groups placed by local search. Every edge adjacent; anti-tree crossings fall from 5 to 1; size stays 15 × 18."
+      "change": "The anti-property subtrees under q_foco, q_nsLeadership and q_democraticState were re-placed with the R71 solver and small groups placed by local search. Every edge adjacent; anti-tree crossings fall from 5 to 0; size stays 15 × 18."
     }
   ],
   "checkedAndKept": [
@@ -79,6 +79,6 @@
       "reason": "q_communism’s three-part wording, q_weed’s “all conflict”, Saint-Simonianism vs Technocracy, Bellamy, Agrarian socialism vs Narodnism, anarchist gating, Individualist Anarchism, Khrushchev/Brezhnev, Limonovism, q_markets “lasting”, Classical vs Orthodox Marxism, Mao-Spontex, Battaglia and Chuang cards, and minor items."
     }
   ],
-  "unchanged": "Results 218 (one route each). Questions 200 (q_pluralistAlliance, q_organic and q_unions removed; q_unitedFront, q_democraticState and q_unionNeutrality added; q_nsDreams renamed q_dreams).",
+  "unchanged": "Results 218 (one route each). Questions 200 (q_pluralistAlliance and q_unions removed; q_democraticState and q_unionNeutrality added; q_nsDreams renamed q_dreams; q_natLib and q_peasantPower reworded and given explanations).",
   "publishedDraftCommit": null
 }

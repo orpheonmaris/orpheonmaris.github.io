@@ -37,5 +37,5 @@ test('R84: layout keeps every edge adjacent and crossings unchanged', () => {
       }
     }
   }
-  assert.equal(layout.pro.crossings, 5); assert.equal(layout.anti.crossings,1); // R85: anti +1
+  assert.equal(layout.pro.crossings, 5); assert.equal(layout.anti.crossings,0); // R85: anti +1
 });
