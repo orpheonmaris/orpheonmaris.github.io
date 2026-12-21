@@ -48,7 +48,7 @@ test('two optional explanations added without new prompts, answer choices or rou
 test('renamed author outcome, Immortalist Communism, q_weed, and R57 improvements remain',()=>{
  assert.ok(routes.has('Dialectical Prometheanism'));
  assert.ok(routes.has('Immortalist Communism'));
- assert.equal(d.graph.q_weed.question,'Should socialism come mainly through model communities and appeals to every class, rather than political struggle?' /* R89 */);
+ assert.equal(d.graph.q_weed.question,'Can socialism be reached without political struggle?' /* R89 */);
  assert.equal(d.graph.q_electMon.question,'What should qualify someone for political authority?');
  assert.equal(d.graph.q_stateFunctions.question,'Who should ultimately govern the state?');
 });

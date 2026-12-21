@@ -12,7 +12,7 @@
       "severity": "S2",
       "criterion": "A4",
       "node": "Fiumanism; q_natSynd, q_fumivFascfu, q_futuristBreak, q_producerCorporations",
-      "change": "Fiumanism moved to the pro-property tree: Elected representatives → … → q_revolution = Yes → q_laicism = No → new question “Should citizens be represented through elected corporations organized by occupation?” Yes ⇒ Fiumanism; No ⇒ Jacobinism. In the anti tree q_natSynd and q_fumivFascfu are removed and q_natMarket = Yes now asks “Should the nation break radically with its past and traditions?” Yes ⇒ Political Futurism; No → q_nazbol. The Jacobinism card names the new question among its simplified route criteria.",
+      "change": "Fiumanism moved to the pro-property tree: Elected representatives → … → q_revolution = Yes → q_laicism = No → new question “Should political representation be organized by occupation?” Yes ⇒ Fiumanism; No ⇒ Jacobinism. In the anti tree q_natSynd and q_fumivFascfu are removed and q_natMarket = Yes now asks “Should the nation break radically with its past and traditions?” Yes ⇒ Political Futurism; No → q_nazbol. The Jacobinism card names the new question among its simplified route criteria. (Wording shortened at the user’s request to match the site’s style.)",
       "evidence": "Carta del Carnaro (De Ambris text, 1920), art. 2: “La Repubblica del Carnaro è una democrazia diretta che ha per base il lavoro produttivo”; art. 6: the Republic treats property “come una funzione sociale, non come un assoluto diritto o privilegio individuale” (private property kept, not abolished); art. 13: citizens compulsorily enrolled in occupational corporations; art. 4: all religious cults admitted; second art. 34: the National Assembly may name a Comandante only “in caso di grave pericolo”, for at most six months. Manifesto del Partito Politico Futurista Italiano (1918), it.wikisource: “Preparazione della futura socializzazione delle terre”, nationalization of waters and mines, expulsion of the clergy, an Italy no longer subject to its great past; so Political Futurism stays in the anti tree."
     },
     {
@@ -20,16 +20,16 @@
       "severity": "S2",
       "criterion": "A4",
       "node": "q_weed; Fabianism, Christian socialism, Ujamaa, Owenism, Fourierism, Saint-Simonianism, Technocracy",
-      "change": "“Should all conflict be avoided when attempting change?” becomes “Should socialism come mainly through model communities and appeals to every class, rather than political struggle?”, with a new explanation. Fabians, Christian socialists and Nyerere, who all rejected class conflict but worked through parties and governments, no longer risk being sent to the utopian results.",
+      "change": "“Should all conflict be avoided when attempting change?” becomes “Can socialism be reached without political struggle?”, with an explanation that Yes means persuasion, example and voluntary cooperation alone, without contesting elections, seizing power or waging class conflict. Fabians, Christian socialists and Nyerere, who rejected class conflict but worked through parties and governments, now answer No. (A first wording naming model communities and appeals to every class was replaced at the user’s request: it was unnatural and gave away the results.)",
       "evidence": "Communist Manifesto (1848), III.3, marxists.org: the utopians “habitually appeal to society at large, without the distinction of class; nay, by preference, to the ruling class”, “reject all political, and especially all revolutionary action” and still dream of “experimental realisation of their social Utopias” (phalanstères, Home Colonies)."
     },
     {
       "id": "IA-A11",
       "severity": "S3",
       "criterion": "A2",
-      "node": "q_experts; Technocracy, Saint-Simonianism",
-      "change": "“Should technical experts centrally optimize production and distribution?” becomes “Should engineers replace money and prices with energy accounting?”. Saint-Simonians, who also wanted industrialists and scientists to plan production, answered Yes and were sent to Technocracy.",
-      "evidence": "The Technocracy card (Technocracy Inc., Information Brief 50, 1960): replace the price system with distribution by energy accounting. The Saint-Simonianism card: society organized by producers, scientists and engineers, with credit and industry planned."
+      "node": "q_experts, q_newReligion; Technocracy, Saint-Simonianism",
+      "change": "q_experts removed. q_weed = Yes now leads straight to q_utopianSchool; its “Skill” answer leads to a new question, “Should a new religion give society its moral unity?”: Yes ⇒ Saint-Simonianism, No ⇒ Technocracy. Saint-Simonians, who also wanted experts to plan production, had answered Yes to the old expert-planning question and reached Technocracy. (A first rewording about energy accounting was replaced at the user’s request.)",
+      "evidence": "Saint-Simonianism card: Saint-Simon, Nouveau christianisme (1825), the founding text of the school’s new religion. Technocracy card: Technocracy Inc. claims “no political antecedents” and rests on science, not faith. Both assign tasks by ability, so both answer “Skill”."
     },
     {
       "id": "IA-A13",
@@ -44,7 +44,7 @@
       "severity": "S3",
       "criterion": "A4",
       "node": "q_khrushBrezhnev",
-      "change": "The party-rules quota question becomes “Should the party commit to building communism, in the main, within a generation?”: Yes ⇒ Marxism-Leninism (Khrushchev); No ⇒ Developed Socialism (Brezhnev). The split now turns on doctrine, not a by-law.",
+      "change": "The party-rules quota question becomes “Once socialism is built, should the transition to communism begin at once?”: Yes ⇒ Marxism-Leninism (Khrushchev); No ⇒ Developed Socialism (Brezhnev), for whom developed socialism is a long stage of its own. The question no longer names a period, so any follower can answer it. (A first rewording about building communism within a generation was replaced at the user’s request.)",
       "evidence": "Third Programme of the CPSU (1961): communism to be built “in the main” by 1980, ending with “The present generation of Soviet people shall live under communism” (secondary reports; programme text not re-read this round). CIA assessment of the 1986 programme notes that the 1961 programme set communism as the immediate goal for 1980. Brezhnev-era “developed socialism”: 1977 Constitution preamble (already the card source)."
     },
     {

@@ -10,7 +10,7 @@ test('R89: edition and counts', () => {
   assert.equal(data.version, 'U1.151');
   assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(paths.size, 218);
-  for (const q of ['q_natSynd','q_fumivFascfu','q_spiritualNation']) assert.equal(g[q], undefined, q);
+  for (const q of ['q_natSynd','q_fumivFascfu','q_spiritualNation','q_experts']) assert.equal(g[q], undefined, q);
 });
 test('R89: Fiumanism moves to the pro-property tree', () => {
   assert.match(paths.get('Fiumanism'), /^q_privateProperty=Yes > .*q_revolution=Yes > q_laicism=No > q_producerCorporations=Yes$/);
@@ -20,12 +20,13 @@ test('R89: Fiumanism moves to the pro-property tree', () => {
   assert.ok(!layout.anti.cells.some(c => c.key === 'result:Fiumanism'));
 });
 test('R89: reworded anti-property questions', () => {
-  assert.match(g.q_weed.question, /model communities and appeals to every class/);
+  assert.equal(g.q_weed.question, 'Can socialism be reached without political struggle?');
+  assert.equal(g.q_producerCorporations.question, 'Should political representation be organized by occupation?');
   assert.match(paths.get('Fabianism'), /q_weed=No > q_transition=Election/);
-  assert.equal(g.q_experts.question, 'Should engineers replace money and prices with energy accounting?');
-  assert.match(paths.get('Saint-Simonianism'), /q_experts=No > q_utopianSchool=Skill$/);
+  assert.match(paths.get('Saint-Simonianism'), /q_weed=Yes > q_utopianSchool=Skill > q_newReligion=Yes$/);
+  assert.match(paths.get('Technocracy'), /q_utopianSchool=Skill > q_newReligion=No$/);
   assert.match(g.q_peasantCommune.question, /skip capitalism/);
-  assert.match(g.q_khrushBrezhnev.question, /within a generation/);
+  assert.equal(g.q_khrushBrezhnev.question, 'Once socialism is built, should the transition to communism begin at once?');
   assert.match(paths.get('National bolshevism'), /q_existingCommunistState=Yes$/);
   assert.match(paths.get('Niekischism'), /q_existingCommunistState=No > q_freeParliament=No$/);
   assert.match(paths.get('Limonovism'), /q_existingCommunistState=No > q_freeParliament=Yes$/);

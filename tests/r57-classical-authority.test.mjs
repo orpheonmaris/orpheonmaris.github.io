@@ -23,7 +23,7 @@ test('stable fixed-tree format and advertised totals',()=>{
  assert.deepEqual([...qs].sort(),Object.keys(data.graph).sort());
  assert.ok(data.ideologies['Dialectical Prometheanism']);
  assert.ok(data.ideologies['Immortalist Communism']);
- assert.equal(data.graph.q_weed.question,'Should socialism come mainly through model communities and appeals to every class, rather than political struggle?' /* R89 */);
+ assert.equal(data.graph.q_weed.question,'Can socialism be reached without political struggle?' /* R89 */);
 });
 test('classical governing distinctions',()=>{
  assert.equal(data.graph.q_electMon.question,'What should qualify someone for political authority?');
