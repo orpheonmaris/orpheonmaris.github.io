@@ -13,7 +13,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.145');
+ assert.equal(data.version,'U1.146');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[222,222,204,111,40]);
  assert.equal(Object.keys(I).length,222);assert.equal(paths.size,222);assert.equal(Object.keys(g).length,204);
  assert.match(html,/222 ideologies\. 204 questions\./);assert.ok(!/\b198\b/.test(html));
@@ -33,7 +33,7 @@ test('A3/B3: Narodnism is the village-commune branch of agrarian socialism, not 
  assert.ok(!/Terror/.test(JSON.stringify(g)));assert.ok(!js.includes('"q_transition:terror"'));
  assert.equal(g.q_peasantCommune.question,'Should socialism be built on the peasant village commune?');
  assert.ok(g.q_peasantCommune.explanation&&/obshchina/.test(g.q_peasantCommune.explanation));
- assert.match(paths.get('Narodnism'),/q_transition=Revolution > q_authSoc=No > q_agrSoc=Yes > q_peasantCommune=Yes > q_villagisation=No$/);
+ assert.match(paths.get('Narodnism'),/q_transition=Revolution > q_authSoc=No > q_agrSoc=Yes > q_peasantCommune=Yes$/); // R84: q_villagisation moved to the elected branch (Ujamaa)
  assert.match(paths.get('Agrarian socialism'),/q_agrSoc=Yes > q_peasantCommune=No$/);
  assert.match(paths.get('Blanquism'),/q_transition=Coup$/);
 });
@@ -92,6 +92,6 @@ test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
  const nodes=new Set([...Object.keys(g).map(q=>'question:'+q),...Object.keys(I).map(n=>'result:'+n)]);nodes.delete('question:'+data.start);
  assert.deepEqual([...nodes].sort(),[...new Set(all)].sort());
  const at=k=>['pro','anti'].flatMap(s=>layout[s].cells).find(c=>c.key===k);
- assert.deepEqual([at('result:Narodnism').column,at('result:Narodnism').row],[4,2]); // R71 relayout
+ assert.deepEqual([at('result:Narodnism').column,at('result:Narodnism').row],[4,3]); // R71 relayout; R84: moved into q_villagisation's old cell
  assert.deepEqual([at('question:q_peasantCommune').column,at('question:q_peasantCommune').row],[3,4]);
 });

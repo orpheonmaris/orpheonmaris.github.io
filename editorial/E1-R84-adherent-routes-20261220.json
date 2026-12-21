@@ -1,0 +1,129 @@
+{
+  "round": "R84",
+  "edition": "U1.146",
+  "date": "2026-12-20",
+  "title": "Adherent route test, part 1: Ujamaa and Strasserism",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "request": "“Testing real views against the tree.” Do this.",
+  "method": "Every one of the 222 routes was read step by step from the tree outline, asking at each question whether a representative adherent of the result, as its own card describes it, would honestly give that answer (A4: no route makes the user agree to a view they do not hold). Suspected misroutes were checked against the card and at least one outside source before any change.",
+  "changes": [
+    {
+      "defect": "R84-D01",
+      "severity": "S2",
+      "criterion": "A4/B3",
+      "node": "Ujamaa",
+      "problem": "Ujamaa was reached by answering No to “Should revolutionary socialism be built through centralized state authority?” and then Yes to “Should the ruling party organize rural life into communal villages?”, two answers that contradict each other, and only after choosing Revolution as the means of transition.",
+      "change": "q_villagisation moves to the elected branch: q_transition = Election → q_democraticNorms = No → q_villagisation (Yes ⇒ Ujamaa; No ⇒ Socialism of the 21st Century). q_peasantCommune = Yes now leads straight to Narodnism. The q_villagisation explanation drops its last sentence, which described the old No answer.",
+      "sources": [
+        "Nyerere led TANU to victory in the 1960 general election and Tanganyika became independent in 1961 (Wikipedia, Julius Nyerere; tertiary, for orientation)",
+        "Mainland Tanzania became a de jure one-party state in 1965 (GlobalSecurity.org, ‘Domestic Affairs 1963–67’, after the Library of Congress country study)",
+        "The card’s own source: villages were in practice often formed under state compulsion"
+      ]
+    },
+    {
+      "defect": "R84-D02",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "Strasserism",
+      "problem": "Strasserism was reached only by answering No to “Should political struggle pursue racial supremacy?”, although its card says that, like Nazism, it was antisemitic, and the Strasser programmes called for excluding Jews from the nation.",
+      "change": "q_feudalRebirth (“Should major industries be transferred from private capitalists to collective or public ownership?”) moves into the racial branch after q_wildNature: Yes ⇒ Strasserism; No → q_artaman (Agrarian nazism / National socialism). In the fascist branch q_verticalSyndicates = No now leads straight to q_fascistInstitution.",
+      "sources": [
+        "The card’s own source, the Dzieje Najnowsze article on the Black Front (UMK, 2018)",
+        "Strasserism, Wikipedia: the 1925/26 Strasser Program proposed segregation and expulsion of the Jewish population; Otto Strasser’s 1930 ‘Fourteen Theses’ spoke of Jews as a threat of racial degeneration (tertiary; the Fourteen Theses are in Lane and Rupp, Nazi Ideology before 1933, not opened)"
+      ]
+    },
+    {
+      "defect": "R84-D03",
+      "severity": "S3",
+      "criterion": "layout",
+      "node": "Tree layout",
+      "change": "Pro tree: nine cells moved (q_wildNature, Esoteric Nazism, q_feudalRebirth, Strasserism, q_artaman, Agrarian nazism, q_fascistInstitution, Fascism, Fascist Futurism); anti tree: six (q_villagisation, Ujamaa, Socialism of the 21st Century, Narodnism, Maoism, Marxism-Leninism (Khrushchev)). Every edge stays adjacent; crossings unchanged (pro 5, anti 4)."
+    }
+  ],
+  "checkedAndKept": [
+    {
+      "node": "Developmentalism",
+      "finding": "Suspected because Kubitschek and Frondizi were elected, but the card is specifically Park Chung-hee’s authoritarian developmentalism, so the strongman branch fits the card."
+    },
+    {
+      "node": "Tridemism",
+      "finding": "Reached by answering No to preserving generalized private ownership; kept for now, since Sun Yat-sen presented the Principle of Livelihood as a form of socialism. Not verified against the lecture text this round."
+    }
+  ],
+  "forTheUsersDecision": [
+    {
+      "id": "R84-F01",
+      "severity": "S2",
+      "nodes": [
+        "Eco-socialism",
+        "Socialist feminism"
+      ],
+      "finding": "Both are reachable only after answering No to a classless, stateless, moneyless society as the final goal. Marxist eco-socialists and socialist feminists who hold that goal cannot reach them: the R82 pattern on the left."
+    },
+    {
+      "id": "R84-F02",
+      "severity": "S2",
+      "nodes": [
+        "Liberal conservatism",
+        "Classical conservatism",
+        "Social conservatism"
+      ],
+      "finding": "All three require answering No to “Should the state guarantee a minimum social safety net?”. A conservative who accepts a minimal safety net is sent to Christian democracy, Muslim democracy or Paternalistic conservatism instead."
+    },
+    {
+      "id": "R84-F03",
+      "severity": "S2",
+      "nodes": [
+        "Situationism",
+        "Surrealism",
+        "Mao-Spontex",
+        "Council Communism (both)"
+      ],
+      "finding": "Council communists answer Yes to a transitional state-form, but the Situationists, who called for “the absolute power of the workers’ councils” (Minimum Definition of Revolutionary Organizations, 1966), must answer No. Breton allied with Trotsky, and the Gauche prolétarienne put armed conquest of power first; adherents of both might answer Yes and land among the Marxist-Leninists."
+    },
+    {
+      "id": "R84-F04",
+      "severity": "S3",
+      "nodes": [
+        "Distributism",
+        "Islamism"
+      ],
+      "finding": "Both require answering Yes to “Should institutional continuity take priority over social reform?”, although Chesterton and Belloc wanted a sweeping redistribution of property and Islamist movements seek to transform state and society."
+    },
+    {
+      "id": "R84-F05",
+      "severity": "S3",
+      "nodes": [
+        "Dirigism",
+        "Tripartite corporatism"
+      ],
+      "finding": "Both require answering No to guaranteeing basic needs as a right, though post-war French dirigisme and the tripartite polities built comprehensive welfare states."
+    },
+    {
+      "id": "R84-F06",
+      "severity": "S3",
+      "nodes": [
+        "Religious nationalism"
+      ],
+      "finding": "Requires answering Yes to putting national interests before all other commitments, which a religious nationalist may reject if religion comes first."
+    },
+    {
+      "id": "R84-F07",
+      "severity": "S3",
+      "nodes": [
+        "Classical liberalism"
+      ],
+      "finding": "Requires answering Yes to abolishing most welfare programmes and economic regulations; modern classical liberals such as Hayek accepted a guaranteed minimum income."
+    },
+    {
+      "id": "R84-F08",
+      "severity": "S3",
+      "nodes": [
+        "De Leonism"
+      ],
+      "finding": "Requires answering Yes to a transitional state-form, while De Leon expected industrial representation to replace the political state at once."
+    }
+  ],
+  "unchanged": "Questions 204, results 222, one route each; no card text changed.",
+  "publishedDraftCommit": null
+}
