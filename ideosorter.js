@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const assetVersion = "U1.153";
+  const assetVersion = "U1.154";
   const byId = (id) => document.getElementById(id);
   const viewNames = ["home", "quiz", "result", "results", "tree", "about"];
   const ambientProperties = ["--ambient-a", "--ambient-b", "--ambient-c", "--ambient-d", "--ambient-e", "--ambient-f"];
@@ -100,7 +100,7 @@
     "q_utopianSchool:cooperation": "/assets/quark/buttons/cooperation.svg",
     "q_utopianSchool:variety": "/assets/quark/buttons/variety.svg",
     "q_utopianSchool:skill": "/assets/quark/buttons/skill.svg",
-    "q_sovereignType:deciding exceptions to law": "/assets/icons/custom/legal-decision.svg",
+    "q_strongmanLegit:emergency powers": "/assets/icons/custom/legal-decision.svg",
     "q_artisticBreak:independent workers’ education": "/assets/quark/buttons/wisdom.svg",
     "q_artisticBreak:revolutionary avant-garde art": "/assets/quark/buttons/create.svg",
     "q_withdrawalStrategy:counter-economic trade": "/assets/left/buttons/trade.svg",

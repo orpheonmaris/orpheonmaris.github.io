@@ -14,7 +14,7 @@ function dfs(id,path=[],active=new Set()){
 dfs(data.start);
 const answer=(name,id)=>paths.get(name)?.find(([q])=>q===id)?.[1];
 test('R44 graph has 218 endpoints and 200 reachable questions',()=>{
- assert.equal(data.version,'U1.153');assert.equal(paths.size,218);assert.equal(reached.size,200);
+ assert.equal(data.version,'U1.154');assert.equal(paths.size,218);assert.equal(reached.size,201);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
  assert.deepEqual([...reached].sort(),Object.keys(data.graph).sort());
  assert.equal(data.graph.q_statePriority,undefined);
@@ -45,6 +45,6 @@ test('all graph edges appear in visual layouts and no nodes overlap',()=>{
    const dist=Math.max(Math.abs(next.column-c.column),Math.abs(next.row-c.row));if(dist!==1)extended.push([side,c.key,target,dist]);
   }
  }
- assert.equal(all.size,417);
+ assert.equal(all.size,418);
  assert.deepEqual(extended,[]); // R71: the strongman branch was re-laid and the last extended arrow removed
 });

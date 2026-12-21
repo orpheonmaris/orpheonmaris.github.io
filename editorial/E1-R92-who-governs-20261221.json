@@ -1,0 +1,46 @@
+{
+  "round": "R92",
+  "edition": "U1.154",
+  "date": "2026-12-21",
+  "title": "Who governs: Stratocracy, World State and Schmittianism re-placed",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "request": "“The next round would be R92.” Do this now.",
+  "changes": [
+    {
+      "id": "IA-P27",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_stateFunctions, q_strongmanLegit, q_sovereignType, q_militaryRule; Stratocracy, Kraterocracy",
+      "change": "Stratocracy (government by the military as a body) no longer requires “One powerful leader”. It moves to the ruling-elites branch: sovereign legitimacy “Strength” → new question “Should the armed forces govern as an institution?” Yes ⇒ Stratocracy; No ⇒ Kraterocracy. The strongman answer “Armed forces” is removed. The explanation of q_stateFunctions now says ruling elites include a hereditary house, a council of controllers or officers, or any other small ruling group.",
+      "evidence": "Stratocracy card: “government by the military” (Collins; Dictionary.com). Kraterocracy card: rule by those strong enough to take and hold power (Callicles, Gorgias 483c–d)."
+    },
+    {
+      "id": "IA-P22",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_sovereignType, q_strongmanLegit; Schmittianism",
+      "change": "Schmittianism moves from the ruling-elites branch to the one-leader branch: the strongman question’s answers are now Direct popular mandate ⇒ Bonapartism, Charisma ⇒ Personal autocracy, Emergency powers ⇒ Schmittianism, Connections ⇒ Patronalism. “Deciding exceptions to law” is removed from the sovereign-legitimacy question. Schmitt’s sovereign is a single decider, and in 1932 he defended the powers of the Reich President, not a monarch or an elite.",
+      "evidence": "Schmittianism card: Schmitt, Politische Theologie (1922), ch. 1: “Sovereign is he who decides on the exception.” Schmitt’s defence of the Reich President as guardian of the constitution (Der Hüter der Verfassung, 1931) is cited from the standard account; not re-read this round."
+    },
+    {
+      "id": "IA-P24",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_palingenesis, q_proSpiritualFunctions, q_conditioning; World State (Brave New World), Scholar-bureaucracy",
+      "change": "World State moves from the one-leader branch to the ruling-elites branch, since the novel’s state is run by ten World Controllers: spiritual functions “Bureaucrats” → new question “Should citizens be conditioned from birth to accept their place in society?” Yes ⇒ World State; No ⇒ Scholar-bureaucracy. q_palingenesis, which existed only to separate World State, is removed; q_total = Yes now leads straight to the clergy question.",
+      "evidence": "World State card: Huxley, Brave New World (1932), chs. I–II (caste production and conditioning) and XVI (Mustapha Mond, one of the World Controllers)."
+    }
+  ],
+  "deferred": [
+    {
+      "node": "Yellow socialism",
+      "reason": "The Yellows were not a dictatorship, so “One powerful leader” does not fit; but in the elected branch their programme of workers becoming co-owners would meet the distributism questions, and the dividing line from Distributism needs Biétry’s text read before a question is written."
+    },
+    {
+      "node": "q_communism split; Classical vs Orthodox Marxism; Paleolibertarianism; Paleoconservatism; Social conservatism; Reactionary Esotericism; other R90 items",
+      "reason": "As recorded in R90 and R91."
+    }
+  ],
+  "unchanged": "Results 218 (one route each). Questions 201 (q_palingenesis removed; q_militaryRule and q_conditioning added).",
+  "publishedDraftCommit": null
+}
