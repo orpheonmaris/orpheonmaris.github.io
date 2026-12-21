@@ -14,8 +14,8 @@ const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
 
 test('R71: edition and counts',()=>{
- assert.equal(data.version,'U1.147');
- assert.match(js,/assetVersion\s*=\s*"U1\.147"/);
+ assert.equal(data.version,'U1.148');
+ assert.match(js,/assetVersion\s*=\s*"U1\.148"/);
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
  assert.match(html,/222 ideologies\. 204 questions\./);
  assert.equal(paths.size,222);
@@ -25,7 +25,7 @@ test('R71: the 23 new questions match the approved wording and branching',()=>{
  assert.equal(Object.keys(spec).length,23);
  for(const [id,[q,choices]] of Object.entries(spec)){
   assert.equal(g[id].question,q,id);
-  const want=id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_needs']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
+  const want=id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_investment']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
   assert.deepEqual(g[id].choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),want,id);
  }
  // shared wordings reused with separate nodes
@@ -62,7 +62,7 @@ test('R71: every new result has one route at the planned place',()=>{
   'Revisionism':/q_gradualReform=Yes > q_reformMarx=Yes$/,
   'Fabianism':/q_gradualReform=Yes > q_reformMarx=No$/,
   'Ujamaa':/q_transition=Election > q_democraticNorms=No > q_villagisation=Yes$/, // R84
-  'Austromarxism':/q_deLeon=No > q_nationalCulture=Yes$/,
+  'Austromarxism':/q_massparty=Yes > q_nationalCulture=Yes$/, // R86: q_deLeon removed
   'Anarcha-feminism':/q_nsClassStruggle=No > q_nsWomen=Yes$/,
   'Christian anarchism':/q_nsCommunalInsurrection=Christian love and nonresistance$/,
   'Zapatismo':/q_nsConfederations=Govern autonomously without it$/};

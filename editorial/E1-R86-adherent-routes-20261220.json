@@ -1,0 +1,73 @@
+{
+  "round": "R86",
+  "edition": "U1.148",
+  "date": "2026-12-20",
+  "title": "Adherent route test, part 3: De Leonism, the continuity and nation questions, investment before basic needs",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "request": "“Testing real views against the tree.” Continue this.",
+  "changes": [
+    {
+      "defect": "R84-F08",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "De Leonism",
+      "problem": "De Leonism was reached by answering Yes to “Should a transitional power of the working class, a dictatorship of the proletariat, rule after the revolution?”. De Leon’s goal was the immediate “substitution of the political State with the Industrial Government” (Daily People, 20 January 1913), and the Socialist Labor Party set its Workers’ Industrial Republic against the Workers Party’s dictatorship of the proletariat (SLP pamphlet, 1925).",
+      "change": "De Leonism moves to the No side: q_dotp = No → class struggle Yes → culture No → q_nsLeadership = Yes (the party contests political power) → q_nsParty = No (a socialist, not a communist, party) → new node q_partyBallot, reusing the wording and explanation of “Can a proletarian movement’s electoral victory begin the transition in developed countries?”: Yes ⇒ De Leonism; No → q_nsAnarchistStrategy (Platformism, Especifismo, Libertarian Marxism, each one question longer). q_deLeon (“Should industrial unions replace parliament in running socialist society?”) is removed; q_massparty = Yes now leads straight to q_nationalCulture (Austromarxism / Orthodox Marxism).",
+      "sources": [
+        "Daniel De Leon, “Industrial Unionism”, The Daily People, 20 January 1913, marxists.org",
+        "Socialist Labor Party, The Workers Party vs. the Socialist Labor Party (1925), marxists.org"
+      ],
+      "unverified": [
+        "Whether a De Leonist would answer Yes to a distinct organization giving “political leadership”; the SLP saw the party’s political role as ending once the industrial union took over"
+      ]
+    },
+    {
+      "defect": "R84-F04",
+      "severity": "S3",
+      "criterion": "A4",
+      "node": "q_trad; Distributism, Islamism",
+      "problem": "“Should institutional continuity take priority over social reform?” made Distributism and Islamism require putting continuity before reform, although distributists sought a sweeping redistribution of property and Islamist movements seek to remake state and law.",
+      "change": "Same node and routes, new wording: “Should politics be guided by inherited traditions and institutions rather than by plans for a new social order?” Explanation: “Answer Yes if inherited moral, religious and political traditions and institutions should be the main guide of politics, even where restoring them calls for large reforms. Answer No if politics should be guided by a plan or ideal for reshaping society, whether gradual or revolutionary.” Restorationist currents can now answer Yes honestly; the reforming and revolutionary currents on the No side (Kemalism, Jacobinism, Georgism, the liberal and social-democratic chain) still answer No."
+    },
+    {
+      "defect": "R84-F05",
+      "severity": "S3",
+      "criterion": "A4",
+      "node": "q_investment, q_needs; Dirigism, State capitalism",
+      "problem": "Dirigism and State capitalism required answering No to guaranteeing basic needs as a right, although a dirigiste may also back a welfare state (post-war France built one alongside its planning; background, not sourced this round); the cards define both results by who directs or owns investment, not by welfare.",
+      "change": "q_investment now comes before q_needs: q_womenPrimary = No → q_investment (State-owned companies ⇒ State capitalism; Private firms under national plans ⇒ Dirigism; Private firms and markets → q_needs (Yes → q_socCorp …; No → q_regulation …)). State capitalism and Dirigism no longer pass the welfare question; Social corporatism, Social democracy and Social liberalism each take one more question (Private firms and markets, which the Godesberg-scoped Social democracy card and the Social liberalism card both state); every other route keeps its length."
+    },
+    {
+      "defect": "R84-F06",
+      "severity": "S3",
+      "criterion": "A4",
+      "node": "q_conNation; Religious nationalism",
+      "problem": "Religious nationalism required answering Yes to “Should national interests come before all other commitments?”, whose explanation includes overriding religious loyalties.",
+      "change": "q_conNation gets its own wording, “Should the nation be the central focus of politics?”, with the explanation “Answer Yes if the nation, its sovereignty, identity and interests, should be the main reference point of politics, ahead of international, class or purely individual concerns. Yes does not require putting the nation above religion.” The three other nodes that used the old wording (q_natSocAuth, q_natMarket, q_natSocLib) keep it."
+    },
+    {
+      "defect": "R86-D05",
+      "severity": "S3",
+      "criterion": "layout",
+      "node": "Tree layout",
+      "change": "Pro tree: no cell moved (the reordered edges were already adjacent). Anti tree: q_deLeon’s cell removed; q_partyBallot placed; q_nationalCulture, Austromarxism, Orthodox Marxism, De Leonism, q_nsAnarchistStrategy, q_nsOrganizationalTask and Platformism moved. Every edge stays adjacent; crossings unchanged (pro 5, anti 5)."
+    }
+  ],
+  "checkedAndKept": [
+    {
+      "node": "Eco-socialism and Socialist feminism (R84-F01)",
+      "finding": "Kept after the sources were checked. Both currents are defined by democratic socialist programmes that do not commit to a classless, stateless, moneyless society: Kovel and Löwy’s 2001 Ecosocialist Manifesto was co-written by a US Green Party member, a later overview describes ecosocialism as a society free of “most” class divisions, and Ehrenreich’s ‘What is Socialist Feminism?’ (1976) came out of the New American Movement. Marxists in these currents who hold the communist goal reach the communist results (Löwy, for instance, belongs to the Fourth International)."
+    },
+    {
+      "node": "Classical liberalism (R84-F07)",
+      "finding": "Kept. The card defines classical liberalism by limited government that keeps order, administers justice and supplies public works, so answering Yes to abolishing most welfare programmes and economic regulations fits it; a liberal who accepts a guaranteed minimum income, as Friedman did with the negative income tax (Hayek’s similar acceptance of a guaranteed minimum is background, not checked this round), reaches Neoliberalism, whose card describes Friedman’s negative income tax."
+    },
+    {
+      "node": "Tripartite corporatism",
+      "finding": "Kept. It differs from Social corporatism in the tree only by the basic-needs answer; a tripartist who backs guaranteed needs reaches Social corporatism, whose card describes the same institutions."
+    }
+  ],
+  "remainingFindings": [],
+  "unchanged": "Questions 204 (one removed, one added), results 222, one route each; no card text changed.",
+  "publishedDraftCommit": null
+}

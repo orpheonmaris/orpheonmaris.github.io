@@ -17,9 +17,9 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 
 test('R69: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.147');
- assert.match(js,/assetVersion\s*=\s*"U1\.147"/);
- assert.equal((html.match(/U1\.147/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
+ assert.equal(data.version,'U1.148');
+ assert.match(js,/assetVersion\s*=\s*"U1\.148"/);
+ assert.equal((html.match(/U1\.148/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
  assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
  assert.equal(Object.keys(g).length,204);assert.equal(paths.size,222);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
@@ -54,19 +54,19 @@ test('R69: the elected-representatives branch follows the approved plan, one rou
  ["Jacobinism","q_abolish=No > q_trad=No > q_revolution=Yes > q_laicism=No"],
  ["Social georgism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=Yes > q_geoWelf=Yes"],
  ["Georgism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=Yes > q_geoWelf=No"],
- ["Social corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=Yes > q_socCorp=Yes"],
- ["Social democracy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes"],
- ["Social liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=Yes > q_socCorp=No > q_boardSeats=No"],
- ["State capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=State-owned companies"],
- ["Dirigism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=Private firms under national plans"],
- ["Ordoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=Private firms and markets > q_regulation=Yes > q_rulesDiscretion=Fixed rules"],
- ["Tripartite corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=Private firms and markets > q_regulation=Yes > q_rulesDiscretion=Official discretion > q_tripartite=Yes"],
- ["Progressive liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=Private firms and markets > q_regulation=Yes > q_rulesDiscretion=Official discretion > q_tripartite=No"],
- ["National liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=Private firms and markets > q_regulation=No > q_nationalLiberalism=Yes"],
- ["Third way","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=Private firms and markets > q_regulation=No > q_nationalLiberalism=No > q_mobility=Yes"],
- ["Stakeholder capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=Private firms and markets > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=Yes"],
- ["Futarchy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=Private firms and markets > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=No > q_futarchy=Yes"],
- ["Neoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_needs=No > q_investment=Private firms and markets > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=No > q_futarchy=No"]
+ ["Social corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=Yes"],
+ ["Social democracy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes"],
+ ["Social liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_boardSeats=No"],
+ ["State capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=State-owned companies"],
+ ["Dirigism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms under national plans"],
+ ["Ordoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=No > q_regulation=Yes > q_rulesDiscretion=Fixed rules"],
+ ["Tripartite corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=No > q_regulation=Yes > q_rulesDiscretion=Official discretion > q_tripartite=Yes"],
+ ["Progressive liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=No > q_regulation=Yes > q_rulesDiscretion=Official discretion > q_tripartite=No"],
+ ["National liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=No > q_regulation=No > q_nationalLiberalism=Yes"],
+ ["Third way","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=Yes"],
+ ["Stakeholder capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=Yes"],
+ ["Futarchy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=No > q_futarchy=Yes"],
+ ["Neoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=No > q_futarchy=No"]
  ];
  assert.equal(expected.length,33); // R70: Social Credit removed; R71 routes pass through the new questions
  for(const [name,route] of expected) assert.equal(paths.get(name),pre+route,name);
@@ -85,10 +85,10 @@ test('R69: new and reused wordings',()=>{
  assert.deepEqual(g.q_rulesDiscretion.choices.map(c=>c.label),['Fixed rules','Official discretion']);
  // same wording, distinct nodes
  assert.equal(q('q_neoconWar'),q('q_bertWar'));assert.equal(q('q_geolibRent'),q('q_lvt'));assert.equal(q('q_libDist'),q('q_dist'));
- assert.equal(q('q_conNation'),q('q_natMarket'));
+ assert.equal(q('q_conNation'),'Should the nation be the central focus of politics?'); // R86: own wording (Religious nationalism)
  for(const id of ['q_basicIncome','q_revolution','q_boardSeats','q_investment','q_neoconWar','q_libDist']) assert.equal(g[id].explanation,undefined,id);
  // R83: q_geolibRent and q_conNation share their wording, and now their explanation, with q_lvt and q_natSocAuth
- assert.equal(g.q_geolibRent.explanation,g.q_lvt.explanation);assert.equal(g.q_conNation.explanation,g.q_natSocAuth.explanation);
+ assert.equal(g.q_geolibRent.explanation,g.q_lvt.explanation);assert.match(g.q_conNation.explanation,/does not require putting the nation above religion/); // R86
  // R70: q_abolish, q_hierarchy and q_rulesDiscretion gained explanations
  assert.match(data.ideologies.Jacobinism.description,/the sorter’s questions on revolution and on religion in public life are simplified route criteria/); // R82
 });

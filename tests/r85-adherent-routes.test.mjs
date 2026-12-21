@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R85: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.147');
+  assert.equal(data.version, 'U1.148');
   assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
   assert.equal(paths.size, 222); assert.equal(Object.keys(g).length, 204);
 });
