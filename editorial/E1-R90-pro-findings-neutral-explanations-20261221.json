@@ -3,7 +3,7 @@
   "edition": "U1.152",
   "date": "2026-12-21",
   "title": "Second, independent route audit, part 4: pro-property findings and neutral explanations",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-21 ('Publish to the live site', after review on the private test site); published as U1.152",
   "request": "“The next round would be R89, the remaining audit findings.” Continue to do this now. (Taken as the round after R89: the pro-property findings deferred in R87.) Standing instruction from 2026-12-21: explanations must not make the result clear ahead of time.",
   "changes": [
     {
@@ -57,5 +57,5 @@
     }
   ],
   "unchanged": "Results 218 (one route each); questions 200 (q_boardSeats replaced by q_labourReform).",
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "0b68d25"
 }
