@@ -14,9 +14,9 @@ const paths=new Map();
 
 test('R65 edition and counts',()=>{
  assert.equal(data.version,'U1.148');
- assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[222,222,204,111,40]);
- assert.equal(Object.keys(I).length,222);assert.equal(paths.size,222);assert.equal(Object.keys(g).length,204);
- assert.match(html,/222 ideologies\. 204 questions\./);assert.ok(!/\b198\b/.test(html));
+ assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[218,218,200,111,40]);
+ assert.equal(Object.keys(I).length,218);assert.equal(paths.size,218);assert.equal(Object.keys(g).length,200);
+ assert.match(html,/218 ideologies\. 200 questions\./);assert.ok(!/\b198\b/.test(html));
 });
 
 test('B5/C1: Mesoconservatism and its one-answer question are gone; Neoconservatism stays reachable',()=>{
@@ -88,10 +88,10 @@ test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
   const cr=[...diag.values()].filter(n=>n>1).length;
   assert.equal(layout[side].crossings,cr,side); // R71: no extended arrow remains
  }
- assert.equal(new Set(all).size,425);assert.equal(all.length,425);
+ assert.equal(new Set(all).size,417);assert.equal(all.length,417);
  const nodes=new Set([...Object.keys(g).map(q=>'question:'+q),...Object.keys(I).map(n=>'result:'+n)]);nodes.delete('question:'+data.start);
  assert.deepEqual([...nodes].sort(),[...new Set(all)].sort());
  const at=k=>['pro','anti'].flatMap(s=>layout[s].cells).find(c=>c.key===k);
- assert.deepEqual([at('result:Narodnism').column,at('result:Narodnism').row],[4,3]); // R71 relayout; R84: moved into q_villagisation's old cell
- assert.deepEqual([at('question:q_peasantCommune').column,at('question:q_peasantCommune').row],[3,4]);
+ // R86: the q_weed subtree was re-placed after the removals; Narodnism stays next to its question
+ assert.equal(Math.max(Math.abs(at('result:Narodnism').column-at('question:q_peasantCommune').column),Math.abs(at('result:Narodnism').row-at('question:q_peasantCommune').row)),1);
 });

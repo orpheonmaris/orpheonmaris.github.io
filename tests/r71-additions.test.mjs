@@ -8,7 +8,8 @@ const read=p=>readFileSync(resolve(root,p),'utf8');
 const data=JSON.parse(read('data/quiz-data.json')),layout=JSON.parse(read('data/tree-layout.json'));
 const g=data.graph,I=data.ideologies,html=read('index.html'),js=read('ideosorter.js');
 const spec=JSON.parse(read('editorial/E1-R71-additions-20261217.json')).changes.questions;
-const added=['Classical liberalism','Islamism','Christian democracy','Muslim democracy','Social conservatism','Religious nationalism','Gaullism','Kemalism','Green politics','Liberal feminism','Peronism','Eco-fascism','Guardianship of the Jurist','Salafi-jihadism','Caliphatism','Nasserism','Eco-socialism','Socialist feminism','Christian socialism','Revisionism','Fabianism','Ujamaa','Austromarxism','Anarcha-feminism','Christian anarchism','Zapatismo'];
+const removedR86=['Green politics','Liberal feminism','Eco-socialism','Socialist feminism']; // R86: removed at the user's instruction
+const added=['Classical liberalism','Islamism','Christian democracy','Muslim democracy','Social conservatism','Religious nationalism','Gaullism','Kemalism','Peronism','Eco-fascism','Guardianship of the Jurist','Salafi-jihadism','Caliphatism','Nasserism','Christian socialism','Revisionism','Fabianism','Ujamaa','Austromarxism','Anarcha-feminism','Christian anarchism','Zapatismo'];
 const slug=n=>n.toLowerCase().replace(/ /g,'-');
 const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
@@ -16,22 +17,21 @@ const paths=new Map();
 test('R71: edition and counts',()=>{
  assert.equal(data.version,'U1.148');
  assert.match(js,/assetVersion\s*=\s*"U1\.148"/);
- assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
- assert.match(html,/222 ideologies\. 204 questions\./);
- assert.equal(paths.size,222);
+ assert.deepEqual(data.counts,{ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+ assert.match(html,/218 ideologies\. 200 questions\./);
+ assert.equal(paths.size,218);
 });
 
 test('R71: the 23 new questions match the approved wording and branching',()=>{
- assert.equal(Object.keys(spec).length,23);
+ for(const id of ['q_ecoLimits','q_womenPrimary','q_ecoLimitsLeft','q_womenPrimaryLeft']){assert.equal(g[id],undefined,id);delete spec[id];} // R86
+ assert.equal(Object.keys(spec).length,19);
  for(const [id,[q,choices]] of Object.entries(spec)){
   assert.equal(g[id].question,q,id);
   const want=id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_investment']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
   assert.deepEqual(g[id].choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),want,id);
  }
  // shared wordings reused with separate nodes
- assert.equal(g.q_ecoLimitsLeft.question,g.q_ecoLimits.question);
- assert.equal(g.q_womenPrimaryLeft.question,g.q_womenPrimary.question);
- assert.equal(g.q_nsWomen.question,g.q_womenPrimary.question);
+ assert.equal(g.q_nsWomen.question,'Should ending women’s subordination be the primary aim of politics?'); // R86: its two sibling nodes removed
  // three results reached by a new option on an existing question
  assert.equal(g.q_nazbol.choices.at(-1).label,'Popular leader');assert.equal(g.q_nazbol.choices.at(-1).ideology,'Nasserism');
  assert.equal(g.q_nsCommunalInsurrection.choices.at(-1).ideology,'Christian anarchism');
@@ -48,16 +48,12 @@ test('R71: every new result has one route at the planned place',()=>{
   'Religious nationalism':/q_identityLevel=National > q_religiousHeritage=Yes$/,
   'Gaullism':/q_religiousHeritage=No > q_nationalPlans=Yes$/,
   'Kemalism':/q_revolution=Yes > q_laicism=Yes$/,
-  'Green politics':/q_lvt=No > q_ecoLimits=Yes$/, // R82
-  'Liberal feminism':/q_ecoLimits=No > q_womenPrimary=Yes$/,
   'Peronism':/q_corpo=Yes > q_labourMovement=Yes$/,
   'Eco-fascism':/q_raceLarp=No > q_wildNature=Yes$/,
   'Guardianship of the Jurist':/q_guelph=Spiritual > q_jurist=Yes$/,
   'Salafi-jihadism':/q_jurist=No > q_caliph=Yes > q_armedCaliphate=Yes$/,
   'Caliphatism':/q_caliph=Yes > q_armedCaliphate=No$/,
   'Nasserism':/q_nazbol=Popular leader$/,
-  'Eco-socialism':/q_weed=No > q_ecoLimitsLeft=Yes$/,
-  'Socialist feminism':/q_ecoLimitsLeft=No > q_womenPrimaryLeft=Yes$/,
   'Christian socialism':/q_democraticNorms=Yes > q_christianEthics=Yes$/,
   'Revisionism':/q_gradualReform=Yes > q_reformMarx=Yes$/,
   'Fabianism':/q_gradualReform=Yes > q_reformMarx=No$/,
@@ -66,7 +62,8 @@ test('R71: every new result has one route at the planned place',()=>{
   'Anarcha-feminism':/q_nsClassStruggle=No > q_nsWomen=Yes$/,
   'Christian anarchism':/q_nsCommunalInsurrection=Christian love and nonresistance$/,
   'Zapatismo':/q_nsConfederations=Govern autonomously without it$/};
- assert.equal(Object.keys(want).length,26);
+ assert.equal(Object.keys(want).length,22); // R86: four removed
+ for(const n of removedR86) assert.equal(I[n],undefined,n);
  for(const [n,re] of Object.entries(want)) assert.match(paths.get(n),re,n);
  assert.match(paths.get('Theocracy'),/q_jurist=No > q_caliph=No$/);
  assert.match(paths.get('Democratic socialism'),/q_christianEthics=No > q_gradualReform=No$/);
@@ -85,7 +82,7 @@ test('R71: approved rewrites are general and context-free',()=>{
  for(const id of ['q_nepTime','q_chinaBourgeois','q_dws','q_bureaucraticCollectivism','q_nsCulturalRevolution','q_nsEarlierRevolutions','q_nsChuang']) assert.doesNotMatch(g[id].question,/USSR|Soviet|China|Mao-era|Cultural Revolution|NEP|1928/,id);
 });
 
-test('R71: all 26 new cards meet the card standard, with their own banners',()=>{
+test('R71: all 22 remaining new cards meet the card standard, with their own banners',()=>{
  const flags=new Set();
  for(const n of added){
   const c=I[n];assert.ok(c,n);
@@ -101,7 +98,7 @@ test('R71: all 26 new cards meet the card standard, with their own banners',()=>
   assert.match(read('assets/editorial/flags/README.md'),new RegExp('`'+s+'\\.svg` \\(R71\\)'),n);
   flags.add(c.flag);
  }
- assert.equal(flags.size,26);
+ assert.equal(flags.size,22); // R86: four removed
  const editorial=added.filter(n=>I[n].quoteKind==='description');
  assert.deepEqual(editorial.sort(),['Caliphatism','Eco-fascism','Religious nationalism','Salafi-jihadism']);
  for(const n of editorial) assert.equal(I[n].author,'Editorial description');

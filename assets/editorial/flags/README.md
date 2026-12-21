@@ -13,14 +13,11 @@ Hand-drawn SVG banners made for the site in review rounds, with no generated art
 - `christian-socialism.svg` (R71): The cross between two ears of wheat, for socialism grounded in Christian ethics. Original design; no established flag exists for this category.
 - `classical-liberalism.svg` (R71): The torch of liberty, for limited government that still builds public works. Original design; no established flag exists for this category.
 - `eco-fascism.svg` (R71): The fasces crowned with leaves, for authoritarian rule placing nature above economic needs. Original design; the movement’s own flags are terror, hate or regime insignia and are not reproduced.
-- `eco-socialism.svg` (R71): The green-and-red diagonal flag of red-green movements. Redrawn in the site style from a documented flag or emblem.
 - `fabianism.svg` (R71): The tortoise of the Fabian Society, for slow, steady reform. Redrawn in the site style from a documented flag or emblem.
 - `gaullism.svg` (R71): The French tricolour with the red Cross of Lorraine, as on Free France's flag and de Gaulle's presidential standard. Redrawn in the site style from a documented flag or emblem.
-- `green-politics.svg` (R71): The sunflower used by Green parties. Redrawn in the site style from a documented flag or emblem.
 - `guardianship-of-the-jurist.svg` (R71): The scales of religious law under a crescent, for a senior jurist holding supreme authority. Original design; the movement’s own flags are terror, hate or regime insignia and are not reproduced.
 - `islamism.svg` (R71): The open book above crossed swords on green, after the Muslim Brotherhood flag, without its inscription. Redrawn in the site style from a documented flag or emblem.
 - `kemalism.svg` (R71): The six arrows of the Republican People's Party on red, for republicanism, nationalism, populism, statism, secularism and reform. Redrawn in the site style from a documented flag or emblem.
-- `liberal-feminism.svg` (R71): The purple, white and green tricolour of the women's suffrage movement. Redrawn in the site style from a documented flag or emblem.
 - `muslim-democracy.svg` (R71): A ballot marked with the crescent entering a ballot box, for Islamic values in a democratic state. Original design; no established flag exists for this category.
 - `nasserism.svg` (R71): The flag of the United Arab Republic, red, white and black with two green stars. Redrawn in the site style from a documented flag or emblem.
 - `peronism.svg` (R71): The Justicialist colours, white at the hoist and sky blue at the fly, with the clasped hands of the Peronist emblem. Redrawn in the site style from a documented flag or emblem.
@@ -28,7 +25,6 @@ Hand-drawn SVG banners made for the site in review rounds, with no generated art
 - `revisionism.svg` (R71): Rising steps, for socialism reached through gradual reform. Original design; no established flag exists for this category.
 - `salafi-jihadism.svg` (R71): A sword beneath the crescent, for armed struggle to establish a caliphate. Original design; the movement’s own flags are terror, hate or regime insignia and are not reproduced.
 - `social-conservatism.svg` (R71): The household with linked rings, for law upholding traditional marriage and family. Original design; no established flag exists for this category.
-- `socialist-feminism.svg` (R71): The women's symbol enclosing a star, for ending women's subordination through socialism. Original design; no established flag exists for this category.
 - `ujamaa.svg` (R71): The green, black and green tricolour of the Tanganyika African National Union. Redrawn in the site style from a documented flag or emblem.
 - `zapatismo.svg` (R71): The red star on black of the Zapatista Army of National Liberation. Redrawn in the site style from a documented flag or emblem.
 

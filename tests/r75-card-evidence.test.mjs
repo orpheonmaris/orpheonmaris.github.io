@@ -9,11 +9,11 @@ const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) &
 
 test('R75: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.148');
-  assert.deepEqual(data.counts, { ideologies: 222, questions: 204, routes: 222, shared: 111, quarkOnly: 12, leftOnly: 40, curated: 59 });
+  assert.deepEqual(data.counts, { ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55 });
 });
 test('R75: every card in the family meets C4', () => {
   const fam = Object.entries(I).filter(([, v]) => v.family === FAMILY);
-  assert.equal(fam.length, 30);
+  assert.equal(fam.length, 28); // R86: Green politics and Liberal feminism removed
   for (const [n, v] of fam) {
     assert.ok(v.quote && v.author && v.description, n);
     assert.ok(src(v.quoteSource), n + ' quoteSource');

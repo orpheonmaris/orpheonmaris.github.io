@@ -12,8 +12,8 @@ const UNDONE=[]; // R77: the two cards left for the user are now complete
 
 test('R67: edition and counts',()=>{
  assert.equal(data.version,'U1.148');
- assert.deepEqual(data.counts,{ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
- assert.equal(Object.keys(I).length,222);
+ assert.deepEqual(data.counts,{ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+ assert.equal(Object.keys(I).length,218);
 });
 
 test('R67/R77: all 26 family cards carry description, description source and quotation',()=>{

@@ -9,8 +9,8 @@ const paths = new Map();
 
 test('R86: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.148');
-  assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
-  assert.equal(paths.size, 222); assert.equal(Object.keys(g).length, 204);
+  assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.equal(paths.size, 218); assert.equal(Object.keys(g).length, 200);
 });
 test('R86: De Leonism rejects a transitional dictatorship and contests elections', () => {
   assert.match(paths.get('De Leonism'), /q_dotp=No > .*q_nsLeadership=Yes > q_nsParty=No > q_partyBallot=Yes$/);
@@ -22,19 +22,30 @@ test('R86: De Leonism rejects a transitional dictatorship and contests elections
   assert.match(paths.get('Dialectical Prometheanism'), /q_nsParty=Yes > q_nsWorldwideParty=/);
 });
 test('R86: the continuity and conservative nation questions', () => {
-  assert.equal(g.q_trad.question, 'Should politics be guided by inherited traditions and institutions rather than by plans for a new social order?');
-  assert.match(g.q_trad.explanation, /even where restoring them calls for large reforms/);
+  assert.equal(g.q_trad.question, 'Should politics be guided chiefly by inherited traditions and institutions?');
+  assert.match(g.q_trad.explanation, /even where restoring them calls for large reforms\. Answer No if politics should be guided mainly by principles or goals such as individual liberty, equality or welfare/);
   assert.equal(g.q_conNation.question, 'Should the nation be the central focus of politics?');
   assert.notEqual(g.q_conNation.question, g.q_natSocAuth.question);
   assert.match(paths.get('Distributism'), /q_trad=Yes/); assert.match(paths.get('Islamism'), /q_trad=Yes/);
   assert.match(paths.get('Religious nationalism'), /q_conNation=Yes > q_identityLevel=National > q_religiousHeritage=Yes$/);
 });
 test('R86: investment comes before the basic-needs question', () => {
-  assert.match(paths.get('State capitalism'), /q_womenPrimary=No > q_investment=State-owned companies$/);
-  assert.match(paths.get('Dirigism'), /q_womenPrimary=No > q_investment=Private firms under national plans$/);
+  assert.match(paths.get('State capitalism'), /q_lvt=No > q_investment=State-owned companies$/);
+  assert.match(paths.get('Dirigism'), /q_lvt=No > q_investment=Private firms under national plans$/);
   assert.doesNotMatch(paths.get('Dirigism'), /q_needs/);
   assert.match(paths.get('Social democracy'), /q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes$/);
   assert.match(paths.get('Neoliberalism'), /q_investment=Private firms and markets > q_needs=No > q_regulation=No/);
+});
+test('R86: Green politics, Liberal feminism, Eco-socialism and Socialist feminism are removed', () => {
+  for (const n of ['Green politics', 'Liberal feminism', 'Eco-socialism', 'Socialist feminism']) {
+    assert.equal(data.ideologies[n], undefined, n); assert.ok(!paths.has(n), n);
+    for (const side of ['pro', 'anti']) assert.ok(!layout[side].cells.some(c => c.key === 'result:' + n), n);
+    const s = n.toLowerCase().replace(/ /g, '-');
+    for (const p of [`assets/editorial/flags/${s}.svg`, `assets/thumbs/${s}.webp`, `assets/display/${s}.webp`]) assert.ok(!fs.existsSync(new URL('../' + p, import.meta.url)), p);
+  }
+  for (const q of ['q_ecoLimits', 'q_womenPrimary', 'q_ecoLimitsLeft', 'q_womenPrimaryLeft']) assert.equal(g[q], undefined, q);
+  assert.match(paths.get('Blanquism'), /q_weed=No > q_transition=Coup$/);
+  assert.equal(g.q_nsWomen.question, 'Should ending women’s subordination be the primary aim of politics?');
 });
 test('R86: layout adjacency and crossings', () => {
   for (const side of ['pro', 'anti']) {

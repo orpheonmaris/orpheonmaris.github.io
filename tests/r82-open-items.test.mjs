@@ -9,14 +9,13 @@ const paths = new Map();
 
 test('R82: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.148');
-  assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
-  assert.equal(paths.size, 222);
+  assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.equal(paths.size, 218);
 });
 test('R82: ecology and women’s questions come before the basic-needs question', () => {
-  assert.match(paths.get('Green politics'), /q_lvt=No > q_ecoLimits=Yes$/);
-  assert.match(paths.get('Liberal feminism'), /q_lvt=No > q_ecoLimits=No > q_womenPrimary=Yes$/);
-  assert.match(paths.get('Social democracy'), /q_womenPrimary=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes$/);
-  assert.match(paths.get('Neoliberalism'), /q_womenPrimary=No > q_investment=Private firms and markets > q_needs=No > / /* R86 */);
+  for (const n of ['Green politics', 'Liberal feminism']) assert.equal(data.ideologies[n], undefined, n); // R86: removed
+  assert.match(paths.get('Social democracy'), /q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes$/);
+  assert.match(paths.get('Neoliberalism'), /q_lvt=No > q_investment=Private firms and markets > q_needs=No > / /* R86 */);
 });
 test('R82: the basic-needs question explains the negative income tax case', () => {
   assert.match(g.q_needs.explanation, /negative income tax, counts as No\.$/);
@@ -28,7 +27,6 @@ test('R82: the Jacobinism clause names both route questions', () => {
 });
 test('R82: moved cells and crossings', () => {
   const at = k => layout.pro.cells.find(c => c.key === k);
-  for (const [k, x, y] of [['question:q_ecoLimits',3,7],['result:Green politics',3,8],['question:q_needs',1,6],['question:q_investment',2,7],['result:Dirigism',2,8],['result:Jacobinism',5,8],['result:Kemalism',3,6]])
-    assert.deepEqual([at(k).column, at(k).row], [x, y], k);
+  for (const [k, x, y] of [['result:Jacobinism',5,8],['result:Kemalism',3,6]]) assert.deepEqual([at(k).column, at(k).row], [x, y], k); // R86: the other R82 cells moved again or were removed
   assert.equal(layout.pro.crossings, 5);
 });

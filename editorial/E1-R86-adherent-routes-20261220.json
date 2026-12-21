@@ -2,9 +2,9 @@
   "round": "R86",
   "edition": "U1.148",
   "date": "2026-12-20",
-  "title": "Adherent route test, part 3: De Leonism, the continuity and nation questions, investment before basic needs",
+  "title": "Adherent route test, part 3: De Leonism, the traditions and nation questions, investment before basic needs, and four results removed",
   "status": "draft, awaiting the user's review on the private test site; not published",
-  "request": "“Testing real views against the tree.” Continue this.",
+  "request": "“Testing real views against the tree.” Continue this. Then, after review: “Get rid of green politics and liberalism feminism as they are entirely compatible with multiple already existing ideologies. For De Leonism bear in mind that dictatorship of the proletariat doesn’t mean traditional dictatorship, would they support the Marxian concept? The new question on traditions and institutions is better but the “new social order” part makes it sound inherently revolutionary and like it doesn’t allow for liberalism. Get rid of eco-socialism and socialist feminism for the same reason as the liberal ones.”",
   "changes": [
     {
       "defect": "R84-F08",
@@ -15,11 +15,15 @@
       "change": "De Leonism moves to the No side: q_dotp = No → class struggle Yes → culture No → q_nsLeadership = Yes (the party contests political power) → q_nsParty = No (a socialist, not a communist, party) → new node q_partyBallot, reusing the wording and explanation of “Can a proletarian movement’s electoral victory begin the transition in developed countries?”: Yes ⇒ De Leonism; No → q_nsAnarchistStrategy (Platformism, Especifismo, Libertarian Marxism, each one question longer). q_deLeon (“Should industrial unions replace parliament in running socialist society?”) is removed; q_massparty = Yes now leads straight to q_nationalCulture (Austromarxism / Orthodox Marxism).",
       "sources": [
         "Daniel De Leon, “Industrial Unionism”, The Daily People, 20 January 1913, marxists.org",
-        "Socialist Labor Party, The Workers Party vs. the Socialist Labor Party (1925), marxists.org"
+        "Socialist Labor Party, The Workers Party vs. the Socialist Labor Party (1925), marxists.org",
+        "Joseph Brandon, The Workers Party vs. the Socialist Labor Party (The Weekly People, 1 August 1925; Arm & Hammer Pamphlet no. 8), 1000 Flowers edition (2005), marxists.org",
+        "Daniel De Leon, “Dictatorship of the Proletariat”, Daily People, 23 June 1904, and “On to the Dictatorship!”, Daily People, 1 June 1910, Daniel De Leon Internet Archive"
       ],
       "unverified": [
         "Whether a De Leonist would answer Yes to a distinct organization giving “political leadership”; the SLP saw the party’s political role as ending once the industrial union took over"
-      ]
+      ],
+      "userQuestion": "Would De Leonists support the Marxian concept of the dictatorship of the proletariat, as class rule rather than a dictatorship in the ordinary sense?",
+      "answer": "Not as a transitional rule. Joseph Brandon’s SLP pamphlet (The Weekly People, 1 August 1925) does not reject the concept in the abstract and accepts it for Russia, but holds that in America “a dictatorship of the proletariat is unnecessary, the workers being in a majority”, that “the act of socializing the industries automatically abolishes all classes”, and answers whether a transition period is needed with “an emphatic NO”. That is the No answer as worded (class rule abolished at once, without a transitional political power). De Leon’s own editorials use the phrase without defining it (“Dictatorship of the Proletariat”, 23 June 1904, on the Australian Labor cabinet; “On to the Dictatorship!”, 1 June 1910: “Close behind the bourgeois Dictator comes the Dictatorship of the Proletariat”). The placement therefore follows the SLP’s explicit position; De Leon’s own view of the term is not settled by these texts."
     },
     {
       "defect": "R84-F04",
@@ -27,7 +31,7 @@
       "criterion": "A4",
       "node": "q_trad; Distributism, Islamism",
       "problem": "“Should institutional continuity take priority over social reform?” made Distributism and Islamism require putting continuity before reform, although distributists sought a sweeping redistribution of property and Islamist movements seek to remake state and law.",
-      "change": "Same node and routes, new wording: “Should politics be guided by inherited traditions and institutions rather than by plans for a new social order?” Explanation: “Answer Yes if inherited moral, religious and political traditions and institutions should be the main guide of politics, even where restoring them calls for large reforms. Answer No if politics should be guided by a plan or ideal for reshaping society, whether gradual or revolutionary.” Restorationist currents can now answer Yes honestly; the reforming and revolutionary currents on the No side (Kemalism, Jacobinism, Georgism, the liberal and social-democratic chain) still answer No."
+      "change": "Same node and routes, new wording (revised after the user’s review, which found the first draft’s “rather than by plans for a new social order” too revolutionary in tone and exclusive of liberalism): “Should politics be guided chiefly by inherited traditions and institutions?” Explanation: “Answer Yes if inherited moral, religious and political traditions and institutions should be the main guide of politics, even where restoring them calls for large reforms. Answer No if politics should be guided mainly by principles or goals such as individual liberty, equality or welfare, whether pursued gradually or through revolution.” Restorationist currents can answer Yes honestly; liberal, social-democratic and revolutionary currents answer No."
     },
     {
       "defect": "R84-F05",
@@ -35,7 +39,7 @@
       "criterion": "A4",
       "node": "q_investment, q_needs; Dirigism, State capitalism",
       "problem": "Dirigism and State capitalism required answering No to guaranteeing basic needs as a right, although a dirigiste may also back a welfare state (post-war France built one alongside its planning; background, not sourced this round); the cards define both results by who directs or owns investment, not by welfare.",
-      "change": "q_investment now comes before q_needs: q_womenPrimary = No → q_investment (State-owned companies ⇒ State capitalism; Private firms under national plans ⇒ Dirigism; Private firms and markets → q_needs (Yes → q_socCorp …; No → q_regulation …)). State capitalism and Dirigism no longer pass the welfare question; Social corporatism, Social democracy and Social liberalism each take one more question (Private firms and markets, which the Godesberg-scoped Social democracy card and the Social liberalism card both state); every other route keeps its length."
+      "change": "q_investment now comes before q_needs: q_lvt = No → q_investment (after the R86 removals) (State-owned companies ⇒ State capitalism; Private firms under national plans ⇒ Dirigism; Private firms and markets → q_needs (Yes → q_socCorp …; No → q_regulation …)). State capitalism and Dirigism no longer pass the welfare question; Social corporatism, Social democracy and Social liberalism each take one more question (Private firms and markets, which the Godesberg-scoped Social democracy card and the Social liberalism card both state); every other route keeps its length."
     },
     {
       "defect": "R84-F06",
@@ -46,18 +50,22 @@
       "change": "q_conNation gets its own wording, “Should the nation be the central focus of politics?”, with the explanation “Answer Yes if the nation, its sovereignty, identity and interests, should be the main reference point of politics, ahead of international, class or purely individual concerns. Yes does not require putting the nation above religion.” The three other nodes that used the old wording (q_natSocAuth, q_natMarket, q_natSocLib) keep it."
     },
     {
+      "defect": "R86-D06",
+      "severity": "S2",
+      "criterion": "B3/B5",
+      "node": "Green politics, Liberal feminism, Eco-socialism, Socialist feminism",
+      "problem": "The user judged the four results entirely compatible with several existing ideologies, so that they do not mark a distinct position in the taxonomy.",
+      "change": "Removed at the user’s instruction: the four result cards, their questions (q_ecoLimits, q_womenPrimary in the pro tree; q_ecoLimitsLeft, q_womenPrimaryLeft in the anti tree), their tree cells, and their banners, thumbnails and display images (with the flag README entries). q_lvt = No now leads to q_investment; q_weed = No leads to q_transition. Anarcha-feminism and its question q_nsWomen stay. Counts: 218 ideologies, 200 questions, 218 routes; curated 55. The static totals in index.html (meta descriptions, the question counter and the results page) were updated. The Eco-fascism card’s mention of “Green politics and eco-socialism” as movements is unchanged."
+    },
+    {
       "defect": "R86-D05",
       "severity": "S3",
       "criterion": "layout",
       "node": "Tree layout",
-      "change": "Pro tree: no cell moved (the reordered edges were already adjacent). Anti tree: q_deLeon’s cell removed; q_partyBallot placed; q_nationalCulture, Austromarxism, Orthodox Marxism, De Leonism, q_nsAnarchistStrategy, q_nsOrganizationalTask and Platformism moved. Every edge stays adjacent; crossings unchanged (pro 5, anti 5)."
+      "change": "Pro tree: removals plus three cells moved (q_investment, State capitalism, q_needs). Anti tree: q_deLeon’s cell removed; q_partyBallot placed; the De Leon area re-placed (q_nationalCulture, Austromarxism, Orthodox Marxism, De Leonism, q_nsAnarchistStrategy, q_nsOrganizationalTask and Platformism); after the removals, the whole q_weed subtree (48 cells) was re-placed with the R71 layout solver so that q_weed and q_transition stay adjacent. Every edge stays adjacent; crossings unchanged (pro 5, anti 5)."
     }
   ],
   "checkedAndKept": [
-    {
-      "node": "Eco-socialism and Socialist feminism (R84-F01)",
-      "finding": "Kept after the sources were checked. Both currents are defined by democratic socialist programmes that do not commit to a classless, stateless, moneyless society: Kovel and Löwy’s 2001 Ecosocialist Manifesto was co-written by a US Green Party member, a later overview describes ecosocialism as a society free of “most” class divisions, and Ehrenreich’s ‘What is Socialist Feminism?’ (1976) came out of the New American Movement. Marxists in these currents who hold the communist goal reach the communist results (Löwy, for instance, belongs to the Fourth International)."
-    },
     {
       "node": "Classical liberalism (R84-F07)",
       "finding": "Kept. The card defines classical liberalism by limited government that keeps order, administers justice and supplies public works, so answering Yes to abolishing most welfare programmes and economic regulations fits it; a liberal who accepts a guaranteed minimum income, as Friedman did with the negative income tax (Hayek’s similar acceptance of a guaranteed minimum is background, not checked this round), reaches Neoliberalism, whose card describes Friedman’s negative income tax."
@@ -68,6 +76,6 @@
     }
   ],
   "remainingFindings": [],
-  "unchanged": "Questions 204 (one removed, one added), results 222, one route each; no card text changed.",
+  "unchanged": "Results 218 and questions 200 after the four removals (one question also removed and one added for De Leonism); one route each; no other card text changed.",
   "publishedDraftCommit": null
 }

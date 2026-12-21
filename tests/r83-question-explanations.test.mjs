@@ -7,7 +7,7 @@ const g = data.graph;
 
 test('R83: edition, counts and coverage', () => {
   assert.equal(data.version, 'U1.148');
-  assert.deepEqual(data.counts, {ideologies:222,questions:204,routes:222,shared:111,quarkOnly:12,leftOnly:40,curated:59});
+  assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(Object.keys(rec.explanationsAdded).length, 90);
   assert.equal(Object.values(g).filter(n => n.explanation).length, 143); // R85: q_councilCulture shares q_nsCulture's explanation
 });

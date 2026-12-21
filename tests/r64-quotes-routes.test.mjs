@@ -13,8 +13,8 @@ const paths=new Map();
 
 test('R64 edition and counts',()=>{
  assert.equal(data.version,'U1.148');
- assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared],[222,222,204,111]);
- assert.equal(paths.size,222);
+ assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared],[218,218,200,111]);
+ assert.equal(paths.size,218);
 });
 
 test('Nilssonianism stays (removal withdrawn after the user identified its source book)',()=>{
@@ -26,8 +26,8 @@ test('Nilssonianism stays (removal withdrawn after the user identified its sourc
 test('A4: State capitalism no longer requires choosing one powerful leader',()=>{
  const p=paths.get('State capitalism');
  assert.match(p,/q_stateFunctions=Elected representatives/);
- assert.match(p,/q_womenPrimary=No > q_investment=State-owned companies$/); // R69: q_soe replaced by q_investment; R86: q_investment now comes before q_needs
- assert.match(paths.get('Social democracy'),/q_trad=No > q_revolution=No > .*q_ecoLimits=No > q_womenPrimary=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes$/); // R86: investment first; R82: ecology and women's questions come before q_needs
+ assert.match(p,/q_lvt=No > q_investment=State-owned companies$/); // R69: q_soe replaced by q_investment; R86: q_investment now comes before q_needs
+ assert.match(paths.get('Social democracy'),/q_trad=No > q_revolution=No > .*q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes$/); // R86: investment first; R82: ecology and women's questions come before q_needs
  assert.match(paths.get('Autocratic capitalism'),/q_authWelf=No > q_klepto=No$/);
 });
 
@@ -60,7 +60,7 @@ test('replaced quotations are sourced and the old attributions are gone',()=>{
 
 test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
  const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));
- assert.equal(new Set(cells).size,425);
+ assert.equal(new Set(cells).size,417);
  assert.ok(cells.includes('result:Nilssonianism')&&cells.includes('question:q_separation'));
  assert.equal(layout.pro.crossings,5); // R71 relayout; R82: +1
 });
