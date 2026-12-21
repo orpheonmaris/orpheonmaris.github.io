@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R86: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.151');
+  assert.equal(data.version, 'U1.152');
   assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,200);
 });
@@ -33,7 +33,7 @@ test('R86: investment comes before the basic-needs question', () => {
   assert.match(paths.get('State capitalism'), /q_lvt=No > q_investment=State-owned companies$/);
   assert.match(paths.get('Dirigism'), /q_lvt=No > q_investment=Private firms under national plans$/);
   assert.doesNotMatch(paths.get('Dirigism'), /q_needs/);
-  assert.match(paths.get('Social democracy'), /q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes$/);
+  assert.match(paths.get('Social democracy'), /q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_labourReform=Yes$/);
   assert.match(paths.get('Neoliberalism'), /q_investment=Private firms and markets > q_needs=No > q_regulation=No/);
 });
 test('R86: Green politics, Liberal feminism, Eco-socialism and Socialist feminism are removed', () => {

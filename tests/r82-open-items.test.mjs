@@ -8,13 +8,13 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R82: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.151');
+  assert.equal(data.version, 'U1.152');
   assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(paths.size, 218);
 });
 test('R82: ecology and women’s questions come before the basic-needs question', () => {
   for (const n of ['Green politics', 'Liberal feminism']) assert.equal(data.ideologies[n], undefined, n); // R86: removed
-  assert.match(paths.get('Social democracy'), /q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_boardSeats=Yes$/);
+  assert.match(paths.get('Social democracy'), /q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_labourReform=Yes$/);
   assert.match(paths.get('Neoliberalism'), /q_lvt=No > q_investment=Private firms and markets > q_needs=No > / /* R86 */);
 });
 test('R82: the basic-needs question explains the negative income tax case', () => {

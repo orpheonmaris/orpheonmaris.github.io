@@ -1,0 +1,61 @@
+{
+  "round": "R90",
+  "edition": "U1.152",
+  "date": "2026-12-21",
+  "title": "Second, independent route audit, part 4: pro-property findings and neutral explanations",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "request": "“The next round would be R89, the remaining audit findings.” Continue to do this now. (Taken as the round after R89: the pro-property findings deferred in R87.) Standing instruction from 2026-12-21: explanations must not make the result clear ahead of time.",
+  "changes": [
+    {
+      "id": "IA-P28",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_boardSeats, q_labourReform; Social democracy, Social liberalism",
+      "change": "“Should workers have seats on company boards?” replaced by “Should organized labour be the main force behind social reform?”, with an explanation. Yes ⇒ Social democracy; No ⇒ Social liberalism. Board seats did not separate the two: German social liberals backed worker representation in company boards.",
+      "evidence": "FDP, Freiburger Thesen (1971), on the company constitution (Unternehmensverfassung); Gewerkschaftliche Monatshefte 4/1976 (library.fes.de) credits liberals with a contribution to the extended codetermination of employees in the company constitution; Hans-Böckler-Stiftung, Magazin Mitbestimmung, notes the FDP at Freiburg kept the capital side’s predominance, so it backed codetermination short of parity. Text of the theses themselves not read this round."
+    },
+    {
+      "id": "IA-P7",
+      "severity": "S2",
+      "criterion": "A2",
+      "node": "q_proOrganic; Integralism",
+      "change": "Explanation adds that distinct powers bound into one order, with the spiritual ranked above the temporal, count as merged. Catholic integralists, who keep church and state as two powers, had reason to answer No and leave the branch that holds Integralism.",
+      "evidence": "Leo XIII, Immortale Dei (1885), §§13–14, vatican.va: God has given charge of the human race to two powers, the ecclesiastical and the civil, each supreme in its kind, between which there must be a certain orderly connection, comparable to the union of soul and body. The Integralism card (The Josias, 2016): the temporal power must be subordinated to the spiritual."
+    },
+    {
+      "id": "R90-N",
+      "severity": "S2",
+      "criterion": "A1",
+      "node": "q_coop, q_peasantPower, q_democraticState, q_unionNeutrality, q_dreams, q_natLib, q_partyElites, q_nsCulturalRevolution, q_futuristBreak, q_khrushBrezhnev, q_nepTime, q_naziLarp, q_regimeGoal, q_conglomerate, q_electMon, q_minarchy, q_zeBugz, q_socCorp",
+      "change": "Explanations rewritten so they no longer name the thinker, party, movement, text or result that an answer leads to (for example Rothbard, Lenin and Trotsky, the Eurocommunist parties, the Charter of Amiens, the Surrealists, Bordiga, the KAPD, the Gauche prolétarienne, the Futurists, the NEP, Orwell and Zamyatin, Megacorporatocracy, Aristotle and Plato, Minarchism, “stakeholder”). Each still defines its terms and the meaning of each answer. Questions, answers and routes are unchanged."
+    }
+  ],
+  "deferred": [
+    {
+      "node": "Legionarism (racial-supremacy question)",
+      "reason": "Underdetermined: the Legion’s antisemitism mixed religious, national and racial categories, so whether its adherents answer Yes to racial supremacy cannot be settled without reading Codreanu’s texts."
+    },
+    {
+      "node": "Hereditary Monarchy (Commandment, then No to absolute authority)",
+      "reason": "A monarch who reigns above party politics fits none of the three sovereign functions; the fix needs a new option or reordering that would also move Feudal monarchy, Bismarckism and Cameralism."
+    },
+    {
+      "node": "Schmittianism, World State, Stratocracy, Yellow socialism",
+      "reason": "Each sits behind a gateway answer (sovereign type or one powerful leader) that does not fit its form of rule: an elected Reich President, ten World Controllers, military juntas, and a non-dictatorial union movement. Moving them needs new placements."
+    },
+    {
+      "node": "Paleolibertarianism, Paleoconservatism, Social conservatism, Reactionary Esotericism, Reactionaryism, Scholar-bureaucracy",
+      "reason": "Each turns on contested readings (anarchist vs minarchist paleos; national vs regional paleoconservatives; welfare-supporting social conservatives; Evola vs Guénon) and needs its texts read."
+    },
+    {
+      "node": "Peronism, Developmentalism, Neosocialism, Strasserism, National conservatism card, Muslim democracy, Ordoliberalism, Futarchy and Stakeholder ordering",
+      "reason": "Each needs its sources read before a route or card change."
+    },
+    {
+      "node": "Megacorporatocracy, Social vs Tripartite corporatism",
+      "reason": "Kept at the user’s choice in R87."
+    }
+  ],
+  "unchanged": "Results 218 (one route each); questions 200 (q_boardSeats replaced by q_labourReform).",
+  "publishedDraftCommit": null
+}

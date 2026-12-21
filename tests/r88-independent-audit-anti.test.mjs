@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R88: edition and counts', () => {
-  assert.equal(data.version, 'U1.151');
+  assert.equal(data.version, 'U1.152');
   assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(Object.keys(g).length,200); assert.equal(paths.size, 218);
   for (const q of ['q_pluralistAlliance','q_unitedFront','q_unions','q_nsDreams','q_sovietBureaucracy']) assert.equal(g[q], undefined, q);
@@ -25,8 +25,8 @@ test('R88: Italian Left, Leninism and Trotskyism', () => {
   assert.match(paths.get('Italian Left-Communism (Programma)'), /q_unionAdministration=No > q_natLib=No > q_organic=Yes$/);
   assert.match(paths.get('Italian Left-Communism (Battaglia)'), /q_natLib=No > q_organic=No$/);
   assert.match(paths.get('Leninism'), /q_unionAdministration=No > q_natLib=Yes > q_peasantPower=Yes$/);
-  assert.match(g.q_peasantPower.explanation, /April 1917/);
-  assert.match(g.q_natLib.explanation, /as Bordiga held/);
+  assert.match(g.q_peasantPower.explanation, /independent revolutionary force/); // R90: neutral wording
+  assert.match(g.q_natLib.explanation, /in an earlier period/); // R90
   for (const n of ['Orthodox Trotskyism','Posadism','Shachtmanism','Heterodox Trotskyism (Cliffite)']) assert.match(paths.get(n), /q_natLib=Yes > q_peasantPower=No > q_dws=/, n);
 });
 test('R88: council communism, Situationism, Surrealism, syndicalism', () => {

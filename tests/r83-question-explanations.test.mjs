@@ -6,14 +6,14 @@ const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R83-question-exp
 const g = data.graph;
 
 test('R83: edition, counts and coverage', () => {
-  assert.equal(data.version, 'U1.151');
+  assert.equal(data.version, 'U1.152');
   assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(Object.keys(rec.explanationsAdded).length, 90);
-  assert.equal(Object.values(g).filter(n => n.explanation).length, 152); // R89: +6; R88: net +2; R85: q_councilCulture shares q_nsCulture's explanation; R87: q_religiousHeritage gained one
+  assert.equal(Object.values(g).filter(n => n.explanation).length, 153); // R90: +1; R89: +6; R88: net +2; R85: q_councilCulture shares q_nsCulture's explanation; R87: q_religiousHeritage gained one
 });
 test('R83: each added explanation is on the live question and is short', () => {
   for (const [q, t] of Object.entries(rec.explanationsAdded)) {
-    if (!['q_villagisation','q_safetyNet','q_dotp','q_trad','q_conNation','q_coop','q_pragmaticStrongman','q_distNeeds','q_separation','q_temporalReligion','q_verticalSyndicates','q_stateFunctions','q_pluralistAlliance','q_natLib','q_unions','q_partyElites','q_peasantPower','q_organic','q_nsCulture','q_councilCulture','q_weed','q_experts','q_peasantCommune','q_producerCorporations','q_khrushBrezhnev','q_nsExpropriation'].includes(q) && g[q]) assert.equal(g[q].explanation, t, q); // R84 shortened q_villagisation's after its move; R85 rewrote q_safetyNet's and q_dotp's with their new wording
+    if (!['q_villagisation','q_proOrganic','q_electMon','q_minarchy','q_zeBugz','q_socCorp','q_nepTime','q_naziLarp','q_regimeGoal','q_conglomerate','q_dreams','q_unionNeutrality','q_democraticState','q_partyElites','q_nsCulturalRevolution','q_futuristBreak','q_safetyNet','q_dotp','q_trad','q_conNation','q_coop','q_pragmaticStrongman','q_distNeeds','q_separation','q_temporalReligion','q_verticalSyndicates','q_stateFunctions','q_pluralistAlliance','q_natLib','q_unions','q_partyElites','q_peasantPower','q_organic','q_nsCulture','q_councilCulture','q_weed','q_experts','q_peasantCommune','q_producerCorporations','q_khrushBrezhnev','q_nsExpropriation'].includes(q) && g[q]) assert.equal(g[q].explanation, t, q); // R84 shortened q_villagisation's after its move; R85 rewrote q_safetyNet's and q_dotp's with their new wording
     assert.ok(t.length <= 260, q);
   }
   for (const q of rec.consideredAndLeftWithout) if (g[q] && !['q_religiousHeritage','q_peasantPower','q_natLib','q_nsCulturalRevolution','q_nsAnarchistTraditions','q_experts'].includes(q)) assert.equal(g[q].explanation, undefined, q); // R85 removed q_nsCulturalRevolt
