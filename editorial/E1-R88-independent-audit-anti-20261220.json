@@ -3,7 +3,7 @@
   "edition": "U1.150",
   "date": "2026-12-20",
   "title": "Second, independent route audit, part 2: anti-property findings (S1 and S2)",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-20 ('publish to the live site', after review on the private test site); published as U1.150",
   "request": "“The next round would be R88, which works through the anti-property audit findings.” Do this now.",
   "method": "The anti-property findings of the independent audit were checked again against primary texts before any change. This round makes definite changes for the S1 finding and the S2 findings that held up; one S2 finding (Blanquism) did not hold up and is kept; one (Fiumanism and the national-revolutionary results) needs a move between trees and is deferred with reasons. The S3 and minor findings follow in a later round.",
   "changes": [
@@ -80,5 +80,5 @@
     }
   ],
   "unchanged": "Results 218 (one route each). Questions 200 (q_pluralistAlliance and q_unions removed; q_democraticState and q_unionNeutrality added; q_nsDreams renamed q_dreams; q_natLib and q_peasantPower reworded and given explanations).",
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "cc388bd"
 }
