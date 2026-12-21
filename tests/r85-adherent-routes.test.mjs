@@ -26,6 +26,12 @@ test('R85: Situationism sits with the council communists', () => {
   assert.equal(g.q_nsCulturalRevolt, undefined);
   assert.match(paths.get('Acid Communism'), /q_nsCulture=Yes > q_nsDreams=No$/);
 });
+test('R85: the transitional-power question names the dictatorship of the proletariat, not a state', () => {
+  assert.equal(g.q_dotp.question, 'Should a transitional power of the working class, a dictatorship of the proletariat, rule after the revolution?');
+  assert.match(g.q_dotp.explanation, /through a party state or through workers’ councils\. No means the revolution should abolish class rule at once/);
+  for (const n of ['Council Communism (Organizational Unitarism)', 'Council Communism (Organizational Dualism)', 'Situationism', 'Marxism-Leninism', 'Orthodox Trotskyism']) assert.match(paths.get(n), /q_dotp=Yes/, n);
+  for (const n of ['Anarcho-communism', 'Communization (Endnotes)', 'Camattism']) assert.match(paths.get(n), /q_dotp=No/, n);
+});
 test('R85: Mao-Spontex sits with the Maoists', () => {
   assert.match(paths.get('Mao-Spontex'), /q_dotp=Yes > .*q_laborAristocracy=No > q_nsCulturalRevolution=Yes$/);
   assert.match(paths.get('Maoism'), /q_nsCulturalRevolution=No > q_peopleWar=Yes > q_universalPPW=No$/);

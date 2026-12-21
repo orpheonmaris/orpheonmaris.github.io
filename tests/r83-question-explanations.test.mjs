@@ -13,7 +13,7 @@ test('R83: edition, counts and coverage', () => {
 });
 test('R83: each added explanation is on the live question and is short', () => {
   for (const [q, t] of Object.entries(rec.explanationsAdded)) {
-    if (q !== 'q_villagisation' && q !== 'q_safetyNet') assert.equal(g[q].explanation, t, q); // R84 shortened q_villagisation's after its move; R85 rewrote q_safetyNet's with its new wording
+    if (!['q_villagisation','q_safetyNet','q_dotp'].includes(q)) assert.equal(g[q].explanation, t, q); // R84 shortened q_villagisation's after its move; R85 rewrote q_safetyNet's and q_dotp's with their new wording
     assert.ok(t.length <= 260, q);
   }
   for (const q of rec.consideredAndLeftWithout) if (g[q]) assert.equal(g[q].explanation, undefined, q); // R85 removed q_nsCulturalRevolt
