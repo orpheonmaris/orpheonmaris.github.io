@@ -1,0 +1,42 @@
+{
+  "round": "R91",
+  "edition": "U1.153",
+  "date": "2026-12-21",
+  "title": "Second, independent route audit, part 5: Legionarism and the hereditary monarch",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "request": "“The next round would be R89, the remaining audit findings.” Continue to do this now. (Taken as the round after R90.)",
+  "changes": [
+    {
+      "id": "IA-P4",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_racism, q_legionaryRenewal; Legionarism, Siegism",
+      "change": "Legionarism no longer requires Yes to “Should political struggle pursue racial supremacy?”. q_racism = Yes now leads straight to q_siegeAcceleration. q_legionaryRenewal moves to q_fashClergy = No: Yes ⇒ Legionarism; No → q_verticalSyndicates (Falangism, the national syndicalists, Fascism, Fascist Futurism). A neutral explanation is added.",
+      "evidence": "Roland Clark, “Anti-Semitism and the Legion of the Archangel Michael” (Maynooth University repository, MURAL): legionary anti-Semitism diverged from the Nazi biological-racial grounding by stressing cultural and religious arguments and positing religion, not race, as the criterion for exclusion. Clark, PhD thesis (University of Pittsburgh): legionaries described the Legion as a school for creating “new men” who would bring about national rebirth."
+    },
+    {
+      "id": "IA-P15",
+      "severity": "S2",
+      "criterion": "A2",
+      "node": "q_sovereignRole, q_absolute; Hereditary Monarchy",
+      "change": "“Commandment” no longer means making law “by will”: it now means that law and government proceed from the ruler’s authority, exercised alone or through ministers and a parliament. q_absolute’s No now covers a monarch limited by law “even to a largely ceremonial role”. A constitutional monarchist (the Bagehot card) can now answer Commandment, then No, honestly. Routes unchanged.",
+      "evidence": "Hereditary Monarchy card: Walter Bagehot, The English Constitution (1867), “The Monarchy”: the crown valued as an intelligible focus of loyalty above party."
+    }
+  ],
+  "deferred": [
+    {
+      "node": "Schmittianism, World State, Stratocracy, Yellow socialism",
+      "reason": "Each needs a new placement: an elected Reich President, ten World Controllers and military juntas do not fit “One powerful leader” or the sovereign-type options, and the Jaunes were not a dictatorship. Moving them changes the gateway question and needs its own round."
+    },
+    {
+      "node": "Classical vs Orthodox Marxism",
+      "reason": "Underdetermined on present evidence: Marx called the Commune the political form “at last discovered”, but Engels (1891) named the democratic republic as the specific form of the dictatorship of the proletariat, so a question on fixing the form in advance does not cleanly separate Marx and Engels from Kautsky."
+    },
+    {
+      "node": "q_communism split; Paleolibertarianism; Paleoconservatism; Social conservatism; Reactionary Esotericism; and the remaining pro items listed in R90",
+      "reason": "Each needs its sources read before a change."
+    }
+  ],
+  "unchanged": "Results 218 (one route each); questions 200.",
+  "publishedDraftCommit": null
+}

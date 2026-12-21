@@ -14,7 +14,7 @@ function dfs(id,path=[],active=new Set()){
 dfs(data.start);
 const answer=(name,id)=>paths.get(name)?.find(([q])=>q===id)?.[1];
 test('R44 graph has 218 endpoints and 200 reachable questions',()=>{
- assert.equal(data.version,'U1.152');assert.equal(paths.size,218);assert.equal(reached.size,200);
+ assert.equal(data.version,'U1.153');assert.equal(paths.size,218);assert.equal(reached.size,200);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
  assert.deepEqual([...reached].sort(),Object.keys(data.graph).sort());
  assert.equal(data.graph.q_statePriority,undefined);
