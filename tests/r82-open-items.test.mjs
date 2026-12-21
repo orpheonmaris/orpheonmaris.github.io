@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R82: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.148');
+  assert.equal(data.version, 'U1.149');
   assert.deepEqual(data.counts, {ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(paths.size, 218);
 });
@@ -19,7 +19,7 @@ test('R82: ecology and women’s questions come before the basic-needs question'
 });
 test('R82: the basic-needs question explains the negative income tax case', () => {
   assert.match(g.q_needs.explanation, /negative income tax, counts as No\.$/);
-  assert.match(I.Neoliberalism.description, /negative income tax/);
+  assert.match(I.Neoliberalism.description, /Washington Consensus/); // R87: card rescoped from Friedman (1962)
 });
 test('R82: the Jacobinism clause names both route questions', () => {
   assert.match(I.Jacobinism.description, /questions on revolution and on religion in public life are simplified route criteria/);

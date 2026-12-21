@@ -1,0 +1,134 @@
+{
+  "round": "R87",
+  "edition": "U1.149",
+  "date": "2026-12-20",
+  "title": "Second, independent route audit, part 1: pro-property findings",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "request": "“A second, independent route audit” Do this now. Decisions given on 2026-12-20: Neoliberalism — rescope the card; Nazi maoism — verify, then move; Rothbard split — reword the question; removals of Megacorporatocracy, Autocratic capitalism, Corporatocracy and Tripartite corporatism — not chosen (all kept).",
+  "method": "Two independent agents, given no earlier findings, walked every route of the pro-property (108 results) and anti-property (110 results) trees against the rubric (A1–A4, B3) and checked doctrine against sources. Their findings were checked again before any change; this round makes the pro-property changes that were confirmed and decided. The anti-property findings follow in R88.",
+  "changes": [
+    {
+      "id": "IA-P1",
+      "severity": "S1",
+      "criterion": "B3/A4",
+      "node": "Nazi maoism",
+      "change": "Moved to the anti-property tree: q_dugin = No → q_naziLarp (“Should racial nationalists borrow communist revolutionary methods?”): Yes ⇒ Nazi maoism; No → q_natSocAuth. In the pro tree, q_legionaryRenewal = No now leads to q_siegeAcceleration. Card branch updated to Anti-private property.",
+      "evidence": "Franco G. Freda, La disintegrazione del sistema (Edizioni di Ar, 1969), part IV, “L’organizzazione dello Stato popolare”: “sarà necessaria la eliminazione della proprietà privata in tutte le sue espressioni … La proprietà dovrà essere soltanto pubblica” (scan of the 1969 text on archive.org; p. 40 in the 2010 edition). The same text keeps a central state (“Praesidium politico di Stato”), rejects “la politica dei blocchi imperialistici” (so No at q_dugin), uses the language of race, and calls for alliance with forces beyond the left and with guerrilla movements."
+    },
+    {
+      "id": "IA-P5",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "Neoliberalism",
+      "change": "Card rescoped from Friedman (1962) to the policy neoliberalism of the 1980s–1990s, sourced to Williamson’s “What Washington Means by Policy Reform” (1990). The route is unchanged; a Friedmanite now answers Yes at q_abolish and reaches Classical liberalism.",
+      "evidence": "Friedman, Capitalism and Freedom (1962), ch. 2, as quoted by EconLib: activities that cannot be validly justified include “Present social security programs”, public housing, minimum wages and “Detailed regulation of industries”. Williamson (1990), PIIE: privatization, deregulation, import liberalization."
+    },
+    {
+      "id": "IA-P8",
+      "severity": "S2",
+      "criterion": "B3",
+      "node": "q_coop; Left-rothbardianism, Anarcho-capitalism",
+      "change": "“Should state-created or subsidized property titles be considered illegitimate?” becomes “Should libertarians ally with the anti-war and anti-corporate left?”, with a new explanation. The old question split Rothbard from himself.",
+      "evidence": "Murray N. Rothbard, “Confiscation and the Homestead Principle,” The Libertarian Forum 1:6 (15 June 1969): state property is “morally unowned” and open to homesteading, including firms living off the state. The Left-rothbardianism card is defined by the 1969 alliance with the New Left."
+    },
+    {
+      "id": "IA-P3",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_pragmaticStrongman; Social Autocracy, Corporatocracy, Megacorporatocracy, Autocratic capitalism",
+      "change": "Explanation rewritten so that Yes covers a policy model (welfare in return for loyalty, rule in the interest of big business, capitalist growth) as well as a full doctrine. Under the old wording, holders of these four positions had to claim “a full doctrine of society and history” that their own cards deny. Routes unchanged (the user chose to keep all four results)."
+    },
+    {
+      "id": "IA-P20",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "National distributism",
+      "change": "q_natDist now comes before q_corpo: q_total = No → q_natDist (Yes ⇒ National distributism; No → q_corpo …; q_corpo = No → q_nationalLandPolicy). A distributist who wants chartered guilds no longer has to deny occupational bodies a role before reaching the result."
+    },
+    {
+      "id": "IA-P17",
+      "severity": "S2",
+      "criterion": "A2",
+      "node": "q_verticalSyndicates; Fascism",
+      "change": "“Should workers and employers be organized in the same national production syndicates?” becomes “Should workers and employers belong to single compulsory “vertical” syndicates, in place of separate unions and employers’ associations?”, with an explanation that No covers systems that keep separate organizations even where the state joins them in corporations. Italian Fascism now answers No as its route requires.",
+      "evidence": "Under the Rocco law (1926) the Fascist unions held a monopoly of workers’ organization while employers kept their own associations, both installed within the corporatist framework (Cerasi, “Rethinking Italian Corporatism”); Carta del Lavoro (1927), art. 6."
+    },
+    {
+      "id": "IA-P16",
+      "severity": "S2",
+      "criterion": "A2",
+      "node": "q_temporalReligion; Divine monarchy, Caesaropapism",
+      "change": "“Should temporal rulers direct religious institutions?” becomes “Should the ruler govern the church’s doctrine and administration as its head?”; the explanation now says a say in appointments does not make Yes. Divine-right kings who nominated bishops reach Divine monarchy; Caesaropapism matches its card (“governing the church’s administration and doctrine”)."
+    },
+    {
+      "id": "IA-P9/P34",
+      "severity": "S2",
+      "criterion": "A4/A1",
+      "node": "q_trad; Neoconservatism, Islamism",
+      "change": "Explanation narrowed to domestic politics and extended to “returning to a founding religious law”, so that neoconservatives (whose universalist goals concern foreign policy) and revivalist Islamists can answer Yes honestly."
+    },
+    {
+      "id": "IA-P10",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_religiousHeritage; National conservatism, Religious nationalism",
+      "change": "Explanation added: Yes means belonging to the nation is defined by a religious tradition, with the state privileging the majority faith; a public culture shaped by religion does not by itself require Yes."
+    },
+    {
+      "id": "IA-P29",
+      "severity": "S3",
+      "criterion": "A3",
+      "node": "q_distNeeds",
+      "change": "Explanation reworded so the two answers no longer overlap (Yes: a legal right to basic needs; No: security left to family property, guilds, mutual aid and charity)."
+    },
+    {
+      "id": "IA-P19",
+      "severity": "S2",
+      "criterion": "A2",
+      "node": "q_separation",
+      "change": "Explanation reworded so that defending oneself no longer counts as “Aggressively”: Peacefully means growth only by agreement and secession, with self-defence; Aggressively means taking territory or members from rivals by force."
+    },
+    {
+      "id": "IA-P-S3",
+      "severity": "S3",
+      "criterion": "A1",
+      "node": "q_stateFunctions",
+      "change": "Leftover phrase removed from the explanation (“not whether public services violate individual liberty”)."
+    },
+    {
+      "id": "R87-L",
+      "severity": "S3",
+      "criterion": "layout",
+      "node": "Tree layout",
+      "change": "Pro tree: two cells moved out; the q_legionaryRenewal and q_natDist subtrees re-placed with the R71 solver (31 cells moved). Anti tree: q_naziLarp and Nazi maoism placed; the q_naziLarp subtree re-placed (15 cells). Every edge adjacent; crossings unchanged (5 and 5)."
+    }
+  ],
+  "deferredPro": [
+    "IA-P2 Megacorporatocracy duplicates Neocameralism (kept at the user’s choice; card wording to be revisited)",
+    "IA-P4 Legionarism and racial supremacy",
+    "IA-P6 Social vs Tripartite corporatism (kept at the user’s choice)",
+    "IA-P7 Integralism",
+    "IA-P11 Strasserism and the root question",
+    "IA-P12 Neosocialism",
+    "IA-P13 Peronism",
+    "IA-P14 Developmentalism",
+    "IA-P15 Hereditary Monarchy",
+    "IA-P18 Muslim democracy",
+    "IA-P21 Scholar-bureaucracy",
+    "IA-P22 Schmittianism",
+    "IA-P23 Paleolibertarianism",
+    "IA-P24 World State",
+    "IA-P25 Reactionary Esotericism",
+    "IA-P26 Reactionaryism",
+    "IA-P27 Stratocracy",
+    "IA-P28 Social democracy vs Social liberalism",
+    "IA-P30 q_minarchy",
+    "IA-P31 Futarchy and Stakeholder capitalism",
+    "IA-P32 Social conservatism",
+    "IA-P33 Paleoconservatism",
+    "IA-P35 Yellow socialism",
+    "IA-P36 Ordoliberalism"
+  ],
+  "unchanged": "Results 218, questions 200, one route each.",
+  "publishedDraftCommit": null
+}

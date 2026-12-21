@@ -17,9 +17,9 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 
 test('R69: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.148');
- assert.match(js,/assetVersion\s*=\s*"U1\.148"/);
- assert.equal((html.match(/U1\.148/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
+ assert.equal(data.version,'U1.149');
+ assert.match(js,/assetVersion\s*=\s*"U1\.149"/);
+ assert.equal((html.match(/U1\.149/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
  assert.deepEqual(data.counts,{ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
  assert.equal(Object.keys(g).length,200);assert.equal(paths.size,218);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
@@ -95,7 +95,7 @@ test('R69: new and reused wordings',()=>{
 
 test('R69: pro layout keeps every edge adjacent',()=>{
  const pos=new Map(layout.pro.cells.map(c=>[c.key,c]));
- assert.equal(pos.size,203); // R71; R86: four pro cells removed
+ assert.equal(pos.size,201); // R71; R86: four pro cells removed; R87: two moved to the anti tree
  const sf=pos.get('question:q_stateFunctions'),ab=pos.get('question:q_abolish');
  assert.equal(Math.max(Math.abs(sf.column-ab.column),Math.abs(sf.row-ab.row)),1);
  assert.equal(layout.pro.crossings,5); // R71 relayout; R82: +1
