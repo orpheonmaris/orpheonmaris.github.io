@@ -29,7 +29,7 @@ test('R87: Neoliberalism is rescoped to the Washington Consensus', () => {
   assert.match(v.descriptionSource.citation, /^Same as the quotation source/);
 });
 test('R87: reworded questions and explanations', () => {
-  assert.equal(g.q_coop.question, 'Should libertarians ally with the anti-war and anti-corporate left?');
+  assert.match(g.q_coop.question, /^Should businesses that live off state contracts and subsidies be taken over by their workers/);
   assert.match(g.q_pragmaticStrongman.explanation, /welfare in return for loyalty/);
   assert.match(g.q_verticalSyndicates.question, /vertical/);
   assert.equal(g.q_temporalReligion.question, 'Should the ruler govern the church’s doctrine and administration as its head?');
