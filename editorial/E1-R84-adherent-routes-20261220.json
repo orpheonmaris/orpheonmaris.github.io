@@ -3,7 +3,7 @@
   "edition": "U1.146",
   "date": "2026-12-20",
   "title": "Adherent route test, part 1: Ujamaa and Strasserism",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-20 ('Publish to the live site', after review on the private test site); published as U1.146",
   "request": "“Testing real views against the tree.” Do this.",
   "method": "Every one of the 222 routes was read step by step from the tree outline, asking at each question whether a representative adherent of the result, as its own card describes it, would honestly give that answer (A4: no route makes the user agree to a view they do not hold). Suspected misroutes were checked against the card and at least one outside source before any change.",
   "changes": [
@@ -125,5 +125,5 @@
     }
   ],
   "unchanged": "Questions 204, results 222, one route each; no card text changed.",
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "696f296"
 }
