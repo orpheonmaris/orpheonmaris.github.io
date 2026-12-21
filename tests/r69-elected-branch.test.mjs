@@ -17,9 +17,9 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 
 test('R69: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.150');
- assert.match(js,/assetVersion\s*=\s*"U1\.150"/);
- assert.equal((html.match(/U1\.150/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
+ assert.equal(data.version,'U1.151');
+ assert.match(js,/assetVersion\s*=\s*"U1\.151"/);
+ assert.equal((html.match(/U1\.151/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
  assert.deepEqual(data.counts,{ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
  assert.equal(Object.keys(g).length,200);assert.equal(paths.size,218);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
@@ -51,7 +51,7 @@ test('R69: the elected-representatives branch follows the approved plan, one rou
  ["Paternalistic conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_sharia=No > q_safetyNet=Yes > q_christianSocial=No > q_islamicValues=No"],
  ["Classical conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_sharia=No > q_safetyNet=No > q_hierarchy=Yes"],
  ["Liberal conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_sharia=No > q_safetyNet=No > q_hierarchy=No > q_traditionalMorality=No"],
- ["Jacobinism","q_abolish=No > q_trad=No > q_revolution=Yes > q_laicism=No"],
+ ["Jacobinism","q_abolish=No > q_trad=No > q_revolution=Yes > q_laicism=No > q_producerCorporations=No"], // R89
  ["Social georgism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=Yes > q_geoWelf=Yes"],
  ["Georgism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=Yes > q_geoWelf=No"],
  ["Social corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=Yes"],
@@ -90,13 +90,13 @@ test('R69: new and reused wordings',()=>{
  // R83: q_geolibRent and q_conNation share their wording, and now their explanation, with q_lvt and q_natSocAuth
  assert.equal(g.q_geolibRent.explanation,g.q_lvt.explanation);assert.match(g.q_conNation.explanation,/does not require putting the nation above religion/); // R86
  // R70: q_abolish, q_hierarchy and q_rulesDiscretion gained explanations
- assert.match(data.ideologies.Jacobinism.description,/the sorter’s questions on revolution and on religion in public life are simplified route criteria/); // R82
+ assert.match(data.ideologies.Jacobinism.description,/the sorter’s questions on revolution, on religion in public life and on occupational corporations are simplified route criteria/); // R82
 });
 
 test('R69: pro layout keeps every edge adjacent',()=>{
  const pos=new Map(layout.pro.cells.map(c=>[c.key,c]));
- assert.equal(pos.size,201); // R71; R86: four pro cells removed; R87: two moved to the anti tree
+ assert.equal(pos.size,203); // R89: Fiumanism and its question added; R71; R86: four pro cells removed; R87: two moved to the anti tree
  const sf=pos.get('question:q_stateFunctions'),ab=pos.get('question:q_abolish');
  assert.equal(Math.max(Math.abs(sf.column-ab.column),Math.abs(sf.row-ab.row)),1);
- assert.equal(layout.pro.crossings,5); // R71 relayout; R82: +1
+ assert.equal(layout.pro.crossings,4); // R71 relayout; R82: +1
 });

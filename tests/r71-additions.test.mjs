@@ -15,8 +15,8 @@ const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
 
 test('R71: edition and counts',()=>{
- assert.equal(data.version,'U1.150');
- assert.match(js,/assetVersion\s*=\s*"U1\.150"/);
+ assert.equal(data.version,'U1.151');
+ assert.match(js,/assetVersion\s*=\s*"U1\.151"/);
  assert.deepEqual(data.counts,{ideologies:218,questions:200,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
  assert.match(html,/218 ideologies\. 200 questions\./);
  assert.equal(paths.size,218);
@@ -27,7 +27,7 @@ test('R71: the 23 new questions match the approved wording and branching',()=>{
  assert.equal(Object.keys(spec).length,19);
  for(const [id,[q,choices]] of Object.entries(spec)){
   assert.equal(g[id].question,q,id);
-  const want=id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_investment']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
+  const want=id==='q_laicism'?[['Yes','Kemalism'],['No','q_producerCorporations']]:id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_investment']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
   assert.deepEqual(g[id].choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),want,id);
  }
  // shared wordings reused with separate nodes
@@ -67,7 +67,7 @@ test('R71: every new result has one route at the planned place',()=>{
  for(const [n,re] of Object.entries(want)) assert.match(paths.get(n),re,n);
  assert.match(paths.get('Theocracy'),/q_jurist=No > q_caliph=No$/);
  assert.match(paths.get('Democratic socialism'),/q_christianEthics=No > q_gradualReform=No$/);
- assert.match(paths.get('Jacobinism'),/q_revolution=Yes > q_laicism=No$/);
+ assert.match(paths.get('Jacobinism'),/q_revolution=Yes > q_laicism=No > q_producerCorporations=No$/); // R89
 });
 
 test('R71: approved rewrites are general and context-free',()=>{
@@ -112,5 +112,5 @@ test('R71: new answers have their own icons and the layout has no extended arrow
   for(const [q,n] of Object.entries(g)){const a=pos.get('question:'+q);if(!a)continue;
    for(const c of n.choices){const b=pos.get(key(c));assert.ok(b,key(c));assert.equal(Math.max(Math.abs(a.column-b.column),Math.abs(a.row-b.row)),1,`${q} -> ${key(c)}`)}}
  }
- assert.equal(layout.pro.crossings,5);assert.equal(layout.anti.crossings,1); // R82: pro +1; R85: anti +1
+ assert.equal(layout.pro.crossings,4);assert.equal(layout.anti.crossings,1); // R82: pro +1; R85: anti +1
 });

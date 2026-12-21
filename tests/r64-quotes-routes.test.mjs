@@ -12,7 +12,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R64 edition and counts',()=>{
- assert.equal(data.version,'U1.150');
+ assert.equal(data.version,'U1.151');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared],[218,218,200,111]);
  assert.equal(paths.size,218);
 });
@@ -62,5 +62,5 @@ test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
  const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));
  assert.equal(new Set(cells).size,417);
  assert.ok(cells.includes('result:Nilssonianism')&&cells.includes('question:q_separation'));
- assert.equal(layout.pro.crossings,5); // R71 relayout; R82: +1
+ assert.equal(layout.pro.crossings,4); // R71 relayout; R82: +1
 });

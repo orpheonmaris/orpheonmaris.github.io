@@ -13,7 +13,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.150');
+ assert.equal(data.version,'U1.151');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[218,218,200,111,40]);
  assert.equal(Object.keys(I).length,218);assert.equal(paths.size,218);assert.equal(Object.keys(g).length,200);
  assert.match(html,/218 ideologies\. 200 questions\./);assert.ok(!/\b198\b/.test(html));
@@ -31,7 +31,7 @@ test('B5/C1: Mesoconservatism and its one-answer question are gone; Neoconservat
 test('A3/B3: Narodnism is the village-commune branch of agrarian socialism, not the answer "Terror"',()=>{
  assert.deepEqual(g.q_transition.choices.map(c=>c.label),['Election','Coup','Revolution']);
  assert.ok(!/Terror/.test(JSON.stringify(g)));assert.ok(!js.includes('"q_transition:terror"'));
- assert.equal(g.q_peasantCommune.question,'Should socialism be built on the peasant village commune?');
+ assert.equal(g.q_peasantCommune.question,'Can peasant village communes let a country skip capitalism on the way to socialism?' /* R89 */);
  assert.ok(g.q_peasantCommune.explanation&&/obshchina/.test(g.q_peasantCommune.explanation));
  assert.match(paths.get('Narodnism'),/q_transition=Revolution > q_authSoc=No > q_agrSoc=Yes > q_peasantCommune=Yes$/); // R84: q_villagisation moved to the elected branch (Ujamaa)
  assert.match(paths.get('Agrarian socialism'),/q_agrSoc=Yes > q_peasantCommune=No$/);

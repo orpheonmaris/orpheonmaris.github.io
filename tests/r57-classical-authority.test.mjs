@@ -18,12 +18,12 @@ function visit(id,path=[],anc=new Set()){
 visit(data.start);
 const ans=(n,q)=>routes.get(n)?.find(([node])=>node===q)?.[1];
 test('stable fixed-tree format and advertised totals',()=>{
- assert.equal(data.version,'U1.150');assert.equal(qs.size,200);assert.equal(routes.size,218);
+ assert.equal(data.version,'U1.151');assert.equal(qs.size,200);assert.equal(routes.size,218);
  assert.deepEqual([...routes.keys()].sort(),Object.keys(data.ideologies).sort());
  assert.deepEqual([...qs].sort(),Object.keys(data.graph).sort());
  assert.ok(data.ideologies['Dialectical Prometheanism']);
  assert.ok(data.ideologies['Immortalist Communism']);
- assert.equal(data.graph.q_weed.question,'Should all conflict be avoided when attempting change?');
+ assert.equal(data.graph.q_weed.question,'Should socialism come mainly through model communities and appeals to every class, rather than political struggle?' /* R89 */);
 });
 test('classical governing distinctions',()=>{
  assert.equal(data.graph.q_electMon.question,'What should qualify someone for political authority?');

@@ -1,0 +1,125 @@
+{
+  "round": "R89",
+  "edition": "U1.151",
+  "date": "2026-12-21",
+  "title": "Second, independent route audit, part 3: remaining anti-property findings",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "request": "“The next round would be R89, the remaining audit findings.” Do this now.",
+  "method": "The anti-property findings left after R88 were checked against primary texts. This round makes definite changes for those that held up, moves Fiumanism to the pro-property tree, and records the rest with reasons. The 24 deferred pro-property findings follow in R90.",
+  "changes": [
+    {
+      "id": "IA-A7",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "Fiumanism; q_natSynd, q_fumivFascfu, q_futuristBreak, q_producerCorporations",
+      "change": "Fiumanism moved to the pro-property tree: Elected representatives → … → q_revolution = Yes → q_laicism = No → new question “Should citizens be represented through elected corporations organized by occupation?” Yes ⇒ Fiumanism; No ⇒ Jacobinism. In the anti tree q_natSynd and q_fumivFascfu are removed and q_natMarket = Yes now asks “Should the nation break radically with its past and traditions?” Yes ⇒ Political Futurism; No → q_nazbol. The Jacobinism card names the new question among its simplified route criteria.",
+      "evidence": "Carta del Carnaro (De Ambris text, 1920), art. 2: “La Repubblica del Carnaro è una democrazia diretta che ha per base il lavoro produttivo”; art. 6: the Republic treats property “come una funzione sociale, non come un assoluto diritto o privilegio individuale” (private property kept, not abolished); art. 13: citizens compulsorily enrolled in occupational corporations; art. 4: all religious cults admitted; second art. 34: the National Assembly may name a Comandante only “in caso di grave pericolo”, for at most six months. Manifesto del Partito Politico Futurista Italiano (1918), it.wikisource: “Preparazione della futura socializzazione delle terre”, nationalization of waters and mines, expulsion of the clergy, an Italy no longer subject to its great past; so Political Futurism stays in the anti tree."
+    },
+    {
+      "id": "IA-A10",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_weed; Fabianism, Christian socialism, Ujamaa, Owenism, Fourierism, Saint-Simonianism, Technocracy",
+      "change": "“Should all conflict be avoided when attempting change?” becomes “Should socialism come mainly through model communities and appeals to every class, rather than political struggle?”, with a new explanation. Fabians, Christian socialists and Nyerere, who all rejected class conflict but worked through parties and governments, no longer risk being sent to the utopian results.",
+      "evidence": "Communist Manifesto (1848), III.3, marxists.org: the utopians “habitually appeal to society at large, without the distinction of class; nay, by preference, to the ruling class”, “reject all political, and especially all revolutionary action” and still dream of “experimental realisation of their social Utopias” (phalanstères, Home Colonies)."
+    },
+    {
+      "id": "IA-A11",
+      "severity": "S3",
+      "criterion": "A2",
+      "node": "q_experts; Technocracy, Saint-Simonianism",
+      "change": "“Should technical experts centrally optimize production and distribution?” becomes “Should engineers replace money and prices with energy accounting?”. Saint-Simonians, who also wanted industrialists and scientists to plan production, answered Yes and were sent to Technocracy.",
+      "evidence": "The Technocracy card (Technocracy Inc., Information Brief 50, 1960): replace the price system with distribution by energy accounting. The Saint-Simonianism card: society organized by producers, scientists and engineers, with credit and industry planned."
+    },
+    {
+      "id": "IA-A13",
+      "severity": "S3",
+      "criterion": "A2",
+      "node": "q_peasantCommune; Narodnism, Agrarian socialism",
+      "change": "“Should socialism be built on the peasant village commune?” becomes “Can peasant village communes let a country skip capitalism on the way to socialism?”, with an explanation that restoring land to villages does not by itself mean Yes. Zapata’s Plan of Ayala, which restores village lands, no longer reads as Narodnism.",
+      "evidence": "Narodnism card: the commune as the seed of socialism and the hope that Russia could avoid a capitalist stage. Agrarian socialism card: Plan of Ayala, point 6 (restitution of usurped lands)."
+    },
+    {
+      "id": "IA-A16",
+      "severity": "S3",
+      "criterion": "A4",
+      "node": "q_khrushBrezhnev",
+      "change": "The party-rules quota question becomes “Should the party commit to building communism, in the main, within a generation?”: Yes ⇒ Marxism-Leninism (Khrushchev); No ⇒ Developed Socialism (Brezhnev). The split now turns on doctrine, not a by-law.",
+      "evidence": "Third Programme of the CPSU (1961): communism to be built “in the main” by 1980, ending with “The present generation of Soviet people shall live under communism” (secondary reports; programme text not re-read this round). CIA assessment of the 1986 programme notes that the 1961 programme set communism as the immediate goal for 1980. Brezhnev-era “developed socialism”: 1977 Constitution preamble (already the card source)."
+    },
+    {
+      "id": "IA-A17",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_spiritualNation, q_existingCommunistState; National bolshevism, Niekischism, Limonovism",
+      "change": "q_spiritualNation removed. New question at q_nationalCouncils = No: “Should nationalists rally to an existing communist state as the restorer of national greatness?” Yes ⇒ National bolshevism (Ustryalov); No → q_freeParliament (reworded to “national-revolutionary rule”): Yes ⇒ Limonovism, No ⇒ Niekischism. Ustryalov’s state-centred Russian nationalism had answered Yes to “historical-spiritual destiny” and reached Niekischism.",
+      "evidence": "National bolshevism card (Ustryalov 1920–21): émigrés should accept and support the Soviet state as the force restoring a great Russia. Niekischism card: a German national revolution oriented toward, not ruled by, Soviet Russia."
+    },
+    {
+      "id": "IA-A15",
+      "severity": "S3",
+      "criterion": "A3",
+      "node": "q_nsExpropriation; Individualist Anarchism",
+      "change": "The No explanation no longer says that freedom should rest on “one’s own labour and voluntary exchange”, which contradicted this branch (no lasting markets) and the card’s Stirnerite individualism; No now means revolt without making illegal expropriation a way of life."
+    },
+    {
+      "id": "IA-A20",
+      "severity": "S3",
+      "criterion": "A1",
+      "node": "q_nsCulturalRevolution; Mao-Spontex",
+      "change": "Explanation added: Yes means following and amplifying the masses’ own revolts and the forms of organization they create, as the Gauche prolétarienne held after 1968, rather than first building a directing party."
+    },
+    {
+      "id": "IA-A14",
+      "severity": "S3",
+      "criterion": "A1",
+      "node": "q_nsAnarchistTraditions",
+      "change": "Explanation added: Yes means uniting anarchists of different schools in one movement as a founding principle."
+    },
+    {
+      "id": "IA-A21",
+      "severity": "S3",
+      "criterion": "A4",
+      "node": "Italian Left-Communism (Battaglia) card",
+      "change": "The description adds Battaglia’s view that workers’ councils alone exercise proletarian power with the party as their political leader, which the route question q_organic now tests.",
+      "evidence": "Internationalist Communist Tendency, “The Internationalist Communist Party” (leftcom.org, 5 February 2020): the party as political leader of the revolution, intertwined with councils which would exclusively exercise power; the split that produced Programma Comunista."
+    },
+    {
+      "id": "R89-L",
+      "severity": "S3",
+      "criterion": "layout",
+      "node": "Tree layouts",
+      "change": "Pro tree: q_revolution subtree re-placed with the R71 solver after adding two cells; crossings fall from 5 to 4. Anti tree: three cells removed, two renamed, National bolshevism moved; crossings stay 1. Both 15 × 18, every edge adjacent."
+    }
+  ],
+  "checkedAndKept": [
+    {
+      "node": "Tridemism, Ba'athism, Nasserism (root = No)",
+      "reason": "Each programme put large industry, utilities and resources in public hands while keeping private property elsewhere (Ba'ath constitution 1947, as summarized in secondary sources: state ownership of large industry and transport, with “respected inheritance and the rights of private property”). Whether the basis of the economy is public is underdetermined; kept in the anti-property tree, where their own self-description as socialist places them."
+    },
+    {
+      "node": "Blanquism",
+      "reason": "Unchanged from R88 (see that record)."
+    }
+  ],
+  "deferred": [
+    {
+      "node": "q_communism (classless, stateless and moneyless in one question)",
+      "reason": "Splitting it would reroute Zapatismo, Democratic Confederalism, Anarcho-collectivism and the No-branch results together; it needs a round of its own with each result’s texts read."
+    },
+    {
+      "node": "Classical vs Orthodox Marxism (q_massparty)",
+      "reason": "A replacement question (for example Kautsky’s claim that socialist consciousness is brought from outside) would also move Austromarxism; its texts have not been checked."
+    },
+    {
+      "node": "State socialism card (Bellamy example under a revolutionary route); Communization (Chuang) card vs q_nsChuang; q_markets “lasting”",
+      "reason": "Card and wording issues that need the source texts reread."
+    },
+    {
+      "node": "The 24 deferred pro-property findings from R87",
+      "reason": "Next round (R90)."
+    }
+  ],
+  "unchanged": "Results 218 (one route each); questions 200 (q_natSynd, q_fumivFascfu, q_spiritualNation removed; q_futuristBreak, q_producerCorporations, q_existingCommunistState added).",
+  "publishedDraftCommit": null
+}

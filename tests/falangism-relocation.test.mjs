@@ -47,8 +47,8 @@ test('adjacent fascist and futurist outcomes remain distinct',()=>{
   assert.equal(answer('Strasserism','q_feudalRebirth'),'Yes');
   assert.equal(answer('Fascism','q_fascistInstitution'),'A restored mythical past');
   assert.equal(answer('Fascist Futurism','q_fascistInstitution'),'A radical technological future');
-  assert.equal(answer('Fiumanism','q_fumivFascfu'),'Aesthetic myth and ritual');
-  assert.equal(answer('Political Futurism','q_fumivFascfu'),'A radical break from the past');
+  assert.equal(answer('Fiumanism','q_producerCorporations'),'Yes'); // R89: moved to the pro tree
+  assert.equal(answer('Political Futurism','q_futuristBreak'),'Yes');
   assert.equal(data.graph.q_natvfu,undefined);
 });
 test('both diagrams are complete and extended arrows are explicitly supported',()=>{

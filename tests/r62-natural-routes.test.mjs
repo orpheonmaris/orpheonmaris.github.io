@@ -15,7 +15,7 @@ walk(data.start);
 const route=(name)=>paths.get(name).map(([q,a])=>`${q}=${a}`).join(' > ');
 
 test('R62 edition and counts',()=>{
- assert.equal(data.version,'U1.150');
+ assert.equal(data.version,'U1.151');
  assert.equal(data.counts.questions,200);
  assert.equal(Object.keys(g).length,200);
  assert.equal(paths.size,218);
@@ -31,10 +31,9 @@ test('JONS result carries its correct name and no wrong alias',()=>{
 
 test('national-revolutionary currents that keep market exchange sit on the market side, cluster intact',()=>{
  const base='q_privateProperty=No > q_markets=Yes > q_authMarkSoc=Yes > q_natMarket=Yes';
- assert.equal(route("Ba'athism"),`${base} > q_natSynd=No > q_nazbol=Vanguard`);
- assert.equal(route('Tridemism'),`${base} > q_natSynd=No > q_nazbol=Parliament`);
- assert.equal(route('Fiumanism'),`${base} > q_natSynd=Yes > q_fumivFascfu=Aesthetic myth and ritual`);
- assert.equal(route('Political Futurism'),`${base} > q_natSynd=Yes > q_fumivFascfu=A radical break from the past`);
+ assert.equal(route("Ba'athism"),`${base} > q_futuristBreak=No > q_nazbol=Vanguard`);
+ assert.equal(route('Tridemism'),`${base} > q_futuristBreak=No > q_nazbol=Parliament`);
+ assert.equal(route('Political Futurism'),`${base} > q_futuristBreak=Yes` /* R89 */);
  assert.match(route('Market socialism'),/q_natMarket=No > q_guilds=Through market competition$/);
  assert.deepEqual(g.q_nazbol.choices.map(c=>c.label),['Vanguard','Parliament','Popular leader']); // R71: Nasserism
 });
