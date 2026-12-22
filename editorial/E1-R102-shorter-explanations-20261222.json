@@ -3,7 +3,7 @@
  "edition": "U1.164",
  "date": "2026-12-22",
  "title": "Nine shorter question explanations",
- "status": "draft; awaiting the user’s approval of the exact commit",
+ "status": "approved by the user on 2026-12-22 ('publish to the live site', after review on the private test site); published as U1.164",
  "request": "“Next would be R102.” do this now.",
  "changes": [
   {
@@ -90,5 +90,6 @@
  ],
  "rule": "No explanation on the site is longer than 260 characters.",
  "research": "No new claim is made, so no source was consulted. Each shortened text was compared with the reasons recorded for its clauses in R82–R92 and with the cards they protect.",
- "unchanged": "All questions, answers, routes, cards and layout cells."
+ "unchanged": "All questions, answers, routes, cards and layout cells.",
+ "publishedDraftCommit": "a9bb9fd"
 }
