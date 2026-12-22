@@ -5,7 +5,7 @@
  "basedOn": "U1.164",
  "title": "An explanation for every question; Anarcha-feminism removed",
  "request": "The user asked for R103 and wrote: “I want every question to have an explanation.” After reviewing the first draft (a113a55) he wrote: “Get rid of anarcho-feminism”.",
- "status": "private draft, not published",
+ "status": "approved by the user on 2026-12-22 (“publish to the live site”, after review on the private test site); published as U1.165",
  "scope": "37 explanations added (35 different texts, because two pairs of questions share their wording). All 201 questions now have one. Anarcha-feminism, its question and its artwork are removed. One older explanation loses an example that pointed at it. Six older texts in five questions had straight apostrophes and now have curly ones. No other wording, answer, route, card or placement changes.",
  "rule": "Each says what the answers mean and where the line falls when a question can be read two ways. None names a result, and none is longer than 260 characters.",
  "explanationsAdded": {
@@ -233,5 +233,6 @@
    "after": "No means another form of domination, such as hierarchy as a whole or civilization itself, is treated as primary."
   },
   "effect": "Every route through q_nsClassStruggle = No is one question shorter. Someone who holds anarchist feminist views is now sorted by the kind of anarchism they hold. The user gave no reason. The source noted on the removed card (Ehrlich 1994) treats the state and patriarchy as twin forms of domination, so a question that put women’s subordination first was a doubtful test of it in any case."
- }
+ },
+ "publishedDraftCommit": "25e5343"
 }
