@@ -22,15 +22,16 @@ function visit(id,path=[],ancestry=new Set()){
 visit(d.start);
 const answer=(name,id)=>routes.get(name)?.find(([q])=>q===id)?.[1];
 test('217 outcomes, 202 fixed questions, 418 single-parent edges',()=>{
- assert.equal(d.version,'U1.159');assert.equal(d.counts.ideologies,217);assert.equal(d.counts.routes,217);assert.equal(d.counts.questions,202);
+ assert.equal(d.version,'U1.160');assert.equal(d.counts.ideologies,217);assert.equal(d.counts.routes,217);assert.equal(d.counts.questions,202);
  assert.equal(routes.size,217);assert.equal(questions.size,202);assert.equal(incoming.size,418);assert.ok([...incoming.values()].every(n=>n===1));
  assert.deepEqual([...routes.keys()].sort(),Object.keys(d.ideologies).sort());
  assert.deepEqual([...questions].sort(),Object.keys(d.graph).sort());
 });
 test('three adjacent results have distinct and correctly sourced descriptions',()=>{
  for(const name of ['Jacobinism','Social democracy','Social corporatism']){
-  const card=d.ideologies[name];assert.equal(card.quoteKind,'description');assert.equal(card.author,'Editorial description');
-  assert.ok(card.quoteSource?.url?.startsWith('https://'));assert.ok(card.quoteSource?.citation?.length>150);
+  const card=d.ideologies[name];const src=name==='Social corporatism'?card.quoteSource:card.descriptionSource; /* R98: Jacobinism and Social democracy quoted; their evidence moved to descriptionSource */
+  assert.equal(card.quoteKind,name==='Social corporatism'?'description':undefined);
+  assert.ok(src?.url?.startsWith('https://'));assert.ok(src?.citation?.length>150);
  }
  assert.ok(!d.ideologies.Jacobinism.quote.includes('Pity is treason'));
  // R69: q_organizedInterests removed; Jacobinism is reached by q_revolution, Social democracy by q_boardSeats

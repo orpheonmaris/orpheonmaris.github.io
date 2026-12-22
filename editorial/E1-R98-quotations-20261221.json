@@ -1,0 +1,207 @@
+{
+ "round": "R98",
+ "edition": "U1.160",
+ "date": "2026-12-21",
+ "title": "Real quotations for cards that showed an editorial description",
+ "status": "draft; awaiting the user’s approval of the exact commit",
+ "request": "“Next would be R98, real quotations for cards that don’t have one.” Do this now.",
+ "changes": [
+  {
+   "card": "Agrarian nazism",
+   "family": "National-authoritarian",
+   "before": "Agrarian Nazism denotes the “blood and soil” current associated with Richard Walther Darré. It proposed making a racialized hereditary peasantry the foundation of national life, giving rural reconstruction priority over industrial expansion. Hitler’s government also praised farmers and promoted rural settlement, but industrial rearmament ultimately took precedence over Darré’s plans. This was a tendency within National Socialism, not an entirely separate party.",
+   "quote": "…preserve the peasantry … as the source of the life blood of the German people.",
+   "author": "Hereditary Farm Law (29 September 1933)",
+   "evidence": "Preamble read in the page text returned by the search (germanhistorydocs.org)."
+  },
+  {
+   "card": "Aristocracy",
+   "family": "Sovereigntist",
+   "before": "In the classical philosophical sense, aristocracy is government by a few persons considered outstanding in virtue and judgment, ruling for the common good. Birth alone is not its defining qualification. Hereditary aristocracies existed historically, but they should not be confused with this ideal.",
+   "quote": "…governed by … a few only, an aristocracy; either because the government is in the hands of the most worthy citizens, or because it is the best form for the city and its inhabitants.",
+   "author": "Aristotle, Politics",
+   "evidence": "Read in the full text (Project Gutenberg copy on GitHub), checked against Rackham in the Perseus repository. The Gutenberg web page itself was not opened.",
+   "descriptionBefore": "This result uses Aristotle’s ideal of the rule of the best, especially Politics III.7 and IV.8. The label is not intended to describe every historical hereditary nobility or class of titled landowners. Political merit means excellence in contributing to the common good, not merely inherited status.",
+   "descriptionAfter": "Government by a few people of outstanding virtue and judgment, ruling for the common good. This result follows Aristotle’s ideal of the rule of the best. Birth alone does not qualify anyone, so the ideal should not be confused with the hereditary nobilities of history."
+  },
+  {
+   "card": "Aristotelian timocracy",
+   "family": "Sovereigntist",
+   "before": "Aristotle describes a timocratic constitution as one organized around a property qualification. Political participants who meet the threshold enjoy a measure of equality, making it close to what he elsewhere calls a polity. Land ownership is not the sole possible qualification.",
+   "quote": "…government based upon an assessment of property, which should strictly be called timocracy…",
+   "author": "Aristotle, Nicomachean Ethics",
+   "evidence": "Read in the page text returned by the search, checked against Rackham in the Perseus repository.",
+   "descriptionBefore": "This result represents the property-assessed form of timocracy in Aristotle’s Nicomachean Ethics VIII.10 (1160a31–1160b19). It differs from Plato’s timocracy, which is defined principally by the pursuit of honor and a martial political ethos.",
+   "descriptionAfter": "A constitution based on a property qualification. Everyone who meets the threshold counts as an equal, which brings it close to what Aristotle elsewhere calls a polity. Land is not the only possible qualification. It differs from Plato’s timocracy, which is defined by the pursuit of honor."
+  },
+  {
+   "card": "Benefactorism",
+   "family": "Fictional regimes",
+   "before": "In Yevgeny Zamyatin's We, the One State organizes work, movement, intimacy, and public life through rigid schedules, surveillance, and the Benefactor's authority. It describes freedom as a threat to happiness and claims that numerical rationality can guarantee citizens' well-being. Unlike Ingsoc, which explicitly prizes ruling power for its own sake, the One State justifies coercion as the imposition of rationally calculated collective happiness. This is a fictional dystopian regime, not Zamyatin's political program.",
+   "quote": "If they will not understand that we are bringing them a mathematically faultless happiness, our duty will be to force them to be happy.",
+   "author": "The State newspaper, in Yevgeny Zamyatin’s We",
+   "evidence": "Read in the full text (Project Gutenberg copy on GitHub)."
+  },
+  {
+   "card": "Distributist Reactionaryism",
+   "family": "Sovereigntist",
+   "before": "Restoration of a traditional monarchical and religious order combined with widely distributed productive property in families, small producers and guilds.",
+   "quote": "If we do not restore the Institution of Property we cannot escape restoring the Institution of Slavery; there is no third course.",
+   "author": "Hilaire Belloc, The Servile State (1912)",
+   "evidence": "Read in the full text (Project Gutenberg copy on GitHub)."
+  },
+  {
+   "card": "Fourth Political Theory",
+   "family": "National-authoritarian",
+   "before": "This result follows Aleksandr Dugin’s “Fourth Political Theory” (2009): a proposed ideology beyond liberalism, communism and fascism that takes Dasein, rather than the individual, class or nation, as the subject of politics and opposes a unipolar liberal order with a world of civilizations.",
+   "quote": "There will be no universal standard, neither in the material nor in the spiritual…",
+   "author": "Aleksandr Dugin",
+   "evidence": "Read through the fetch tool: Backman 2020, p. 15. Dugin’s book was not opened."
+  },
+  {
+   "card": "Jacobinism",
+   "family": "Other pro-property",
+   "before": "Jacobinism here represents the radical French republican current associated with the Jacobin Club and the Montagnards in 1793–94. It defended popular sovereignty, civic equality, republican virtue and public provision. Under the pressures of war and revolt, its leading figures also justified extraordinary revolutionary government and repression. It was internally diverse and cannot simply be equated with permanent centralized administration.",
+   "quote": "…virtue, without which terror is destructive; terror, without which virtue is impotent.",
+   "author": "Maximilien Robespierre (5 February 1794)",
+   "evidence": "Read in the page text returned by the search (marxists.org and Fordham copies of the 1794 translation).",
+   "descriptionBefore": "A historically scoped account of Year II Jacobin republicanism, not an endorsement of the Terror or a claim that all Jacobins shared one doctrine. The 1791 Le Chapelier restrictions on occupational associations were enacted before the radical Montagnard phase; the sorter’s questions on revolution, on religion in public life and on occupational corporations are simplified route criteria, not definitive statements about every Jacobin.",
+   "descriptionAfter": "The radical French republican current of the Jacobin Club and the Montagnards in 1793–94. It defended popular sovereignty, civic equality, republican virtue and public provision. Under the pressures of war and revolt, its leading figures also justified extraordinary revolutionary government and repression. It was internally diverse and cannot simply be equated with permanent centralized administration. The 1791 Le Chapelier restrictions on occupational associations were enacted before the radical Montagnard phase; the sorter’s questions on revolution, on religion in public life and on occupational corporations are simplified route criteria, not definitive statements about every Jacobin."
+  },
+  {
+   "card": "Left-eurasianism",
+   "family": "National-authoritarian",
+   "before": "This result follows the pro-Soviet left wing of the émigré Eurasian movement, centred on Pyotr Suvchinsky and D. S. Mirsky in Paris (the Clamart group, 1928–29), which joined the idea of Russia-Eurasia as a distinct civilization to Marxism and support for Soviet socialism.",
+   "quote": "If you don’t set up a Eurasian Soviet government … I shall become a communist.",
+   "author": "D. S. Mirsky, letter to Pyotr Suvchinsky (1925)",
+   "evidence": "Read through the fetch tool: Smirnov 2019, note 5. The edition of the letters was not opened."
+  },
+  {
+   "card": "Limonovism",
+   "family": "National-authoritarian",
+   "before": "This result follows Eduard Limonov and his National Bolshevik Party (1993–2007): radical nationalist and anti-capitalist provocation in avant-garde style, which in the 2000s turned to alliance with the liberal opposition in defence of free assembly and speech.",
+   "quote": "Sebastopol is a Russian city",
+   "author": "National Bolshevik Party slogan in Sevastopol, Ukraine (1999)",
+   "evidence": "Read through the fetch tool: Rogatchevski 2025, which gives no separate source for the slogan."
+  },
+  {
+   "card": "National socialism",
+   "family": "National-authoritarian",
+   "before": "The Nazi Party under Hitler pursued a racist and antisemitic dictatorship, an exclusionary German “national community,” territorial expansion and the suppression of political opposition. Its 1920 programme included some anti-capitalist demands, but the regime largely worked with private businesses under extensive state direction. National Socialism was opposed to Marxist socialism; its name does not make it part of the socialist political tradition. Unlike esoteric Nazi currents, this profile rests on the party’s political and racial programme, not a distinct occult doctrine. The Hitler-led regime also promoted racialized rural settlement, but its industrial rearmament took priority over Darré’s peasant-centered plans.",
+   "quote": "Only someone of German blood … may be a member of the nation.",
+   "author": "Nazi Party programme, point 4 (1920)",
+   "evidence": "Point 4 read in the page text returned by the search (USHMM and Avalon versions)."
+  },
+  {
+   "card": "National syndicalism",
+   "family": "National-authoritarian",
+   "before": "This result follows Edmondo Rossoni’s fascist syndicalism of the 1920s: workers and employers joined in national syndicates of producers within one organization that kept its own power instead of becoming an organ of the state, until Rossoni’s confederation was broken up in 1928.",
+   "quote": "…the fortunes of Italian workers are indissolubly bound to … the Italian nation.",
+   "author": "Edmondo Rossoni (1923)",
+   "evidence": "Read through the fetch tool: Schneider 1936, p. 67, with the footnote to Rossoni 1923."
+  },
+  {
+   "card": "Nazi maoism",
+   "family": "National-authoritarian",
+   "before": "In late-1960s and early-1970s Italy, “Nazi-Maoism” was a loose label for radical-right currents that borrowed Maoist revolutionary methods and anti-imperialist rhetoric while retaining neo-fascist nationalism. Franco Freda proposed joint action with radical left opponents of bourgeois society; Lotta di Popolo was another prominent example. This did not make them Marxist, and guerrilla warfare was not a defining commitment of the tendency.",
+   "quote": "…the elimination of private property in all its forms will be necessary.",
+   "author": "Franco Freda, The Disintegration of the System (1969)",
+   "evidence": "Read in R87 in a scan of the 1969 text; translated for the site in this round."
+  },
+  {
+   "card": "Neoconservatism",
+   "family": "Liberal, conservative & corporatist",
+   "before": "William Kristol and Robert Kagan’s 1996 program calls for American global leadership backed by military superiority, alliances and the promotion of democracy and free markets abroad. It advocates an active international role, including pressure to change authoritarian regimes. Military, diplomatic and economic power serve this goal together; its defining concern is American leadership, rather than a particular domestic welfare policy.",
+   "quote": "What should [America’s international] role be? Benevolent global hegemony.",
+   "author": "William Kristol and Robert Kagan (1996)",
+   "evidence": "Read in the page text returned by the search (Carnegie reprint)."
+  },
+  {
+   "card": "Neoliberalism",
+   "family": "Liberal, conservative & corporatist",
+   "before": "This result follows the market-oriented policy reform of the 1980s and 1990s that John Williamson summarized in 1990 as the “Washington Consensus”: fiscal discipline, a broad tax base with moderate marginal rates, trade liberalization, openness to foreign investment, privatization of state enterprises and deregulation, with public spending redirected toward basic health, education and infrastructure rather than abolished. Friedman’s more radical 1962 programme of ending most welfare and regulation is closer to Classical liberalism on this site.",
+   "quote": "Washington believes in fiscal discipline.",
+   "author": "John Williamson (1990)",
+   "evidence": "Read in R87 on the PIIE page."
+  },
+  {
+   "card": "Platonic timocracy",
+   "family": "Sovereigntist",
+   "before": "In Plato’s Republic, timocracy is a political order centered on honor, ambition, and martial spirit. Its rulers and citizens esteem military discipline and victory more highly than philosophical wisdom, setting it between aristocracy and oligarchy in Plato’s account of declining constitutions.",
+   "quote": "…one thing, and one thing only, is predominantly seen,—the spirit of contention and ambition…",
+   "author": "Socrates, in Plato’s Republic",
+   "evidence": "Read in the full text (Project Gutenberg copy on GitHub), checked against Shorey in the Perseus repository.",
+   "descriptionBefore": "This result follows Plato, Republic VIII (545b–549a), where timocracy is a regime motivated by honor and characterized by a warrior ethos. It does not mean a system in which medals or official military decorations automatically grant office.",
+   "descriptionAfter": "A political order built on honor, ambition and martial spirit. Its rulers prize military discipline and victory above philosophical wisdom, which sets it between aristocracy and oligarchy in Plato’s account of how constitutions decline. It does not mean a system in which medals or decorations automatically grant office."
+  },
+  {
+   "card": "Social democracy",
+   "family": "Other pro-property",
+   "before": "Modern reformist social democracy seeks social security, equality and democratic accountability through public services, labor rights and economic regulation while accepting a mixed economy. Independent trade unions and collective bargaining are important institutions. Public ownership may be justified, but it is not always the defining economic mechanism; corporatist bargaining arrangements can also coexist with social democracy.",
+   "quote": "Freedom, justice and solidarity … are the fundamental values of Socialism.",
+   "author": "SPD, Godesberg Programme (1959)",
+   "evidence": "Read in the page text returned by the search (germanhistorydocs.org).",
+   "descriptionBefore": "This result is scoped to the modern, reformist social-democratic tradition, exemplified by the SPD's 1959 Godesberg Programme, rather than every historically socialist party using the term 'social democratic.' It differs from social corporatism by the breadth of its democratic economic and welfare programme; the two can overlap institutionally.",
+   "descriptionAfter": "Reformist social democracy in the postwar tradition of the SPD’s 1959 Godesberg Programme, not every party that has used the name. It seeks social security, equality and democratic accountability through public services, labor rights, collective bargaining and economic regulation, while accepting a mixed economy. Public ownership may be justified, but it is not the defining mechanism. It can coexist with social corporatism, and differs from it by the breadth of its economic and welfare programme."
+  },
+  {
+   "card": "Superfascism",
+   "family": "National-authoritarian",
+   "before": "This result follows Julius Evola’s “superfascism”: an attempt to push Fascism beyond its modern and populist side toward Tradition, a sacred order opposed to modernity, liberalism, egalitarianism and democracy.",
+   "quote": "My principles are … those that, before the French Revolution, every well-born person considered … normal.",
+   "author": "Julius Evola, statement at his trial (1951)",
+   "evidence": "Read in the page text returned by the search. The 2002 book was not opened; the title and author of the thesis were not shown."
+  }
+ ],
+ "keepADescription": {
+  "Names given by observers, which no movement uses as its own programme": [
+   "Autocratic capitalism",
+   "Corporatocracy",
+   "Megacorporatocracy",
+   "Patronalism",
+   "Religious nationalism",
+   "Social Autocracy / Social Authoritarianism",
+   "Social corporatism",
+   "State capitalism",
+   "Stratocracy"
+  ],
+  "A label put together by the sorter": [
+   "National georgism"
+  ],
+  "Their own statements mainly praise Hitler or call for violence, or the label is mostly used by critics": [
+   "Eco-fascism",
+   "Esoteric Nazism",
+   "Salafi-jihadism",
+   "Siegism"
+  ]
+ },
+ "stillToDo": [
+  "Archeofuturism",
+  "Caliphatism",
+  "Cameralism",
+  "Clerical Fascism",
+  "Communist Futurism",
+  "Dirigism",
+  "Fascist Futurism",
+  "Guild socialism",
+  "Ingsoc",
+  "Landian Accelerationism",
+  "Legionarism",
+  "Market socialism",
+  "National Bolshevism (NBF)",
+  "Neocameralism",
+  "Paleoconservatism",
+  "Stakeholder capitalism",
+  "State corporatism",
+  "Third way",
+  "World State (Brave New World)",
+  "Yellow socialism"
+ ],
+ "checkedAndKept": [
+  "World State (Brave New World): the sentence “All conditioning aims at that…” (ch. 1) was read in R92, but no working link to chapter 1 was confirmed, so the card waits.",
+  "Fascist Futurism: “without Futurism there would never have been a fascist revolution” appears in Emilio Gentile’s article, but the page read does not show who said it, so it was not used.",
+  "Limonovism: the slogan “Russia is everything, the rest is nothing” was found only on Wikipedia pages, so it was not used.",
+  "Clerical Fascism: the copy of the 1939 Slovak constitution that was opened had no readable text."
+ ],
+ "unchanged": "No question, answer, route, explanation or layout cell changes. The evidence behind each replaced editorial text moves to the description source."
+}

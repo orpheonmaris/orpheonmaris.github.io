@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R87: edition and counts', () => {
-  assert.equal(data.version, 'U1.159');
+  assert.equal(data.version, 'U1.160');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
 });
@@ -23,10 +23,10 @@ test('R87: Nazi maoism is in the anti-property tree', () => {
 });
 test('R87: Neoliberalism is rescoped to the Washington Consensus', () => {
   const v = I.Neoliberalism;
-  assert.equal(v.quoteKind, 'description'); assert.equal(v.quote, v.description);
+  assert.equal(v.quoteKind, undefined); assert.equal(v.quote, 'Washington believes in fiscal discipline.'); // R98
   assert.match(v.description, /Washington Consensus/);
   assert.match(v.quoteSource.url, /piie\.com/);
-  assert.match(v.descriptionSource.citation, /^Same as the quotation source/);
+  assert.match(v.descriptionSource.citation, /Ten policy instruments/); // R98
 });
 test('R87: reworded questions and explanations', () => {
   assert.match(g.q_coop.question, /^Should businesses that live off state contracts and subsidies be taken over by their workers/);

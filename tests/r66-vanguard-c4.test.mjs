@@ -12,7 +12,7 @@ const I=data.ideologies;
 const family=Object.entries(I).filter(([,v])=>v.family.startsWith('Vanguard')).map(([k])=>k);
 
 test('R66 edition and counts are unchanged apart from the version',()=>{
- assert.equal(data.version,'U1.159');
+ assert.equal(data.version,'U1.160');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[217,217,202]);
  assert.equal(family.length,18);
 });
@@ -83,5 +83,5 @@ test('C4: scope of this round — the other families are untouched',()=>{
  const R72_FAMILIES=new Set(["Socialist","Other anti-property","Fictional regimes","Liberal, conservative & corporatist","National-authoritarian","Other pro-property","Sovereigntist"]); // R72–R76 complete these families
 const r71=new Set(['Classical liberalism','Islamism','Christian democracy','Muslim democracy','Social conservatism','Religious nationalism','Gaullism','Kemalism','Green politics','Liberal feminism','Peronism','Eco-fascism','Guardianship of the Jurist','Salafi-jihadism','Caliphatism','Nasserism','Eco-socialism','Socialist feminism','Christian socialism','Revisionism','Fabianism','Ujamaa','Austromarxism','Anarcha-feminism','Christian anarchism','Zapatismo']); // R71 additions arrive with full C4 cards
  assert.equal(others.filter(([n,v])=>v.descriptionSource&&!r71.has(n)&&!R72_FAMILIES.has(v.family)).length,0);
- assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,51); // R97: State socialism quoted; R96: Strasserism quoted; R71: +4; R73: +1; R74: +9; R75: +3 (one editorial card, Megacorporatocracy, already counted); R81: +1 (Communist Futurism)
+ assert.equal(Object.values(I).filter(v=>v.quoteKind==='description').length,34); // R98: 17 cards quoted; R97: State socialism quoted; R96: Strasserism quoted; R71: +4; R73: +1; R74: +9; R75: +3 (one editorial card, Megacorporatocracy, already counted); R81: +1 (Communist Futurism)
 });

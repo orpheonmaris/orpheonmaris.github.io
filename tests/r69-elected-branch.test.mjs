@@ -17,9 +17,9 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 
 test('R69: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.159');
- assert.match(js,/assetVersion\s*=\s*"U1\.159"/);
- assert.equal((html.match(/U1\.159/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
+ assert.equal(data.version,'U1.160');
+ assert.match(js,/assetVersion\s*=\s*"U1\.160"/);
+ assert.equal((html.match(/U1\.160/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
  assert.deepEqual(data.counts,{ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
  assert.equal(Object.keys(g).length,202);assert.equal(paths.size,217);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());

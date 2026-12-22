@@ -8,7 +8,7 @@ const U = v => JSON.stringify([v.quoteSource, v.descriptionSource]).includes('UN
 const FAMS = ['National-authoritarian', 'Liberal, conservative & corporatist', 'Sovereigntist', 'Other anti-property', 'Other pro-property'];
 
 test('R79: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.159');
+  assert.equal(data.version, 'U1.160');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
 });
 test('R79: no UNVERIFIED note remains in the five checked families', () => {
@@ -23,6 +23,6 @@ test('R79: replaced quotations read in primary texts', () => {
   assert.match(I['Christian democracy'].quote, /^Not only does the democratic state of mind stem from the inspiration of the Gospel/);
   assert.match(I['Christian democracy'].quoteSource.url, /nd\.edu\/~maritain/);
   assert.match(I['Social conservatism'].quoteSource.label, /p\. 139/);
-  for (const n of ['Legionarism', 'Superfascism']) assert.equal(I[n].description, I[n].quote, n);
-  assert.doesNotMatch(I['Superfascism'].quote, /warrior/);
+  for (const n of ['Legionarism']) assert.equal(I[n].description, I[n].quote, n); // R98: Superfascism quoted
+  assert.doesNotMatch(I['Superfascism'].description, /warrior/);
 });

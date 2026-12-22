@@ -8,7 +8,7 @@ const g = data.graph, I = data.ideologies;
 const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R94: edition and counts', () => {
-  assert.equal(data.version, 'U1.159');
+  assert.equal(data.version, 'U1.160');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
   for (const q of ['q_participation','q_natSocLib']) assert.equal(g[q], undefined, q);

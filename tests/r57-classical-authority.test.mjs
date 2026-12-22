@@ -18,7 +18,7 @@ function visit(id,path=[],anc=new Set()){
 visit(data.start);
 const ans=(n,q)=>routes.get(n)?.find(([node])=>node===q)?.[1];
 test('stable fixed-tree format and advertised totals',()=>{
- assert.equal(data.version,'U1.159');assert.equal(qs.size,202);assert.equal(routes.size,217);
+ assert.equal(data.version,'U1.160');assert.equal(qs.size,202);assert.equal(routes.size,217);
  assert.deepEqual([...routes.keys()].sort(),Object.keys(data.ideologies).sort());
  assert.deepEqual([...qs].sort(),Object.keys(data.graph).sort());
  assert.ok(data.ideologies['Dialectical Prometheanism']);
@@ -36,7 +36,9 @@ test('classical governing distinctions',()=>{
 });
 test('four result cards distinguish sourced descriptions from quotations',()=>{
  for(const n of names.filter(n=>n!=='Landian Accelerationism')){
-  const c=data.ideologies[n];assert.equal(c.author,'Editorial description');assert.equal(c.quoteKind,'description');assert.ok(c.quoteSource?.url);assert.ok(c.quoteSource?.citation);}
+  const c=data.ideologies[n];assert.ok(c.quoteSource?.url);assert.ok(c.quoteSource?.citation);
+  if(n==='Neocameralism'){assert.equal(c.author,'Editorial description');assert.equal(c.quoteKind,'description');}
+  else {assert.equal(c.quoteKind,undefined);assert.match(c.author,/^(Aristotle|Socrates)/);} /* R98: quoted */}
 });
 test('four semantically unique white pictograms using existing site assets',()=>{
  const targets=[

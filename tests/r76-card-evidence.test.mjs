@@ -8,7 +8,7 @@ const FAMILY = 'Sovereigntist';
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R76: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.159');
+  assert.equal(data.version, 'U1.160');
   assert.deepEqual(data.counts, { ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54 });
 });
 test('R76: every card in the family meets C4', () => {
