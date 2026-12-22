@@ -38,7 +38,7 @@ test('R88: council communism, Situationism, Surrealism, syndicalism', () => {
   assert.match(paths.get('Acid Communism'), /q_nsCulture=Yes$/);
   assert.match(paths.get('Syndicalism'), /q_nsStrikeMyth=No > q_unionNeutrality=Yes$/);
   assert.match(paths.get('Anarcho-syndicalism'), /q_nsStrikeMyth=No > q_unionNeutrality=No$/);
-  assert.match(paths.get('Blanquism'), /q_communism=Yes > .*q_uprising=Yes$/ /* R94: new evidence reverses R88 */);
+  assert.match(paths.get('Blanquism'), /q_communism=Yes > .*q_uprising=Sudden uprising$/ /* R94: new evidence reverses R88 */);
 });
 test('R88: anti layout adjacency, size and crossings', () => {
   const side = layout.anti; const at = new Map(side.cells.map(c => [c.key, c]));

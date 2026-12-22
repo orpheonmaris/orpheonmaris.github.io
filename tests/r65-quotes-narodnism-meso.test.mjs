@@ -35,7 +35,7 @@ test('A3/B3: Narodnism is the village-commune branch of agrarian socialism, not 
  assert.ok(g.q_peasantCommune.explanation&&/obshchina/.test(g.q_peasantCommune.explanation));
  assert.match(paths.get('Narodnism'),/q_communism=Yes > .*q_nsParty=No > q_peasantCommune=Yes$/ /* R94 */); // R84: q_villagisation moved to the elected branch (Ujamaa)
  assert.match(paths.get('Agrarian socialism'),/q_agrSoc=Yes > q_villageAutonomy=No$/ /* R94 */);
- assert.match(paths.get('Blanquism'),/q_foco=Yes > q_uprising=Yes$/ /* R94 */);
+ assert.match(paths.get('Blanquism'),/q_foco=Yes > q_uprising=Sudden uprising$/ /* R94 */);
 });
 
 test('C1: replaced quotations are sourced and the old attributions are gone',()=>{

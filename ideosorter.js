@@ -71,6 +71,8 @@
     "q_nsDistribution:according to work contributed": "/assets/quark/buttons/labor.svg",
     "q_nsDistribution:according to need": "/assets/icons/solid/hand-holding-heart.svg",
     "q_nsDistribution:as each community decides": "/assets/icons/solid/code-fork.svg",
+    "q_uprising:sudden uprising": "/assets/quark/buttons/insurrection.svg",
+    "q_uprising:long guerrilla war": "/assets/quark/buttons/guerrilla.svg",
     "q_economicBodies:councils of workers and consumers": "/assets/quark/buttons/cooperation.svg",
     "q_economicBodies:congresses of the whole people": "/assets/quark/buttons/direct democracy.svg",
     "q_nsConfederations:negotiate autonomous coexistence": "/assets/icons/solid/handshake.svg",

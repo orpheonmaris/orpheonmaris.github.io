@@ -18,8 +18,8 @@ test('R94: the final-goal question asks one thing', () => {
   assert.doesNotMatch(g.q_communism.question + g.q_communism.explanation, /money|class/i);
 });
 test('R94: stateless goals under Yes', () => {
-  assert.match(paths.get('Blanquism'), /q_communism=Yes > q_dotp=Yes > q_foco=Yes > q_uprising=Yes$/);
-  assert.match(paths.get('Focoism'), /q_foco=Yes > q_uprising=No$/);
+  assert.match(paths.get('Blanquism'), /q_communism=Yes > q_dotp=Yes > q_foco=Yes > q_uprising=Sudden uprising$/);
+  assert.match(paths.get('Focoism'), /q_foco=Yes > q_uprising=Long guerrilla war$/);
   assert.match(paths.get('Narodnism'), /q_communism=Yes > q_dotp=No > .*q_nsParty=No > q_peasantCommune=Yes$/);
   assert.match(paths.get('Libertarian socialism'), /q_communism=Yes > q_dotp=No > .*q_nsDistribution=As each community decides$/);
 });
@@ -30,7 +30,7 @@ test('R94: currents that keep a state under No', () => {
   assert.match(paths.get('Third international theory'), /q_communism=No > .*q_economicBodies=Congresses of the whole people$/);
 });
 test('R94: new answers have icons, explanations are short, cards carry the evidence', () => {
-  for (const k of ['q_nsDistribution:as each community decides','q_economicBodies:councils of workers and consumers','q_economicBodies:congresses of the whole people']) assert.ok(js.includes(`"${k}":`), k);
+  for (const k of ['q_uprising:sudden uprising','q_uprising:long guerrilla war','q_nsDistribution:as each community decides','q_economicBodies:councils of workers and consumers','q_economicBodies:congresses of the whole people']) assert.ok(js.includes(`"${k}":`), k);
   assert.ok(!js.includes('q_nsConfederations:govern autonomously'));
   for (const q of ['q_communism','q_foco','q_uprising','q_peasantCommune','q_nsDistribution','q_villageAutonomy','q_economicBodies']) assert.ok(g[q].explanation.length <= 260, q);
   assert.match(I['Blanquism'].description, /regular anarchy/);

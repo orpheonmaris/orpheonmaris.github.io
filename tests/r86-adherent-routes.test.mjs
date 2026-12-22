@@ -44,7 +44,7 @@ test('R86: Green politics, Liberal feminism, Eco-socialism and Socialist feminis
     for (const p of [`assets/editorial/flags/${s}.svg`, `assets/thumbs/${s}.webp`, `assets/display/${s}.webp`]) assert.ok(!fs.existsSync(new URL('../' + p, import.meta.url)), p);
   }
   for (const q of ['q_ecoLimits', 'q_womenPrimary', 'q_ecoLimitsLeft', 'q_womenPrimaryLeft']) assert.equal(g[q], undefined, q);
-  assert.match(paths.get('Blanquism'), /q_foco=Yes > q_uprising=Yes$/ /* R94 */);
+  assert.match(paths.get('Blanquism'), /q_foco=Yes > q_uprising=Sudden uprising$/ /* R94 */);
   assert.equal(g.q_nsWomen.question, 'Should ending women’s subordination be the primary aim of politics?');
 });
 test('R86: layout adjacency and crossings', () => {
