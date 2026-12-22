@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const assetVersion = "U1.156";
+  const assetVersion = "U1.157";
   const byId = (id) => document.getElementById(id);
   const viewNames = ["home", "quiz", "result", "results", "tree", "about"];
   const ambientProperties = ["--ambient-a", "--ambient-b", "--ambient-c", "--ambient-d", "--ambient-e", "--ambient-f"];
@@ -113,8 +113,6 @@
     "q_liberalPriority:traditional social norms": "/assets/icons/solid/people-roof.svg",
     "q_civilizationalPriority:socialist transformation": "/assets/icons/solid/hand-fist.svg",
     "q_civilizationalPriority:national-imperial power": "/assets/quark/buttons/national.svg",
-    "q_nationalEconomicPlan:a national production plan": "/assets/icons/solid/clipboard-list.svg",
-    "q_nationalEconomicPlan:organized occupational interests": "/assets/quark/buttons/labor.svg",
     "q_corporatePriority:stable and profitable rule": "/assets/quark/buttons/business.svg",
     "q_corporatePriority:accelerating technological transformation": "/assets/quark/buttons/technology.svg",
     "q_religiousInstitutions:the crown and church": "/assets/icons/custom/crown-and-church.svg",
@@ -124,8 +122,6 @@
     "q_investment:state-owned companies": "/assets/icons/custom/state-enterprise.svg",
     "q_investment:private firms under national plans": "/assets/icons/custom/planned-enterprise.svg",
     "q_investment:private firms and markets": "/assets/left/buttons/trade.svg",
-    "q_rulesDiscretion:fixed rules": "/assets/icons/custom/fixed-rules.svg",
-    "q_rulesDiscretion:official discretion": "/assets/icons/custom/official-discretion.svg",
   };
 
 

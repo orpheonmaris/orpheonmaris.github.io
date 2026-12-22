@@ -6,10 +6,10 @@ const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R83-question-exp
 const g = data.graph;
 
 test('R83: edition, counts and coverage', () => {
-  assert.equal(data.version, 'U1.156');
+  assert.equal(data.version, 'U1.157');
   assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(Object.keys(rec.explanationsAdded).length, 90);
-  assert.equal(Object.values(g).filter(n => n.explanation).length, 159); // R94: +2; R93: +2; R92: +1; R91: +1; R90: +1; R89: +6; R88: net +2; R85: q_councilCulture shares q_nsCulture's explanation; R87: q_religiousHeritage gained one
+  assert.equal(Object.values(g).filter(n => n.explanation).length, 160); // R95: +1; R94: +2; R93: +2; R92: +1; R91: +1; R90: +1; R89: +6; R88: net +2; R85: q_councilCulture shares q_nsCulture's explanation; R87: q_religiousHeritage gained one
 });
 test('R83: each added explanation is on the live question and is short', () => {
   for (const [q, t] of Object.entries(rec.explanationsAdded)) {

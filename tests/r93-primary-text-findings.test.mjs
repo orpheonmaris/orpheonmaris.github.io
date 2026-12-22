@@ -7,7 +7,7 @@ const g = data.graph, I = data.ideologies;
 const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R93: edition and counts', () => {
-  assert.equal(data.version, 'U1.156');
+  assert.equal(data.version, 'U1.157');
   assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(paths.size, 218);
   for (const q of ['q_massparty','q_corpoFocus','q_traditionalMorality']) assert.equal(g[q], undefined, q);
@@ -19,10 +19,10 @@ test('R93: Marx, Kautsky and Bauer split on the state machinery', () => {
 });
 test('R93: Yellow socialism is elected, State corporatism direct', () => {
   assert.match(paths.get('Yellow socialism'), /q_stateFunctions=Elected representatives > .*q_needs=No > q_workerOwnership=Yes$/);
-  assert.match(paths.get('State corporatism'), /q_nationalEconomicPlan=Organized occupational interests$/);
+  assert.match(paths.get('State corporatism'), /q_corpo=Yes > q_labourMovement=No$/ /* R95 */);
 });
 test('R93: Social conservatism before the welfare question', () => {
-  assert.match(paths.get('Social conservatism'), /q_sharia=No > q_publicMorality=Yes$/);
+  assert.match(paths.get('Social conservatism'), /q_liberalPriority=Traditional social norms > q_publicMorality=Yes$/ /* R95 */);
   assert.match(paths.get('Christian democracy'), /q_publicMorality=No > q_safetyNet=Yes > q_christianSocial=Yes$/);
   assert.match(paths.get('Liberal conservatism'), /q_safetyNet=No > q_hierarchy=No$/);
 });

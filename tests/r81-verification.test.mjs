@@ -7,7 +7,7 @@ const I = data.ideologies;
 const U = v => JSON.stringify([v.quoteSource, v.descriptionSource]).includes('UNVERIFIED');
 
 test('R81: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.156');
+  assert.equal(data.version, 'U1.157');
   assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
 });
 test('R81: no UNVERIFIED note remains anywhere on the site', () => {

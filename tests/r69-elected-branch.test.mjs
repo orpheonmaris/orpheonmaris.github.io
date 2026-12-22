@@ -17,9 +17,9 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 
 test('R69: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.156');
- assert.match(js,/assetVersion\s*=\s*"U1\.156"/);
- assert.equal((html.match(/U1\.156/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
+ assert.equal(data.version,'U1.157');
+ assert.match(js,/assetVersion\s*=\s*"U1\.157"/);
+ assert.equal((html.match(/U1\.157/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
  assert.deepEqual(data.counts,{ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
  assert.equal(Object.keys(g).length,202);assert.equal(paths.size,218);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
@@ -33,7 +33,7 @@ test('R69: removed questions are gone and nothing points at them',()=>{
 
 test('R69: the elected-representatives branch follows the approved plan, one route per result',()=>{
  const pre='q_privateProperty=Yes > q_constitution=Yes > q_stateFunctions=Elected representatives > ';
- const expected=[
+ const expected=[ // R95: routes pass q_islamicValues, q_futarchy, q_planPurpose and q_competitionOrder
  ["Objectivism","q_abolish=Yes > q_rationalEgoism=Yes"],
  ["Geolibertarianism","q_abolish=Yes > q_rationalEgoism=No > q_geolibRent=Yes"],
  ["Libertarian distributism","q_abolish=Yes > q_rationalEgoism=No > q_geolibRent=No > q_libDist=Yes"],
@@ -47,26 +47,26 @@ test('R69: the elected-representatives branch follows the approved plan, one rou
  ["Distributism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=Yes > q_distNeeds=No"],
  ["National conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=Yes > q_identityLevel=National > q_religiousHeritage=No > q_nationalPlans=No"],
  ["Paleoconservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=Yes > q_identityLevel=Regional"],
- ["Conservative Liberalism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Individual liberty"],
- ["Paternalistic conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_sharia=No > q_publicMorality=No > q_safetyNet=Yes > q_christianSocial=No > q_islamicValues=No"],
- ["Classical conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_sharia=No > q_publicMorality=No > q_safetyNet=No > q_hierarchy=Yes"],
- ["Liberal conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_liberalPriority=Traditional social norms > q_sharia=No > q_publicMorality=No > q_safetyNet=No > q_hierarchy=No"],
+ ["Conservative Liberalism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_islamicValues=No > q_liberalPriority=Individual liberty"],
+ ["Paternalistic conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_islamicValues=No > q_liberalPriority=Traditional social norms > q_publicMorality=No > q_safetyNet=Yes > q_christianSocial=No"],
+ ["Classical conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_islamicValues=No > q_liberalPriority=Traditional social norms > q_publicMorality=No > q_safetyNet=No > q_hierarchy=Yes"],
+ ["Liberal conservatism","q_abolish=No > q_trad=Yes > q_neoconWar=No > q_dist=No > q_conNation=No > q_islamicValues=No > q_liberalPriority=Traditional social norms > q_publicMorality=No > q_safetyNet=No > q_hierarchy=No"],
  ["Jacobinism","q_abolish=No > q_trad=No > q_revolution=Yes > q_laicism=No > q_producerCorporations=No"], // R89
- ["Social georgism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=Yes > q_geoWelf=Yes"],
- ["Georgism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=Yes > q_geoWelf=No"],
- ["Social corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=Yes"],
- ["Social democracy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_labourReform=Yes"],
- ["Social liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_labourReform=No"],
- ["State capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=State-owned companies"],
- ["Dirigism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms under national plans"],
- ["Ordoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_regulation=Yes > q_rulesDiscretion=Fixed rules"],
- ["Tripartite corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_regulation=Yes > q_rulesDiscretion=Official discretion > q_tripartite=Yes"],
- ["Progressive liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_regulation=Yes > q_rulesDiscretion=Official discretion > q_tripartite=No"],
- ["National liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_regulation=No > q_nationalLiberalism=Yes"],
- ["Third way","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=Yes"],
- ["Stakeholder capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=Yes"],
- ["Futarchy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=No > q_futarchy=Yes"],
- ["Neoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=No > q_futarchy=No"]
+ ["Social georgism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=Yes > q_geoWelf=Yes"],
+ ["Georgism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=Yes > q_geoWelf=No"],
+ ["Social corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=Yes"],
+ ["Social democracy","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_labourReform=Yes"],
+ ["Social liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_labourReform=No"],
+ ["State capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=State-owned companies"],
+ ["Dirigism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms under national plans > q_planPurpose=No"],
+ ["Ordoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=Yes"],
+ ["Tripartite corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=No > q_regulation=Yes > q_tripartite=Yes"],
+ ["Progressive liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=No > q_regulation=Yes > q_tripartite=No"],
+ ["National liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=No > q_regulation=No > q_nationalLiberalism=Yes"],
+ ["Third way","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=Yes"],
+ ["Stakeholder capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=Yes"],
+ ["Futarchy","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=Yes"],
+ ["Neoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_futarchy=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=No > q_regulation=No > q_nationalLiberalism=No > q_mobility=No > q_zeBugz=No"]
  ];
  assert.equal(expected.length,33); // R70: Social Credit removed; R71 routes pass through the new questions
  for(const [name,route] of expected) assert.equal(paths.get(name),pre+route,name);
@@ -81,8 +81,7 @@ test('R69: new and reused wordings',()=>{
  assert.equal(q('q_labourReform'),'Should organized labour be the main force behind social reform?'); // R90
  assert.equal(q('q_investment'),'Who should direct major investment?');
  assert.deepEqual(g.q_investment.choices.map(c=>c.label),['State-owned companies','Private firms under national plans','Private firms and markets']);
- assert.equal(q('q_rulesDiscretion'),'Should regulation follow fixed rules or official discretion?');
- assert.deepEqual(g.q_rulesDiscretion.choices.map(c=>c.label),['Fixed rules','Official discretion']);
+ assert.equal(g.q_rulesDiscretion,undefined); // R95: q_competitionOrder asks it directly
  // same wording, distinct nodes
  assert.equal(q('q_neoconWar'),q('q_bertWar'));assert.equal(q('q_geolibRent'),q('q_lvt'));assert.equal(q('q_libDist'),q('q_dist'));
  assert.equal(q('q_conNation'),'Should the nation be the central focus of politics?'); // R86: own wording (Religious nationalism)

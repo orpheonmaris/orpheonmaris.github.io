@@ -1,0 +1,97 @@
+{
+  "round": "R95",
+  "edition": "U1.157",
+  "date": "2026-12-21",
+  "title": "Pro-property results against their own texts",
+  "status": "draft; awaiting approval",
+  "request": "“Next would be R95, the pro-property results whose sources still need reading.” Now do this. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
+  "changes": [
+    {
+      "id": "R95-1",
+      "node": "Neosocialism; q_investment, q_planPurpose",
+      "change": "Moves from “One powerful leader” to “Elected representatives”: private firms under national plans, then “Should national planning prepare a transition beyond capitalism?” Yes ⇒ Neosocialism, No ⇒ Dirigism. Card reworded.",
+      "evidence": "Marcel Déat, Perspectives socialistes (1930), excerpt at L’histoire socialiste: opinion must know the programme, have discussed it and “sanctionné de son vote”; “Il ne s’agit pas non plus de mettre la légalité en vacances”; the aim is “d’entamer la socialisation de la puissance capitaliste”. The Maitron’s entry on Déat: in his 1933 congress speech he asked socialism not to cut itself off from the middle classes, democracy or the nation.",
+      "contrary": "Marquet and Déat also called for a strong state in 1933, and Déat later became a collaborator; the card covers the 1933 split only. The 1933 speeches themselves were not read."
+    },
+    {
+      "id": "R95-2",
+      "node": "Developmentalism; q_corpo, q_developmentPlan",
+      "change": "No longer behind Yes to “Should occupational groups participate in policymaking?”. After No, the site’s existing question “Should private firms operate under national economic plans?” Yes ⇒ Developmentalism. q_nationalEconomicPlan removed; q_labourMovement=No ⇒ State corporatism.",
+      "evidence": "The card’s source, Park, To Build a Nation (1971), describes a plan made by the government and carried out with private enterprise (pages checked in an earlier round; the PDF could not be reopened in this one). The card says its aim is “not business representation alone”. Nothing on the card supports a policy role for occupational groups."
+    },
+    {
+      "id": "R95-3",
+      "node": "Futarchy; q_futarchy, q_zeBugz",
+      "change": "The prediction-market question moves up, before land rent, investment and welfare. q_zeBugz=No ⇒ Neoliberalism. One sentence added to the card.",
+      "evidence": "Hanson, “Futarchy: Vote Values, But Bet Beliefs”, mason.gmu.edu: it “is intended to be ideologically neutral” and could end anywhere from “an extreme socialism to an extreme minarchy”. The old route made its supporters answer eight policy questions first."
+    },
+    {
+      "id": "R95-4",
+      "node": "Ordoliberalism; q_competitionOrder, q_rulesDiscretion",
+      "change": "No longer behind Yes to “extensive economic regulation”. New question before it: “Should the state’s main economic task be to keep markets competitive?” Yes ⇒ Ordoliberalism. q_rulesDiscretion removed; q_regulation=Yes → q_tripartite.",
+      "evidence": "Quotations in V. J. Vanberg, The Freiburg School: Walter Eucken and Ordoliberalism (Freiburg Discussion Papers 04/11): Böhm, the state’s mandate is “to create, preserve and manage that regulative framework which guarantees the functioning of the free market”; “the state should on no account be allowed to confer privileges”; Eucken, the state as “Hüter der Wettbewerbsordnung”; policy should reform the rules of the game, not intervene in the process (Vanberg’s paraphrase). The question on extensive regulation is explained as detailed rules on prices, labour, finance and products.",
+      "reading": "Eucken and Böhm were read as quoted by Vanberg, not in their own books."
+    },
+    {
+      "id": "R95-5",
+      "node": "Muslim democracy, Islamism; q_islamicValues, q_sharia",
+      "change": "“Should Islamic values guide public policy?” now comes right after the nation question: Yes → “Should Islamic law be the basis of legislation?” Yes ⇒ Islamism, No ⇒ Muslim democracy. Muslim democrats no longer have to rank social norms over liberty or call for broad social protection. q_christianSocial=No ⇒ Paternalistic conservatism. One sentence added to the card.",
+      "evidence": "Ghannouchi, “From Political Islam to Muslim Democracy” (Foreign Affairs, 2016), full text reposted at anixneuseis.gr: “the values of Islam still guide our actions”; the constitution would not cite sharia as a source of legislation; all citizens have the same rights, “whether they are believers, agnostics, or atheists”; the party backs “compassionate capitalism” and wants less dependence on the state as employer."
+    },
+    {
+      "id": "R95-6",
+      "node": "Reactionaryism, Distributist Reactionaryism; q_restoration, q_sovereignType",
+      "change": "The restoration question now comes before the question on the source of legitimacy, so it no longer requires “Inheritance”.",
+      "evidence": "Maistre, Essay on the Generative Principle of Political Constitutions: “God makes kings in the literal sense. He prepares royal races.” A supporter of Maistre would answer “God”, and that answer led away from the result that quotes him.",
+      "reading": "Read as a quotation on Goodreads, not on a page of the book.",
+      "contrary": "On the Pope (1819) may put Maistre on the “merged” side of the question before this one; it was not read."
+    },
+    {
+      "id": "R95-7",
+      "node": "National conservatism, Religious nationalism; q_religiousHeritage",
+      "change": "“Should national identity rest on a shared religious heritage?” reworded to “Should the nation be defined by a single religion?” The National conservatism card now quotes the 2022 Statement of Principles instead of Enoch Powell, and says what the statement holds on religion.",
+      "evidence": "National Conservatism: A Statement of Principles (2022), The American Conservative: principle 1, “Each has a right to maintain its own borders and conduct policies that will benefit its own people”; principle 4, where a Christian majority exists public life “should be rooted in Christianity and its moral vision”, honoured by the state, while “Jews and other religious minorities are to be protected in the observance of their own traditions”. Its supporters would have answered Yes to the old wording and reached Religious nationalism."
+    }
+  ],
+  "checkedAndKept": [
+    {
+      "node": "Stakeholder capitalism",
+      "reason": "Davos Manifesto 2020: retraining is a duty of the company, and the text says nothing on state regulation or welfare. Nothing in it contradicts the route."
+    },
+    {
+      "node": "Agrarian socialism (R94)",
+      "reason": "Plan of Ayala, trans. Womack: special tribunals decide land claims after the triumph; an interim President and state governors are named. This supports No to village self-government outside the state."
+    },
+    {
+      "node": "Focoism (R94)",
+      "reason": "Guevara, Guerrilla Warfare, ch. 1, third lesson: “In underdeveloped America the countryside is the basic area for armed fighting.” This supports “Long guerrilla war”."
+    }
+  ],
+  "deferred": [
+    {
+      "node": "Zapatismo",
+      "reason": "The evidence is now split. In 2005 the EZLN asked for a new constitution; in Moisés’s speech of 31 December 2023 the people must govern themselves, and he no longer wants those who govern (La Jornada Maya, Radio Zapatista). The full 2023 text, “El Común y la No Propiedad”, must be read before the placement is confirmed or reversed."
+    },
+    {
+      "node": "Peronism",
+      "reason": "The Twenty Truths (1950) define democracy as government doing what the people want, and Perón was elected, which points to the elected branch. Where it belongs there depends on his economic plans, which were not read."
+    },
+    {
+      "node": "Strasserism",
+      "reason": "The Fourteen Theses (1929/1930) in Lane and Rupp could not be opened."
+    },
+    {
+      "node": "Blanquism",
+      "reason": "The Kingston archive was down for maintenance, so the full page behind R94’s extract was not read; nor was Engels’s chapter in full."
+    },
+    {
+      "node": "Reactionaryism",
+      "reason": "Maistre’s On the Pope (1819)."
+    },
+    {
+      "node": "Scholar-bureaucracy",
+      "reason": "Not reached this round."
+    }
+  ],
+  "unchanged": "Results 218 (one route each). Questions 202 (q_nationalEconomicPlan and q_rulesDiscretion removed; q_developmentPlan and q_competitionOrder added)."
+}

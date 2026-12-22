@@ -12,14 +12,13 @@ test('R70: Social Credit and its question are gone, with their artwork',()=>{
  assert.equal(I['Social Credit'],undefined);assert.equal(g.q_creditDividend,undefined);
  const s=JSON.stringify(data);assert.ok(!s.includes('Social Credit')&&!s.includes('q_creditDividend')&&!s.includes('social-credit'));
  for(const p of ['assets/thumbs/social-credit.webp','assets/display/social-credit.webp','assets/expanded/flags/social-credit.svg']) assert.ok(!existsSync(resolve(root,p)),p);
- assert.deepEqual(g.q_revolution.choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),[['Yes','q_laicism'],['No','q_lvt']]);
+ assert.deepEqual(g.q_revolution.choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),[['Yes','q_laicism'],['No','q_futarchy']] /* R95 */);
  assert.ok(!/\b197\b|\b182\b/.test(html));
 });
 
 test('R70: explanations only where the wording needs one',()=>{
  assert.match(g.q_abolish.explanation,/basic income, a land-rent dividend/);
  assert.match(g.q_hierarchy.explanation,/monarchy, an aristocracy or an established church/);
- assert.match(g.q_rulesDiscretion.explanation,/^Fixed rules means a stable legal framework/);
 });
 
 test('R70: every answer on the site resolves to an existing, non-placeholder icon',()=>{
@@ -35,6 +34,4 @@ test('R70: every answer on the site resolves to an existing, non-placeholder ico
  assert.equal(o['q_investment:state-owned companies'],'/assets/icons/custom/state-enterprise.svg');
  assert.equal(o['q_investment:private firms under national plans'],'/assets/icons/custom/planned-enterprise.svg');
  assert.equal(o['q_investment:private firms and markets'],'/assets/left/buttons/trade.svg');
- assert.equal(o['q_rulesDiscretion:fixed rules'],'/assets/icons/custom/fixed-rules.svg');
- assert.equal(o['q_rulesDiscretion:official discretion'],'/assets/icons/custom/official-discretion.svg');
 });

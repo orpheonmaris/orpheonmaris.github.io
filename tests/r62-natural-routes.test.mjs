@@ -15,7 +15,7 @@ walk(data.start);
 const route=(name)=>paths.get(name).map(([q,a])=>`${q}=${a}`).join(' > ');
 
 test('R62 edition and counts',()=>{
- assert.equal(data.version,'U1.156');
+ assert.equal(data.version,'U1.157');
  assert.equal(data.counts.questions,202);
  assert.equal(Object.keys(g).length,202);
  assert.equal(paths.size,218);
@@ -62,7 +62,7 @@ test('Spartacism moves to the council side; parliament question separates it fro
 test('Stakeholder capitalism leaves the strongman branch for the elected market-liberal chain',()=>{
  assert.match(route('Stakeholder capitalism'),/q_stateFunctions=Elected representatives > .*q_mobility=No > q_zeBugz=Yes$/);
  assert.match(route('Third way'),/q_mobility=Yes$/);
- assert.match(route('Neoliberalism'),/q_zeBugz=No > q_futarchy=No$/); // R69: q_hegemony removed
+ assert.match(route('Neoliberalism'),/q_mobility=No > q_zeBugz=No$/); // R95: Futarchy moved up; R69: q_hegemony removed
  assert.match(route('Autocratic capitalism'),/q_authWelf=No > q_klepto=No$/); // R64: q_soe moved to the elected branch
 });
 

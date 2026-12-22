@@ -22,7 +22,7 @@ function visit(id,path=[],ancestry=new Set()){
 visit(d.start);
 const answer=(name,id)=>routes.get(name)?.find(([q])=>q===id)?.[1];
 test('218 outcomes, 202 fixed questions, 419 single-parent edges',()=>{
- assert.equal(d.version,'U1.156');assert.equal(d.counts.ideologies,218);assert.equal(d.counts.routes,218);assert.equal(d.counts.questions,202);
+ assert.equal(d.version,'U1.157');assert.equal(d.counts.ideologies,218);assert.equal(d.counts.routes,218);assert.equal(d.counts.questions,202);
  assert.equal(routes.size,218);assert.equal(questions.size,202);assert.equal(incoming.size,419);assert.ok([...incoming.values()].every(n=>n===1));
  assert.deepEqual([...routes.keys()].sort(),Object.keys(d.ideologies).sort());
  assert.deepEqual([...questions].sort(),Object.keys(d.graph).sort());
