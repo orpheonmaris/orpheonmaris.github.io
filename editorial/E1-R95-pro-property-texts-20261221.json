@@ -3,7 +3,7 @@
   "edition": "U1.157",
   "date": "2026-12-21",
   "title": "Pro-property results against their own texts",
-  "status": "draft; awaiting approval",
+  "status": "approved by the user on 2026-12-21 ('publish to the live sire', after review on the private test site); published as U1.157",
   "request": "“Next would be R95, the pro-property results whose sources still need reading.” Now do this. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
   "changes": [
     {
@@ -93,5 +93,6 @@
       "reason": "Not reached this round."
     }
   ],
-  "unchanged": "Results 217 (218 less Futarchy; one route each). Questions 201 (q_nationalEconomicPlan, q_rulesDiscretion and q_futarchy removed; q_developmentPlan and q_competitionOrder added)."
+  "unchanged": "Results 217 (218 less Futarchy; one route each). Questions 201 (q_nationalEconomicPlan, q_rulesDiscretion and q_futarchy removed; q_developmentPlan and q_competitionOrder added).",
+  "publishedDraftCommit": "46ed5b0"
 }
