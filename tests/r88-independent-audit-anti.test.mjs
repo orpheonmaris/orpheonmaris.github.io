@@ -9,8 +9,8 @@ const paths = new Map();
 
 test('R88: edition and counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
-  assert.equal(Object.keys(g).length,202); assert.equal(paths.size, 217);
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
+  assert.equal(Object.keys(g).length,201); assert.equal(paths.size, 216);
   for (const q of ['q_pluralistAlliance','q_unitedFront','q_unions','q_nsDreams','q_sovietBureaucracy']) assert.equal(g[q], undefined, q);
 });
 test('R88: Eurocommunism rejects the dictatorship of the proletariat', () => {
@@ -42,7 +42,7 @@ test('R88: council communism, Situationism, Surrealism, syndicalism', () => {
 });
 test('R88: anti layout adjacency, size and crossings', () => {
   const side = layout.anti; const at = new Map(side.cells.map(c => [c.key, c]));
-  assert.equal(side.width, 15); assert.equal(side.height, 18); assert.equal(side.crossings, 1);
+  assert.equal(side.width, 15); assert.equal(side.height, 18); assert.equal(side.crossings, 0);
   for (const c of side.cells) { assert.ok(c.column >= 0 && c.column < 15 && c.row >= 0 && c.row < 18, c.key);
     if (c.key.startsWith('question:')) for (const ch of g[c.key.slice(9)].choices) {
       const o = at.get(ch.type === 'question' ? 'question:' + ch.id : 'result:' + ch.ideology); assert.ok(o, c.key);

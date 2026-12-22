@@ -9,8 +9,8 @@ const paths = new Map();
 
 test('R86: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
-  assert.equal(paths.size, 217); assert.equal(Object.keys(g).length,202);
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
+  assert.equal(paths.size, 216); assert.equal(Object.keys(g).length,201);
 });
 test('R86: De Leonism rejects a transitional dictatorship and contests elections', () => {
   assert.match(paths.get('De Leonism'), /q_dotp=No > q_nsClassStruggle=Yes > q_nsCulture=No > q_nsLeadership=Yes > q_nsParty=No > q_peasantCommune=No > q_partyBallot=Yes$/ /* R94 */);
@@ -45,7 +45,7 @@ test('R86: Green politics, Liberal feminism, Eco-socialism and Socialist feminis
   }
   for (const q of ['q_ecoLimits', 'q_womenPrimary', 'q_ecoLimitsLeft', 'q_womenPrimaryLeft']) assert.equal(g[q], undefined, q);
   assert.match(paths.get('Blanquism'), /q_foco=Yes > q_uprising=Sudden uprising$/ /* R94 */);
-  assert.equal(g.q_nsWomen.question, 'Should ending women’s subordination be the primary aim of politics?');
+  assert.equal(g.q_nsWomen, undefined); // R103: removed with its result
 });
 test('R86: layout adjacency and crossings', () => {
   for (const side of ['pro', 'anti']) {
@@ -55,5 +55,5 @@ test('R86: layout adjacency and crossings', () => {
       assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1, c.key);
     }
   }
-  assert.equal(layout.pro.crossings,2); assert.equal(layout.anti.crossings,1);
+  assert.equal(layout.pro.crossings,2); assert.equal(layout.anti.crossings,0);
 });

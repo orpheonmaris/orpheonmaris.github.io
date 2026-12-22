@@ -16,11 +16,11 @@ test('R68: edition, pins and counts',()=>{
  assert.match(js,/assetVersion\s*=\s*"U1\.165"/);
  assert.equal((html.match(/U1\.165/g)||[]).length,4);
  assert.doesNotMatch(html,/U1\.129/);
- assert.deepEqual(data.counts,{ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+ assert.deepEqual(data.counts,{ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
 });
 
 test('R68: all 28 Anarchist cards carry description, description source, quotation and quotation source',()=>{
- assert.equal(family.length,28); // R71: Anarcha-feminism and Christian anarchism
+ assert.equal(family.length,27); // R71: Christian anarchism; R103: Anarcha-feminism removed
  for(const [n,c] of family){
   assert.ok(c.description&&c.description.length>100,n+' description');
   assert.ok(c.quote&&c.author,n+' quote/author');

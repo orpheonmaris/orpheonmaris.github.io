@@ -9,8 +9,8 @@ const paths = new Map();
 
 test('R87: edition and counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
-  assert.equal(paths.size, 217);
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
+  assert.equal(paths.size, 216);
 });
 test('R87: Nazi maoism is in the anti-property tree', () => {
   assert.match(paths.get('Nazi maoism'), /^q_privateProperty=No > .*q_natSocAuth=Yes > q_congresses=No > q_naziLarp=Yes$/ /* R97 */);
@@ -47,5 +47,5 @@ test('R87: layout adjacency and crossings', () => {
       assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1, c.key);
     }
   }
-  assert.equal(layout.pro.crossings,2); assert.equal(layout.anti.crossings,1);
+  assert.equal(layout.pro.crossings,2); assert.equal(layout.anti.crossings,0);
 });

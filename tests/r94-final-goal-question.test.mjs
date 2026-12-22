@@ -9,8 +9,8 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R94: edition and counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
-  assert.equal(paths.size, 217);
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
+  assert.equal(paths.size, 216);
   for (const q of ['q_participation','q_natSocLib']) assert.equal(g[q], undefined, q);
 });
 test('R94: the final-goal question asks one thing', () => {
@@ -39,7 +39,7 @@ test('R94: new answers have icons, explanations are short, cards carry the evide
 });
 test('R94: anti layout is complete and adjacent', () => {
   const side = layout.anti; const at = new Map(side.cells.map(c => [c.key, c]));
-  assert.equal(side.cells.length, 215); assert.equal(side.crossings, 1); assert.equal(side.width, 15); assert.equal(side.height, 18);
+  assert.equal(side.cells.length, 213); assert.equal(side.crossings, 0); assert.equal(side.width, 15); assert.equal(side.height, 18);
   for (const c of side.cells) if (c.key.startsWith('question:')) for (const ch of g[c.key.slice(9)].choices) {
     const o = at.get(ch.type === 'question' ? 'question:' + ch.id : 'result:' + ch.ideology); assert.ok(o, c.key);
     assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1, c.key); }

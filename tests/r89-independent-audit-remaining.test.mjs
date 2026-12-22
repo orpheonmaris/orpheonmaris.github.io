@@ -8,8 +8,8 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R89: edition and counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
-  assert.equal(paths.size, 217);
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
+  assert.equal(paths.size, 216);
   for (const q of ['q_natSynd','q_fumivFascfu','q_spiritualNation','q_experts']) assert.equal(g[q], undefined, q);
 });
 test('R89: Fiumanism moves to the pro-property tree', () => {
@@ -40,5 +40,5 @@ test('R89: layouts adjacent', () => {
     for (const c of layout[side].cells) if (c.key.startsWith('question:')) for (const ch of g[c.key.slice(9)].choices) {
       const o = at.get(ch.type === 'question' ? 'question:' + ch.id : 'result:' + ch.ideology); assert.ok(o, c.key);
       assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1, c.key); } }
-  assert.equal(layout.pro.crossings,2); assert.equal(layout.anti.crossings, 1);
+  assert.equal(layout.pro.crossings,2); assert.equal(layout.anti.crossings, 0);
 });

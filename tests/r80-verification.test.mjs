@@ -9,7 +9,7 @@ const DONE = ['Socialist', 'Anarchist', 'National-authoritarian', 'Liberal, cons
 
 test('R80: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
 });
 test('R80: no UNVERIFIED note remains in the seven checked families', () => {
   for (const [n, v] of Object.entries(I)) if (DONE.includes(v.family)) assert.ok(!U(v), n);

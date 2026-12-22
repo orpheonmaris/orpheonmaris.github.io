@@ -9,7 +9,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R99: edition and counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
   assert.equal(g.q_nsWorldwideParty, undefined);
 });
 test('R99: the two results share every question but the last', () => {
@@ -28,7 +28,7 @@ test('R99: cards state the difference', () => {
 });
 test('R99: side by side in the tree; the layout stays complete and adjacent', () => {
   const side = layout.anti; const at = new Map(side.cells.map(c => [c.key, c]));
-  assert.equal(side.cells.length, 215); assert.equal(side.crossings, 1);
+  assert.equal(side.cells.length, 213); assert.equal(side.crossings, 0);
   const a = at.get('result:Dialectical Prometheanism'), b = at.get('result:Classical Marxism');
   assert.equal(a.row, b.row); assert.equal(Math.abs(a.column - b.column), 1);
   for (const c of side.cells) if (c.key.startsWith('question:')) for (const ch of g[c.key.slice(9)].choices) {

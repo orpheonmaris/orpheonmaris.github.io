@@ -6,7 +6,7 @@ const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R102-shorter-exp
 const g = data.graph;
 test('R102: edition and counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
 });
 test('R102: no explanation is longer than 260 characters', () => {
   for (const [q, n] of Object.entries(g)) if (n.explanation) assert.ok(n.explanation.length <= 260, `${q} ${n.explanation.length}`);

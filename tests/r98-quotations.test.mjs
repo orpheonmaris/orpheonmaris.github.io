@@ -6,7 +6,7 @@ const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R98-quotations-2
 const I = data.ideologies;
 test('R98: edition; the tree itself is unchanged', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
 });
 test('R98: seventeen cards carry a real quotation with its own source', () => {
   assert.equal(rec.changes.length, 17);

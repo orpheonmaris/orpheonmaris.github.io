@@ -14,8 +14,8 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 const answer=(name,id)=>paths.get(name)?.find(([q])=>q===id)?.[1];
 const members=(id)=>[...paths.keys()].filter(n=>answer(n,id)!==undefined);
-test('the current graph has 217 unique results and 200 questions',()=>{
- assert.equal(data.version,'U1.165');assert.equal(paths.size,217);assert.equal(reached.size,202);
+test('the current graph has 216 unique results and 200 questions',()=>{
+ assert.equal(data.version,'U1.165');assert.equal(paths.size,216);assert.equal(reached.size,201);
  assert.deepEqual([...reached].sort(),Object.keys(data.graph).sort());
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
 });

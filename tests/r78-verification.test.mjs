@@ -9,7 +9,7 @@ const FAMS = ['Sovereigntist', 'Other anti-property', 'Other pro-property'];
 
 test('R78: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
 });
 test('R78: no UNVERIFIED note remains in the three families', () => {
   for (const [n, v] of Object.entries(I)) if (FAMS.includes(v.family)) assert.ok(!U(v), n);

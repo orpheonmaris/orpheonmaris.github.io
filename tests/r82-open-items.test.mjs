@@ -9,8 +9,8 @@ const paths = new Map();
 
 test('R82: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.165');
-  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
-  assert.equal(paths.size, 217);
+  assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
+  assert.equal(paths.size, 216);
 });
 test('R82: ecology and women’s questions come before the basic-needs question', () => {
   for (const n of ['Green politics', 'Liberal feminism']) assert.equal(data.ideologies[n], undefined, n); // R86: removed

@@ -5,7 +5,6 @@ Hand-drawn SVG banners made for the site in review rounds, with no generated art
 - `schmittianism.svg` (R63): a field divided light and dark for the friend–enemy distinction, with a crowned sword on the dividing line for the sovereign decision that draws it. The sword is counterchanged, belonging to neither side. Replaces an imported banner that used a swastika.
 - `integralism.svg` (R63): the crossed keys of the Church above a crown, for the temporal power subordinated to the spiritual power. Replaces the sigma of Brazilian Integralism.
 
-- `anarcha-feminism.svg` (R71): The anarchist diagonal in purple and black. Redrawn in the site style from a documented flag or emblem.
 - `austromarxism.svg` (R71): The Three Arrows of Austrian and German social democracy. Redrawn in the site style from a documented flag or emblem.
 - `caliphatism.svg` (R71): The globe held within the crescent, for one caliph over all Muslims, sought without armed struggle. Original design; the movement’s own flags are terror, hate or regime insignia and are not reproduced.
 - `christian-anarchism.svg` (R71): The red-and-black anarchist flag with a Christian cross. Redrawn in the site style from a documented flag or emblem.

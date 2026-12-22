@@ -9,7 +9,7 @@ const data=JSON.parse(read('data/quiz-data.json')),layout=JSON.parse(read('data/
 const g=data.graph,I=data.ideologies,html=read('index.html'),js=read('ideosorter.js');
 const spec=JSON.parse(read('editorial/E1-R71-additions-20261217.json')).changes.questions;
 const removedR86=['Green politics','Liberal feminism','Eco-socialism','Socialist feminism']; // R86: removed at the user's instruction
-const added=['Classical liberalism','Islamism','Christian democracy','Muslim democracy','Social conservatism','Religious nationalism','Gaullism','Kemalism','Peronism','Eco-fascism','Guardianship of the Jurist','Salafi-jihadism','Caliphatism','Nasserism','Christian socialism','Revisionism','Fabianism','Ujamaa','Austromarxism','Anarcha-feminism','Christian anarchism','Zapatismo'];
+const added=['Classical liberalism','Islamism','Christian democracy','Muslim democracy','Social conservatism','Religious nationalism','Gaullism','Kemalism','Peronism','Eco-fascism','Guardianship of the Jurist','Salafi-jihadism','Caliphatism','Nasserism','Christian socialism','Revisionism','Fabianism','Ujamaa','Austromarxism','Christian anarchism','Zapatismo']; // R103: Anarcha-feminism removed
 const slug=n=>n.toLowerCase().replace(/ /g,'-');
 const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
@@ -17,21 +17,21 @@ const paths=new Map();
 test('R71: edition and counts',()=>{
  assert.equal(data.version,'U1.165');
  assert.match(js,/assetVersion\s*=\s*"U1\.165"/);
- assert.deepEqual(data.counts,{ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
- assert.match(html,/217 ideologies\. 202 questions\./);
- assert.equal(paths.size,217);
+ assert.deepEqual(data.counts,{ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
+ assert.match(html,/216 ideologies\. 201 questions\./);
+ assert.equal(paths.size,216);
 });
 
 test('R71: the 23 new questions match the approved wording and branching',()=>{
- for(const id of ['q_ecoLimits','q_womenPrimary','q_ecoLimitsLeft','q_womenPrimaryLeft','q_traditionalMorality']){assert.equal(g[id],undefined,id);delete spec[id];} // R86
- assert.equal(Object.keys(spec).length,18); // R93: q_traditionalMorality removed
+ for(const id of ['q_ecoLimits','q_womenPrimary','q_ecoLimitsLeft','q_womenPrimaryLeft','q_traditionalMorality','q_nsWomen']){assert.equal(g[id],undefined,id);delete spec[id];} // R86; R103: q_nsWomen
+ assert.equal(Object.keys(spec).length,17); // R93: q_traditionalMorality removed; R103: q_nsWomen
  for(const [id,[q,choices]] of Object.entries(spec)){
   assert.equal(g[id].question,({q_islamicValues:'Should Islamic values guide public policy?',q_religiousHeritage:'Should the nation be defined by a single religion?',q_labourMovement:'Should a popular leader unite workers and the nation in one movement?'})[id]??q,id); // R95 reworded two, R96 one
   const want=id==='q_sharia'?[['Yes','Islamism'],['No','Muslim democracy']]:id==='q_islamicValues'?[['Yes','q_sharia'],['No','q_liberalPriority']]:id==='q_labourMovement'?[['Yes','Peronism'],['No','q_planPurpose']]:id==='q_christianSocial'?[['Yes','Christian democracy'],['No','Paternalistic conservatism']]:id==='q_laicism'?[['Yes','Kemalism'],['No','q_producerCorporations']]:id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_investment']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
   assert.deepEqual(g[id].choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),want,id);
  }
  // shared wordings reused with separate nodes
- assert.equal(g.q_nsWomen.question,'Should ending women’s subordination be the primary aim of politics?'); // R86: its two sibling nodes removed
+ assert.equal(g.q_nsWomen,undefined); // R86: its two sibling nodes removed; R103: this one too
  // three results reached by a new option on an existing question
  assert.equal(g.q_nazbol.choices.at(-1).label,'Popular leader');assert.equal(g.q_nazbol.choices.at(-1).ideology,'Nasserism');
  assert.equal(g.q_nsCommunalInsurrection.choices.at(-1).ideology,'Christian anarchism');
@@ -59,10 +59,9 @@ test('R71: every new result has one route at the planned place',()=>{
   'Fabianism':/q_gradualReform=Yes > q_reformMarx=No$/,
   'Ujamaa':/q_transition=Election > q_democraticNorms=No > q_villagisation=Yes$/, // R84
   'Austromarxism':/q_stateMachinery=No > q_nationalCulture=Yes$/, // R86: q_deLeon removed
-  'Anarcha-feminism':/q_nsClassStruggle=No > q_nsWomen=Yes$/,
   'Christian anarchism':/q_nsCommunalInsurrection=Christian love and nonresistance$/,
   'Zapatismo':/q_agrSoc=Villages and the land > q_villageAutonomy=Yes$/ /* R94 */};
- assert.equal(Object.keys(want).length,22); // R86: four removed
+ assert.equal(Object.keys(want).length,21); // R86: four removed; R103: one
  for(const n of removedR86) assert.equal(I[n],undefined,n);
  for(const [n,re] of Object.entries(want)) assert.match(paths.get(n),re,n);
  assert.match(paths.get('Theocracy'),/q_jurist=No > q_caliph=No$/);
@@ -98,7 +97,7 @@ test('R71: all 22 remaining new cards meet the card standard, with their own ban
   assert.match(read('assets/editorial/flags/README.md'),new RegExp('`'+s+'\\.svg` \\(R71\\)'),n);
   flags.add(c.flag);
  }
- assert.equal(flags.size,22); // R86: four removed
+ assert.equal(flags.size,21); // R86: four removed; R103: one
  const editorial=added.filter(n=>I[n].quoteKind==='description');
  assert.deepEqual(editorial.sort(),['Eco-fascism','Religious nationalism','Salafi-jihadism'] /* R101: Caliphatism quoted */);
  for(const n of editorial) assert.equal(I[n].author,'Editorial description');
@@ -112,5 +111,5 @@ test('R71: new answers have their own icons and the layout has no extended arrow
   for(const [q,n] of Object.entries(g)){const a=pos.get('question:'+q);if(!a)continue;
    for(const c of n.choices){const b=pos.get(key(c));assert.ok(b,key(c));assert.equal(Math.max(Math.abs(a.column-b.column),Math.abs(a.row-b.row)),1,`${q} -> ${key(c)}`)}}
  }
- assert.equal(layout.pro.crossings,2);assert.equal(layout.anti.crossings,1); // R82: pro +1; R85: anti +1
+ assert.equal(layout.pro.crossings,2);assert.equal(layout.anti.crossings,0); // R82: pro +1; R85: anti +1
 });
