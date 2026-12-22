@@ -3,7 +3,7 @@
  "edition": "U1.160",
  "date": "2026-12-21",
  "title": "Real quotations for cards that showed an editorial description",
- "status": "draft; awaiting the user’s approval of the exact commit",
+ "status": "approved by the user on 2026-12-21 ('publish to the live site', after review on the private test site); published as U1.160",
  "request": "“Next would be R98, real quotations for cards that don’t have one.” Do this now.",
  "changes": [
   {
@@ -203,5 +203,6 @@
   "Limonovism: the slogan “Russia is everything, the rest is nothing” was found only on Wikipedia pages, so it was not used.",
   "Clerical Fascism: the copy of the 1939 Slovak constitution that was opened had no readable text."
  ],
- "unchanged": "No question, answer, route, explanation or layout cell changes. The evidence behind each replaced editorial text moves to the description source."
+ "unchanged": "No question, answer, route, explanation or layout cell changes. The evidence behind each replaced editorial text moves to the description source.",
+ "publishedDraftCommit": "de4bda0"
 }
