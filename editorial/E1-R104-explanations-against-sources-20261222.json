@@ -5,7 +5,7 @@
  "basedOn": "U1.165",
  "title": "The remaining explanations against their sources",
  "request": "The user wrote: “‘Next would be R104.’ Do this now.” R104 had been named as reading the sources behind the 20 explanations of R103 that did not yet rest on a text read for that round.",
- "status": "private draft, not published",
+ "status": "approved by the user on 2026-12-22 (“publish to the live site”, after review on the private test site); published as U1.166",
  "scope": "Seven explanations reworded; four cards corrected (three new quotations, three descriptions). No question, answer, route or placement changes.",
  "explanationsChanged": {
   "q_authWelf": {
@@ -190,5 +190,6 @@
   "Web pages were read through a page reader that answers questions about a page. Stirner, Burke, Tocqueville, Tolstoy, Wilde, Mussolini’s speeches, Levine and Brissenden were read in full-text copies at the passages concerned, not from cover to cover.",
   "The route to Ego-Communism has not been tested against the whole of The Right To Be Greedy.",
   "Tocqueville also says free institutions must take equality as their first principle, so he sits less close to the site’s No side of tradition than a card can show."
- ]
+ ],
+ "publishedDraftCommit": "f906841"
 }
