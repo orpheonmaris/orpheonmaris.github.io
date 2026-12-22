@@ -3,7 +3,7 @@
   "edition": "U1.154",
   "date": "2026-12-21",
   "title": "Who governs: Stratocracy, World State and Schmittianism re-placed",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-21 ('publish to the live site', after review on the private test site); published as U1.154",
   "request": "“The next round would be R92.” Do this now.",
   "changes": [
     {
@@ -42,6 +42,6 @@
     }
   ],
   "unchanged": "Results 218 (one route each). Questions 201 (q_palingenesis removed; q_militaryRule and q_conditioning added).",
-  "publishedDraftCommit": null,
+  "publishedDraftCommit": "f49ef06",
   "method": "Redone on 2026-12-21 at the user’s instruction to read direct sources rather than common understandings. Every claim used to place a result was checked against the primary text (or, for a dictionary-defined term, the dictionary itself); one result whose primary text could not be read stays deferred."
 }
