@@ -3,7 +3,7 @@
  "edition": "U1.161",
  "date": "2026-12-21",
  "title": "Dialectical Prometheanism beside Classical Marxism",
- "status": "draft; awaiting the user’s approval of the exact commit",
+ "status": "approved by the user on 2026-12-21 ('publish to the live site', after review on the private test site); published as U1.161",
  "request": "“I want you to move my ideology next to Classical Marxism, what would you say legitimately separates my tendency from Marx’s most meaningfully?”",
  "changes": [
   {
@@ -43,11 +43,12 @@
    "change": "The branch below q_stalinCope is rearranged so that the two results sit in neighbouring cells of one row."
   }
  ],
- "openForTheAuthor": "The shared route asks him to answer Yes to “Can a proletarian movement’s electoral victory begin the transition in developed countries?”. His recorded position allows elections only for agitation.",
+ "openForTheAuthor": "The shared route asks him to answer Yes to “Can a proletarian movement’s electoral victory begin the transition in developed countries?”. His recorded position allows elections only for agitation. This was pointed out to him before approval; he approved the draft without commenting on it.",
  "consideredAndNotUsed": [
   "A moral ground for communism: the author holds that there is a moral imperative, and The German Ideology says communists preach no morality. Not used, because whether Marx had an ethics is disputed and because the author’s own card says communism is “not an ideal to be realized”.",
   "Elections: already asked above this point and shared with most of the revolutionary left.",
   "Abolition of value: common ground with Marx, not a difference."
  ],
- "unchanged": "All other questions, answers, routes, explanations and cards."
+ "unchanged": "All other questions, answers, routes, explanations and cards.",
+ "publishedDraftCommit": "9147439"
 }
