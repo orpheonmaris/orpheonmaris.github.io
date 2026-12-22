@@ -1,0 +1,154 @@
+{
+ "round": "R100",
+ "edition": "U1.162",
+ "date": "2026-12-22",
+ "title": "Real quotations for thirteen more cards",
+ "status": "draft; awaiting the user’s approval of the exact commit",
+ "request": "“Next would be R100.” Do this now.",
+ "changes": [
+  {
+   "card": "Clerical Fascism",
+   "family": "National-authoritarian",
+   "before": "Clerical fascism here means a nationalist dictatorship in which Catholic clergy themselves held governing power. Its paradigm is the Slovak State of 1939–1945, ruled by Hlinka’s Slovak People’s Party under its president, the Catholic priest Jozef Tiso. A satellite of Nazi Germany, it was a one-party regime that deported Slovak Jews. Historians debate how far the label fits Tiso himself, who long stood among his party’s moderates.",
+   "quote": "The Slovak nation … with the help of Him from whom all power and law come, has established its own free Slovak state.",
+   "author": "Constitution of the Slovak Republic (21 July 1939)",
+   "evidence": "Preamble read in Slovak in the page text returned by the search (Masaryk University copy of the 1939 law gazette)."
+  },
+  {
+   "card": "Communist Futurism",
+   "family": "Left communist & libertarian Marxist",
+   "before": "This result follows the communist Futurists around Mayakovsky and the journal LEF: after 1917 Futurism briefly became the Party-supported art tendency, and the Komfut group set out to fuse communism and Futurism into a single way of life, with LEF fighting for a new culture.",
+   "quote": "Lef will agitate art with the ideas of the commune…",
+   "author": "“Whom is Lef alerting?”, LEF manifesto (1923)",
+   "evidence": "Read through the fetch tool in the scan of Sherwood’s translation. The scan’s text has errors in places."
+  },
+  {
+   "card": "Fascist Futurism",
+   "family": "National-authoritarian",
+   "before": "This result follows Futurism as it merged into Italian Fascism: Marinetti’s nationalism and cult of technology, speed and war, with national identity built around a radically modern future rather than a restored past.",
+   "quote": "Vittorio Veneto and the coming of Fascism to power are the realization of the Futurist minimum programme.",
+   "author": "F. T. Marinetti, Futurism and Fascism (1924)",
+   "evidence": "Read in Italian in the page text returned by the search (Memofonte nos. 364 and 363). The 1924 book itself was not opened."
+  },
+  {
+   "card": "Guild socialism",
+   "family": "Socialist",
+   "before": "This result follows G. D. H. Cole’s 1920 model: democratic industrial guilds manage production under common ownership. Producers and consumer bodies negotiate prices, while communes coordinate services and resolve disputes. Unlike Lange’s model, a central board does not normally set prices to balance supply and demand.",
+   "quote": "…not the forms of production which prevailed in the Middle Ages, but the mediaeval principle of industrial self-government.",
+   "author": "G. D. H. Cole (1922)",
+   "evidence": "Read in the page text returned by the search (marxists.org)."
+  },
+  {
+   "card": "Ingsoc",
+   "family": "Fictional regimes",
+   "before": "In George Orwell's Nineteen Eighty-Four (1949), the Party expropriates private owners, collectively controls productive property, and deliberately perpetuates oligarchic inequality. It enforces obedience through surveillance, torture, Newspeak, and manipulation of historical records. O'Brien presents preservation of the Party's power as an end in itself. Unlike Zamyatin's One State, Ingsoc does not claim rationally engineered happiness as its ultimate justification.",
+   "quote": "The object of power is power.",
+   "author": "O’Brien, in George Orwell’s Nineteen Eighty-Four (1949)",
+   "evidence": "Read in the page text returned by the search (History Hit and other copies of Part III, chapter 3). The linked copy was used in an earlier round."
+  },
+  {
+   "card": "Legionarism",
+   "family": "National-authoritarian",
+   "before": "This result follows the Legion of the Archangel Michael (Iron Guard) of Corneliu Zelea Codreanu: Romanian fascism rooted in nationalist, antisemitic and anti-communist milieus, joined to Orthodox Christian devotion and a cult of its martyrs.",
+   "quote": "A new state presupposes in the first place … a new type of man.",
+   "author": "Corneliu Zelea Codreanu",
+   "evidence": "Read through the fetch tool: Haynes 2008, note 25. Codreanu’s handbook was not opened."
+  },
+  {
+   "card": "Market socialism",
+   "family": "Socialist",
+   "before": "This result covers David Schweickart’s Economic Democracy: socially owned, worker-managed firms compete in markets, while public banks direct investment. It retains constitutional representative government, unlike the Yugoslav party system. “Market socialism” also names a broader family that includes some other results here.",
+   "quote": "…competitive markets for goods and services, but … replaces (most) wage labor with cooperative labor…",
+   "author": "David Schweickart, Economic Democracy (2016)",
+   "evidence": "Read in the page text returned by the search, in a republication of the paper; the original PDF, which the card links, showed only parts of the sentence."
+  },
+  {
+   "card": "Neocameralism",
+   "family": "Sovereigntist",
+   "before": "Neocameralism proposes organizing sovereign government as a shareholder-owned corporation. Shareholders exercise political control by appointing or removing a management board or executive, while residents are treated as customers rather than electoral constituents. The governing aim is accountable, profitable administration as the theorist conceives it.",
+   "quote": "To a neocameralist, a state is a business which owns a country.",
+   "author": "Curtis Yarvin, writing as Mencius Moldbug (2007)",
+   "evidence": "Read in the page text returned by the search, on a mirror of the site; the original page could not be reopened this round. It was read in an earlier round.",
+   "descriptionBefore": "Curtis Yarvin proposed this model in 2007 as an alternative to mass electoral sovereignty. The ownership is in shares of the sovereign state, not simply ownership of ordinary businesses. It is a proposal, not a verified historical governing system; its claims about efficiency remain contested.",
+   "descriptionAfter": "A proposal made by Curtis Yarvin in 2007 to run sovereign government as a corporation owned by shareholders. Shareholders hold political control by appointing or removing a board or an executive, and residents are treated as customers rather than voters. The shares are in the state itself, not in ordinary businesses. It is a proposal, not a historical system of government, and its claims about efficiency remain contested."
+  },
+  {
+   "card": "Stakeholder capitalism",
+   "family": "Liberal, conservative & corporatist",
+   "before": "In the Davos Manifesto 2020, companies serve employees, customers, suppliers, communities and shareholders. Their performance includes social and environmental responsibilities as well as financial returns. This concerns corporate purpose, not whether the state or private investors own a company; it can coexist with state capitalism.",
+   "quote": "The purpose of a company is to engage all its stakeholders…",
+   "author": "Klaus Schwab, Davos Manifesto 2020",
+   "evidence": "Read through the fetch tool (weforum.org)."
+  },
+  {
+   "card": "State corporatism",
+   "family": "Liberal, conservative & corporatist",
+   "before": "This result uses Portugal’s 1933 constitutional programme as a representative case. The state coordinates economic life through recognized occupational bodies, subordinating their interests to national policy while protecting private property. Its distinguishing institution is state-directed representation of organized economic interests, rather than workers’ acquisition of property or an industrial investment plan alone.",
+   "quote": "The Portuguese State is a unitary and corporative republic…",
+   "author": "Constitution of Portugal (1933), article 5",
+   "evidence": "Article 5 read in Portuguese as quoted in an article at jus.com.br. The parliament’s facsimile, which the card links, was read in an earlier round for other articles."
+  },
+  {
+   "card": "Third way",
+   "family": "Liberal, conservative & corporatist",
+   "before": "Tony Blair and Gerhard Schröder’s 1999 Third Way combines competitive markets with an active welfare state. It emphasizes education, training, employment and support for enterprise, while linking help for people able to work to responsibilities to take up work or training. Its approach to poverty centers on employment and public services as well as cash support.",
+   "quote": "We support a market economy, not a market society.",
+   "author": "Tony Blair and Gerhard Schröder (1999)",
+   "evidence": "Read in the page text returned by the search (Dissent)."
+  },
+  {
+   "card": "World State (Brave New World)",
+   "family": "Fictional regimes",
+   "before": "In Aldous Huxley’s Brave New World (1932), the World State engineers a caste hierarchy and conditions people to accept their assigned lives. Consumer pleasures, sleep-teaching, and the drug soma help suppress discontent. Unlike Ingsoc, it relies chiefly on managed contentment, though it also uses coercion and exile.",
+   "quote": "All conditioning aims at that: making people like their unescapable social destiny.",
+   "author": "The Director, in Aldous Huxley’s Brave New World (1932)",
+   "evidence": "Read in full in R92. The link to chapter 1 was confirmed by the search, which shows the page as chapter one."
+  },
+  {
+   "card": "Yellow socialism",
+   "family": "Liberal, conservative & corporatist",
+   "before": "This result represents Pierre Biétry’s French Yellow movement around 1904–1906. It advocated cooperation between employers and workers, profit sharing and workers becoming co-owners through association contracts. Its 1904 appeal relied on members’ own associations rather than public authorities to carry out this programme. Its nationalism included antisemitism. Unlike state corporatism, its distinctive proposal centered on workers acquiring property, rather than subordinating occupational bodies to the state. The historical label does not imply support for socialist ownership.",
+   "quote": "[The Yellows direct] all their efforts toward the worker’s conquest of individual property.",
+   "author": "Pierre Biétry (1906)",
+   "evidence": "Read in R93 in the archive.org full text; translated for the site in this round."
+  }
+ ],
+ "keepADescription": {
+  "Names given by observers, which no movement uses as its own programme": [
+   "Autocratic capitalism",
+   "Corporatocracy",
+   "Megacorporatocracy",
+   "Patronalism",
+   "Religious nationalism",
+   "Social Autocracy / Social Authoritarianism",
+   "Social corporatism",
+   "State capitalism",
+   "Stratocracy"
+  ],
+  "A label put together by the sorter": [
+   "National georgism"
+  ],
+  "Their own statements mainly praise Hitler or call for violence, or the label is mostly used by critics": [
+   "Eco-fascism",
+   "Esoteric Nazism",
+   "Salafi-jihadism",
+   "Siegism"
+  ]
+ },
+ "stillToDo": [
+  "Archeofuturism",
+  "Caliphatism",
+  "Cameralism",
+  "Dirigism",
+  "Landian Accelerationism",
+  "National Bolshevism (NBF)",
+  "Paleoconservatism"
+ ],
+ "checkedAndNotUsed": [
+  "Yellow socialism: “Réalités et utopies” (University Library of Bucharest) has a fuller sentence on workers and employers together, but its author and date were not shown, so Biétry’s line was used.",
+  "Dirigism: De Gaulle’s 1961 broadcast on the plan as an “ardent obligation” was searched for, but no page with its text came up.",
+  "Cameralism: the search returned Small’s own words again, not a cameralist’s.",
+  "Paleoconservatism: “Empires and the tenth amendment aren’t friends”, read in R93 in Samuel Francis’s review essay, may be a line he is quoting from the book under review; not used until checked."
+ ],
+ "unchanged": "No question, answer, route, explanation or layout cell changes. The evidence behind each replaced editorial text moves to the description source."
+}

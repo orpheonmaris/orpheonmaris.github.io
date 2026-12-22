@@ -7,7 +7,7 @@ const I = data.ideologies;
 const U = v => JSON.stringify([v.quoteSource, v.descriptionSource]).includes('UNVERIFIED');
 
 test('R81: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.161');
+  assert.equal(data.version, 'U1.162');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
 });
 test('R81: no UNVERIFIED note remains anywhere on the site', () => {
@@ -17,8 +17,8 @@ test('R81: no UNVERIFIED note remains anywhere on the site', () => {
   assert.equal(rec.unverifiedCardsRemainingSiteWide, 0);
 });
 test('R81: replaced quotations and narrowed wording', () => {
-  assert.equal(I['Communist Futurism'].quoteKind, 'description');
-  assert.equal(I['Communist Futurism'].author, 'Editorial description');
+  assert.equal(I['Communist Futurism'].quoteKind, undefined); // R100: quoted
+  assert.match(I['Communist Futurism'].author, /LEF manifesto/);
   assert.match(I['Mao-Spontex'].quoteSource.url, /gauche-proletarienne/);
   assert.match(I['Vperedism'].quote, /not only about the future/);
   assert.equal(I['Post-Autonomism'].author, 'Michael Hardt');
@@ -28,9 +28,9 @@ test('R81: replaced quotations and narrowed wording', () => {
   assert.match(I['Communization (Endnotes)'].description, /Théorie Communiste and Troploin/);
   assert.match(I['Council Communism (Organizational Unitarism)'].quoteSource.url, /1936\/09\/party-working-class/);
 });
-test('R81: the new editorial card follows the shared-source rule', () => {
+test('R81: Communist Futurism keeps its source for the description (quoted since R100)', () => {
   const v = I['Communist Futurism'];
-  assert.equal(v.description, v.quote);
-  assert.match(v.descriptionSource.citation, /^Same as the quotation source/);
-  assert.equal(v.quoteSource.url, v.descriptionSource.url);
+  assert.notEqual(v.description, v.quote);
+  assert.match(v.descriptionSource.citation, /Sherwood/);
+  assert.equal(v.quoteSource.url.toLowerCase(), v.descriptionSource.url.toLowerCase());
 });

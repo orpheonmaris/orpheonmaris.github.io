@@ -12,7 +12,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R63 edition and counts (updated for R64)',()=>{
- assert.equal(data.version,'U1.161');
+ assert.equal(data.version,'U1.162');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[217,217,202]);
  assert.equal(Object.keys(I).length,217);assert.equal(paths.size,217);assert.equal(Object.keys(g).length,202);
  const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));assert.equal(new Set(cells).size,418);
@@ -28,7 +28,7 @@ test('B5: joke results and their single-answer questions are gone',()=>{
 
 test('rewritten cards carry sources',()=>{
  for(const n of ['Kraterocracy','Integralism','Clerical Fascism']){const s=I[n].quoteSource;assert.ok(s&&s.url&&s.citation,n);}
- assert.equal(I['Clerical Fascism'].quoteKind,'description');
+ assert.equal(I['Clerical Fascism'].quoteKind,undefined); // R100: quoted
  assert.equal(I.Integralism.author,'The Josias');
  assert.ok(!/Maurras/.test(I.Integralism.author));
  assert.ok(!/Redbeard/.test(I.Kraterocracy.author));
