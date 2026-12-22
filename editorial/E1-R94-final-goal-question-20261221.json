@@ -3,7 +3,7 @@
   "edition": "U1.156",
   "date": "2026-12-21",
   "title": "The final-goal question, from primary texts",
-  "status": "draft; awaiting approval",
+  "status": "approved by the user on 2026-12-21 ('publish to the live site', after review on the private test site); published as U1.156",
   "request": "“Next would be R94, the classless, stateless and moneyless question.” Now do that. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
   "changes": [
     {
@@ -72,5 +72,6 @@
       "reason": "Their texts on whether the state finally disappears were not read. The old question asked the same of them, so nothing changes here."
     }
   ],
-  "unchanged": "Results 218 (one route each). Questions 202 (q_participation and q_natSocLib removed; q_uprising, q_villageAutonomy and q_economicBodies added)."
+  "unchanged": "Results 218 (one route each). Questions 202 (q_participation and q_natSocLib removed; q_uprising, q_villageAutonomy and q_economicBodies added).",
+  "publishedDraftCommit": "afbe3bd"
 }
