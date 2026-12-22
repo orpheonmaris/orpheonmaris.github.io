@@ -5,7 +5,7 @@ const data = JSON.parse(fs.readFileSync(new URL('../data/quiz-data.json', import
 const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R100-quotations-20261222.json', import.meta.url)));
 const I = data.ideologies;
 test('R100: edition; the tree itself is unchanged', () => {
-  assert.equal(data.version, 'U1.162');
+  assert.equal(data.version, 'U1.163');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
 });
 test('R100: thirteen cards carry a real quotation with its own source', () => {
@@ -21,5 +21,6 @@ test('R100: thirteen cards carry a real quotation with its own source', () => {
 });
 test('R100: every card without a quotation is accounted for', () => {
   const left = Object.keys(I).filter(n => I[n].quoteKind === 'description').sort();
-  assert.deepEqual(left, [...Object.values(rec.keepADescription).flat(), ...rec.stillToDo].sort()); assert.equal(left.length, 21);
+  const listed = [...Object.values(rec.keepADescription).flat(), ...rec.stillToDo];
+  assert.equal(listed.length, 21); for (const n of left) assert.ok(listed.includes(n), n); // R101: seven of these now quoted
 });

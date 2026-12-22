@@ -13,7 +13,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.162');
+ assert.equal(data.version,'U1.163');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[217,217,202,111,40]);
  assert.equal(Object.keys(I).length,217);assert.equal(paths.size,217);assert.equal(Object.keys(g).length,202);
  assert.match(html,/217 ideologies\. 202 questions\./);assert.ok(!/\b198\b/.test(html));
@@ -45,8 +45,8 @@ test('C1: replaced quotations are sourced and the old attributions are gone',()=
   'Individualist Anarchism':['Oscar Wilde',/^All authority is quite degrading\. It degrades those who exercise it, and degrades those over whom it is exercised\.$/],
   'National distributism':['Gilbert Keith Chesterton',/^If you don’t see the use of it, I certainly won’t let you clear it away\. Go away and think\./],
   'Paternalistic conservatism':['Benjamin Disraeli',/Two nations; between whom there is no intercourse and no sympathy/],
-  'Cameralism':['Editorial description',/“how the welfare of the state might be secured”/],
-  'Dirigism':['Editorial description',/“the control of economic activity by the state”/],
+  'Cameralism':['J. H. G. von Justi (1756)',/advancement of the common happiness/], // R101
+  'Dirigism':['Charles de Gaulle (8 May 1961)',/character of an ardent obligation/], // R101
   'Stratocracy':['Editorial description',/“military rule”.*“government by the military”/],
   'Platformism':['Nestor Ivanovych Makhno',/^There is no such thing as harmless power\.$/],
  };
@@ -55,7 +55,7 @@ test('C1: replaced quotations are sourced and the old attributions are gone',()=
   assert.ok(v.quoteSource&&v.quoteSource.url&&v.quoteSource.citation&&v.quoteSource.note,n);
   assert.match(v.quoteSource.url,/^https:\/\//,n);
  }
- for(const n of ['Cameralism','Dirigism','Stratocracy']) assert.equal(I[n].quoteKind,'description',n);
+ for(const n of ['Stratocracy']) assert.equal(I[n].quoteKind,'description',n); // R101: Cameralism and Dirigism quoted
  for(const n of ['Narodnism','Hereditary Monarchy','Individualist Anarchism','National distributism','Paternalistic conservatism','Platformism']) assert.ok(!I[n].quoteKind,n);
  const all=JSON.stringify(Object.values(I).map(v=>[v.quote,v.author]));
  for(const gone of ['two hundred rats','A man who does not think for himself','Don’t ever take a fence down','greatest good you can do for another','My people and I have come to an agreement','orders to give','shining bauble','Socialist-Revolutionary Party pamphlet','Dennis Prager']) assert.ok(!all.includes(gone),gone);

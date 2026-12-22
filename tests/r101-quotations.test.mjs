@@ -1,0 +1,25 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const data = JSON.parse(fs.readFileSync(new URL('../data/quiz-data.json', import.meta.url)));
+const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R101-quotations-20261222.json', import.meta.url)));
+const I = data.ideologies;
+test('R101: edition; the tree itself is unchanged', () => {
+  assert.equal(data.version, 'U1.163');
+  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+});
+test('R101: eight cards carry a real quotation with its own source', () => {
+  assert.equal(rec.changes.length, 8);
+  for (const c of rec.changes) {
+    const v = I[c.card]; assert.ok(v, c.card);
+    assert.equal(v.quoteKind, undefined, c.card); assert.equal(v.quote, c.quote, c.card); assert.equal(v.author, c.author, c.card);
+    assert.notEqual(v.quote, v.description, c.card); assert.notEqual(v.author, 'Editorial description', c.card);
+    for (const k of ['quoteSource', 'descriptionSource']) { assert.ok(v[k].label && v[k].citation && /^https:\/\//.test(v[k].url), c.card);
+      assert.doesNotMatch(v[k].url, /\/\/[^/]*(wikipedia|wikiquote|wikiwand)\./i, c.card); }
+    assert.doesNotMatch(v.descriptionSource.citation + (v.descriptionSource.note || ''), /^(Same as the quotation source|The same source)|not a (direct )?quot/i, c.card);
+  }
+});
+test('R101: only the fourteen cards that keep a description on purpose have no quotation', () => {
+  const left = Object.keys(I).filter(n => I[n].quoteKind === 'description').sort();
+  assert.deepEqual(left, Object.values(rec.keepADescription).flat().sort()); assert.equal(left.length, 14); assert.deepEqual(rec.stillToDo, []);
+});

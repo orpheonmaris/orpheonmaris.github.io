@@ -15,8 +15,8 @@ const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
 
 test('R71: edition and counts',()=>{
- assert.equal(data.version,'U1.162');
- assert.match(js,/assetVersion\s*=\s*"U1\.162"/);
+ assert.equal(data.version,'U1.163');
+ assert.match(js,/assetVersion\s*=\s*"U1\.163"/);
  assert.deepEqual(data.counts,{ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
  assert.match(html,/217 ideologies\. 202 questions\./);
  assert.equal(paths.size,217);
@@ -100,7 +100,7 @@ test('R71: all 22 remaining new cards meet the card standard, with their own ban
  }
  assert.equal(flags.size,22); // R86: four removed
  const editorial=added.filter(n=>I[n].quoteKind==='description');
- assert.deepEqual(editorial.sort(),['Caliphatism','Eco-fascism','Religious nationalism','Salafi-jihadism']);
+ assert.deepEqual(editorial.sort(),['Eco-fascism','Religious nationalism','Salafi-jihadism'] /* R101: Caliphatism quoted */);
  for(const n of editorial) assert.equal(I[n].author,'Editorial description');
 });
 

@@ -1,0 +1,106 @@
+{
+ "round": "R101",
+ "edition": "U1.163",
+ "date": "2026-12-22",
+ "title": "The last cards that needed a quotation",
+ "status": "draft; awaiting the user’s approval of the exact commit",
+ "request": "“Next would be R101.” do this now",
+ "changes": [
+  {
+   "card": "Archeofuturism",
+   "family": "Other pro-property",
+   "before": "This result follows Guillaume Faye’s Archeofuturism (1998): a reconciliation of archaic, hierarchical and ethnic values with radical techno-scientific futurism, expected to arise from the chaos of converging catastrophes with openly inegalitarian social hierarchies.",
+   "quote": "Archeofuturism is a concept of order, a concept that upsets modern minds…",
+   "author": "Guillaume Faye (1998)",
+   "evidence": "Read through the fetch tool on the CTEC page. Faye’s book was not opened."
+  },
+  {
+   "card": "Cameralism",
+   "family": "Sovereigntist",
+   "before": "A body of doctrine and technique for administering the state so as to secure its welfare, associated with the German-speaking cameralist writers and officials. The historian Albion Small calls cameralism “a technique and a theory of administering a peculiar type of state”, and says its object was to show “how the welfare of the state might be secured”.",
+   "quote": "The final purpose, and with it the essence, of all republics rests on the advancement of the common happiness.",
+   "author": "J. H. G. von Justi (1756)",
+   "evidence": "Sentence read in German in the page text returned by the search; author, work, year and section confirmed through the fetch tool. The 1756 book was not opened."
+  },
+  {
+   "card": "Dirigism",
+   "family": "Liberal, conservative & corporatist",
+   "before": "An approach to economic development that stresses the positive role of state intervention. The word comes from the French diriger, “to direct”, and signifies “the control of economic activity by the state”. In France it took the form of indicative planning overseen by the Commissariat au Plan.",
+   "quote": "[The Plan’s objectives must have] for all the French the character of an ardent obligation.",
+   "author": "Charles de Gaulle (8 May 1961)",
+   "evidence": "Read in French in the page text returned by the search (France Stratégie and other pages with the same wording). No recording or full transcript was opened."
+  },
+  {
+   "card": "Landian Accelerationism",
+   "family": "Other pro-property",
+   "before": "This result follows Nick Land’s accelerationism and his Dark Enlightenment: intensifying capitalist and technological development beyond existing human institutions, with government run like a corporation by its shareholders and citizens free only to exit.",
+   "quote": "Nothing human makes it out of the near-future.",
+   "author": "Nick Land, “Meltdown” (1994)",
+   "evidence": "Read in the page text returned by the search (e-flux 87, and other pages that name “Meltdown”, 1994). Land’s text itself was not opened."
+  },
+  {
+   "card": "Limonovism",
+   "family": "National-authoritarian",
+   "before": "Sebastopol is a Russian city",
+   "quote": "Let there be free elections, and then we’ll see…",
+   "author": "Eduard Limonov (2007)",
+   "evidence": "Read through the fetch tool in the English text of the interview. Replaces the party slogan of 1999 used since R98."
+  },
+  {
+   "card": "National Bolshevism (NBF)",
+   "family": "National-authoritarian",
+   "before": "This result follows the Russian National Bolshevik Front, founded in 2006 by members who left Limonov’s party over its cooperation with the liberal opposition: national-imperial politics, alignment with Dugin’s Eurasianists and anti-liberal radicalism, with imperial power before socialist transformation.",
+   "quote": "National Bolsheviks and Eurasians are going hand in hand toward the restoration of the empire.",
+   "author": "Valery Korovin, after the NBF’s founding congress (2006)",
+   "evidence": "Sentence, speaker and occasion read through the fetch tool in the Gazeta.ru report."
+  },
+  {
+   "card": "Paleoconservatism",
+   "family": "Liberal, conservative & corporatist",
+   "before": "This result follows Paul Gottfried’s account of paleoconservatism: a fixed human nature, an organic and cohesive idea of the good society, scepticism about mass democracy, deep suspicion of the modern administrative state, and a call for a radical change in foreign policy.",
+   "quote": "Paleoconservatives mainly reject the whole concept of the “leviathan state”…",
+   "author": "Samuel Francis (2002)",
+   "evidence": "Read through the fetch tool. The same page shows that the line on empires and the tenth amendment, recorded under Francis in R93, is Joseph Scotchie’s."
+  },
+  {
+   "card": "Caliphatism",
+   "family": "Sovereigntist",
+   "before": "Caliphatism here means the aim of reuniting all Muslims under one caliph ruling by Islamic law, pursued through political and intellectual work rather than armed struggle. Its best-known organized form is Hizb ut-Tahrir, founded in 1953 by Taqiuddin al-Nabhani, which says the work of restoring the caliphate involves no “material struggle”. Several states have banned it, and critics dispute how far its doctrine excludes violence.",
+   "quote": "…to resume the Islamic way of life by re-establishing the Khilafah.",
+   "author": "Hizb ut-Tahrir America (2022)",
+   "evidence": "Read through the fetch tool on the Counter Extremism Project page, which quotes the party’s announcement. The announcement itself was not opened.",
+   "descriptionBefore": "Included because it is a documented political ideology. The card describes it and does not endorse it.",
+   "descriptionAfter": "The aim of reuniting all Muslims under one caliph ruling by Islamic law, pursued through political and intellectual work rather than armed struggle. Its best-known organized form is Hizb ut-Tahrir, founded in 1953 by Taqiuddin al-Nabhani, which says the work of restoring the caliphate involves no “material struggle”. Several states have banned it, and critics dispute how far its doctrine excludes violence. The card describes this ideology and does not endorse it."
+  }
+ ],
+ "keepADescription": {
+  "Names given by observers, which no movement uses as its own programme": [
+   "Autocratic capitalism",
+   "Corporatocracy",
+   "Megacorporatocracy",
+   "Patronalism",
+   "Religious nationalism",
+   "Social Autocracy / Social Authoritarianism",
+   "Social corporatism",
+   "State capitalism",
+   "Stratocracy"
+  ],
+  "A label put together by the sorter": [
+   "National georgism"
+  ],
+  "Their own statements mainly praise Hitler or call for violence, or the label is mostly used by critics": [
+   "Eco-fascism",
+   "Esoteric Nazism",
+   "Salafi-jihadism",
+   "Siegism"
+  ]
+ },
+ "stillToDo": [],
+ "corrections": [
+  "R93 recorded “Empires and the tenth amendment aren’t friends” under Samuel Francis. It is Joseph Scotchie’s line, quoted by Francis. It was never on a card."
+ ],
+ "checkedAndNotUsed": [
+  "Paleoconservatism: a second line by Francis, on America as a particular culture, was left out because only part of the sentence was shown."
+ ],
+ "unchanged": "No question, answer, route, explanation or layout cell changes. The evidence behind each replaced editorial text moves to the description source."
+}

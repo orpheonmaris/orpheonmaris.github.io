@@ -8,7 +8,7 @@ const FAMILY = 'Other pro-property';
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R75: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.162');
+  assert.equal(data.version, 'U1.163');
   assert.deepEqual(data.counts, { ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54 });
 });
 test('R75: every card in the family meets C4', () => {
@@ -27,7 +27,7 @@ test('R75: corrected and replaced quotations', () => {
     assert.ok(rec.quotationsReplacedOrCorrected[n], n);
 });
 test('R75: editorial descriptions match their quotations', () => {
-  for (const n of rec.newEditorialDescriptions) assert.equal(I[n].description, I[n].quote, n);
+  for (const n of rec.newEditorialDescriptions) if (I[n].quoteKind === 'description') assert.equal(I[n].description, I[n].quote, n); // R101: some now quoted
 });
 test('R75: no Wikipedia or unsuitable hosts on these cards', () => {
   for (const n of rec.cards) if (I[n]) for (const k of ['quoteSource', 'descriptionSource']) // R95: Futarchy removed
