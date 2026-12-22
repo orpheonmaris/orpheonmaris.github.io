@@ -3,7 +3,7 @@
  "edition": "U1.163",
  "date": "2026-12-22",
  "title": "The last cards that needed a quotation",
- "status": "draft; awaiting the user’s approval of the exact commit",
+ "status": "approved by the user on 2026-12-22 ('publish to the live site', after review on the private test site); published as U1.163",
  "request": "“Next would be R101.” do this now",
  "changes": [
   {
@@ -102,5 +102,6 @@
  "checkedAndNotUsed": [
   "Paleoconservatism: a second line by Francis, on America as a particular culture, was left out because only part of the sentence was shown."
  ],
- "unchanged": "No question, answer, route, explanation or layout cell changes. The evidence behind each replaced editorial text moves to the description source."
+ "unchanged": "No question, answer, route, explanation or layout cell changes. The evidence behind each replaced editorial text moves to the description source.",
+ "publishedDraftCommit": "4e2691d"
 }
