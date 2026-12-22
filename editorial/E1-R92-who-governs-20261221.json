@@ -12,7 +12,7 @@
       "criterion": "A4",
       "node": "q_stateFunctions, q_strongmanLegit, q_sovereignType, q_militaryRule; Stratocracy, Kraterocracy",
       "change": "Stratocracy (government by the military as a body) no longer requires “One powerful leader”. It moves to the ruling-elites branch: sovereign legitimacy “Strength” → new question “Should the armed forces govern as an institution?” Yes ⇒ Stratocracy; No ⇒ Kraterocracy. The strongman answer “Armed forces” is removed. The explanation of q_stateFunctions now says ruling elites include a hereditary house, a council of controllers or officers, or any other small ruling group.",
-      "evidence": "Stratocracy card: “government by the military” (Collins; Dictionary.com). Kraterocracy card: rule by those strong enough to take and hold power (Callicles, Gorgias 483c–d)."
+      "evidence": "Read directly: Dictionary.com, s.v. “stratocracy”: “government by the military”; Collins English Dictionary (British entry on the same page): “military rule”. Plato, Gorgias 483c–d, trans. W. R. M. Lamb (1925), Perseids text: Callicles says nature proclaims “that it is right for the better to have advantage of the worse”, and that right “has been decided to consist in the sway and advantage of the stronger over the weaker”. So Stratocracy is rule by an institution, the armed forces, while Kraterocracy is rule by whoever is strongest; the new question separates exactly these."
     },
     {
       "id": "IA-P22",
@@ -20,7 +20,7 @@
       "criterion": "A4",
       "node": "q_sovereignType, q_strongmanLegit; Schmittianism",
       "change": "Schmittianism moves from the ruling-elites branch to the one-leader branch: the strongman question’s answers are now Direct popular mandate ⇒ Bonapartism, Charisma ⇒ Personal autocracy, Emergency powers ⇒ Schmittianism, Connections ⇒ Patronalism. “Deciding exceptions to law” is removed from the sovereign-legitimacy question. Schmitt’s sovereign is a single decider, and in 1932 he defended the powers of the Reich President, not a monarch or an elite.",
-      "evidence": "Schmittianism card: Schmitt, Politische Theologie (1922), ch. 1: “Sovereign is he who decides on the exception.” Schmitt’s defence of the Reich President as guardian of the constitution (Der Hüter der Verfassung, 1931) is cited from the standard account; not re-read this round."
+      "evidence": "Read directly: Schmitt, Politische Theologie (1922), first sentence, “Souverän ist, wer über den Ausnahmezustand entscheidet” (Duncker & Humblot description of the 10th ed.; the sovereign is a “wer”, one who decides). Schmitt, Die Diktatur, 2nd ed. (1928), appendix “Die Diktatur des Reichspräsidenten nach Artikel 48 der Weimarer Verfassung” (title page list in Der Begriff des Politischen, 1932, archive.org), the emergency powers of a single office. Schmitt, Der Hüter der Verfassung (1931), Einleitung p. 3 and table of contents (Duncker & Humblot sample): the Reich President described as “Hüter der Verfassung”; part III includes “Die demokratische Grundlage der Stellung des Reichspräsidenten” (p. 156) and the “neutrale Gewalt” (pp. 132–141). The office Schmitt defended was one person resting on a democratic, not hereditary or elite, foundation, and his test of sovereignty is the power over the state of exception; hence One powerful leader → Emergency powers."
     },
     {
       "id": "IA-P24",
@@ -28,13 +28,13 @@
       "criterion": "A4",
       "node": "q_palingenesis, q_proSpiritualFunctions, q_conditioning; World State (Brave New World), Scholar-bureaucracy",
       "change": "World State moves from the one-leader branch to the ruling-elites branch, since the novel’s state is run by ten World Controllers: spiritual functions “Bureaucrats” → new question “Should citizens be conditioned from birth to accept their place in society?” Yes ⇒ World State; No ⇒ Scholar-bureaucracy. q_palingenesis, which existed only to separate World State, is removed; q_total = Yes now leads straight to the clergy question.",
-      "evidence": "World State card: Huxley, Brave New World (1932), chs. I–II (caste production and conditioning) and XVI (Mustapha Mond, one of the World Controllers)."
+      "evidence": "Read directly: Huxley, Brave New World (1932), full text (archive.org): ch. 3, Mustapha Mond is “One of the Ten World Controllers”; ch. 1, the Director: “All conditioning aims at that: making people like their unescapable social destiny.” Confucius, Analects 2.3, Legge trans. (ctext.org): if the people be led by laws and punishments “they will try to avoid the punishment, but have no sense of shame”; if led by virtue and the rules of propriety “they will have the sense of shame, and moreover will become good”. So the World State conditions people to want their place, while Confucian government educates them to correct themselves; the new question separates these, and the World State is ruled by a council, not one leader."
     }
   ],
   "deferred": [
     {
       "node": "Yellow socialism",
-      "reason": "The Yellows were not a dictatorship, so “One powerful leader” does not fit; but in the elected branch their programme of workers becoming co-owners would meet the distributism questions, and the dividing line from Distributism needs Biétry’s text read before a question is written."
+      "reason": "The Yellows were not a dictatorship, so “One powerful leader” does not fit; but in the elected branch their programme of workers becoming co-owners would meet the distributism questions, and the dividing line from Distributism needs Biétry’s text read before a question is written. Biétry’s Le Socialisme et les Jaunes (Plon, 1906) is catalogued but not digitized in a source reachable this round, and Gaston Japy’s Les Idées jaunes (Plon, 1906) could not be downloaded; the placement waits until the text itself is read."
     },
     {
       "node": "q_communism split; Classical vs Orthodox Marxism; Paleolibertarianism; Paleoconservatism; Social conservatism; Reactionary Esotericism; other R90 items",
@@ -42,5 +42,6 @@
     }
   ],
   "unchanged": "Results 218 (one route each). Questions 201 (q_palingenesis removed; q_militaryRule and q_conditioning added).",
-  "publishedDraftCommit": null
+  "publishedDraftCommit": null,
+  "method": "Redone on 2026-12-21 at the user’s instruction to read direct sources rather than common understandings. Every claim used to place a result was checked against the primary text (or, for a dictionary-defined term, the dictionary itself); one result whose primary text could not be read stays deferred."
 }
