@@ -3,7 +3,7 @@
   "edition": "U1.159",
   "date": "2026-12-21",
   "title": "Last open findings of the second audit",
-  "status": "draft; awaiting approval",
+  "status": "approved by the user on 2026-12-21 ('Publish to the live site.', after review on the private test site); published as U1.159",
   "request": "“Next would be R97, the last open findings from the second audit.” Do this now. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
   "changes": [
     {
@@ -74,5 +74,6 @@
       "reason": "Blanqui’s page at the Kingston archive."
     }
   ],
-  "unchanged": "Results 217 (one route each). Questions 202 (q_authSoc and q_economicBodies removed; q_soleEmployer and q_congresses added)."
+  "unchanged": "Results 217 (one route each). Questions 202 (q_authSoc and q_economicBodies removed; q_soleEmployer and q_congresses added).",
+  "publishedDraftCommit": "414c64b"
 }
