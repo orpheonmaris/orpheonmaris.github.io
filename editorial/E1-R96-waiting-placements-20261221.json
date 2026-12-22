@@ -3,7 +3,7 @@
   "edition": "U1.158",
   "date": "2026-12-21",
   "title": "Placements that were waiting on a text",
-  "status": "draft; awaiting approval",
+  "status": "approved by the user on 2026-12-21 ('publish to the live site', after review on the private test site); published as U1.158",
   "request": "“Next would be R96, the placements still waiting on a text.” Now do this. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
   "changes": [
     {
@@ -58,5 +58,6 @@
       "reason": "Blanqui’s full page, once the Kingston archive is back."
     }
   ],
-  "unchanged": "Results 217 (one route each). Questions 202 (q_examinations added)."
+  "unchanged": "Results 217 (one route each). Questions 202 (q_examinations added).",
+  "publishedDraftCommit": "0b0c5ae"
 }
