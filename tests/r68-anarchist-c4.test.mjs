@@ -12,9 +12,9 @@ const FAM='Anarchist';
 const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 
 test('R68: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.164');
- assert.match(js,/assetVersion\s*=\s*"U1\.164"/);
- assert.equal((html.match(/U1\.164/g)||[]).length,4);
+ assert.equal(data.version,'U1.165');
+ assert.match(js,/assetVersion\s*=\s*"U1\.165"/);
+ assert.equal((html.match(/U1\.165/g)||[]).length,4);
  assert.doesNotMatch(html,/U1\.129/);
  assert.deepEqual(data.counts,{ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
 });

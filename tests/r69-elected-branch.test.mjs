@@ -17,9 +17,9 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 
 test('R69: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.164');
- assert.match(js,/assetVersion\s*=\s*"U1\.164"/);
- assert.equal((html.match(/U1\.164/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
+ assert.equal(data.version,'U1.165');
+ assert.match(js,/assetVersion\s*=\s*"U1\.165"/);
+ assert.equal((html.match(/U1\.165/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
  assert.deepEqual(data.counts,{ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
  assert.equal(Object.keys(g).length,202);assert.equal(paths.size,217);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
@@ -84,7 +84,7 @@ test('R69: new and reused wordings',()=>{
  // same wording, distinct nodes
  assert.equal(q('q_neoconWar'),q('q_bertWar'));assert.equal(q('q_geolibRent'),q('q_lvt'));assert.equal(q('q_libDist'),q('q_dist'));
  assert.equal(q('q_conNation'),'Should the nation be the central focus of politics?'); // R86: own wording (Religious nationalism)
- for(const id of ['q_basicIncome','q_revolution','q_investment','q_neoconWar','q_libDist']) assert.equal(g[id].explanation,undefined,id);
+ for(const id of ['q_basicIncome','q_revolution','q_investment','q_neoconWar','q_libDist']) assert.ok(g[id].explanation,id); // R103: every question now has an explanation
  // R83: q_geolibRent and q_conNation share their wording, and now their explanation, with q_lvt and q_natSocAuth
  assert.equal(g.q_geolibRent.explanation,g.q_lvt.explanation);assert.match(g.q_conNation.explanation,/does not require putting the nation above religion/); // R86
  // R70: q_abolish, q_hierarchy and q_rulesDiscretion gained explanations

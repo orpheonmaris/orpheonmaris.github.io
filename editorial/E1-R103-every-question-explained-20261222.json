@@ -1,0 +1,226 @@
+{
+ "edition": "U1.165",
+ "round": "R103",
+ "date": "2026-12-22",
+ "basedOn": "U1.164",
+ "title": "An explanation for every question",
+ "request": "The user asked for R103 and wrote: “I want every question to have an explanation.”",
+ "status": "private draft, not published",
+ "scope": "38 explanations added (36 different texts, because two pairs of questions share their wording). All 202 questions now have one. Six older texts in five questions had straight apostrophes and now have curly ones like the rest of the site. No other wording, answer, route, card or placement changes.",
+ "rule": "Each says what the answers mean and where the line falls when a question can be read two ways. None names a result, and none is longer than 260 characters.",
+ "explanationsAdded": {
+  "q_authWelf": "Political compliance means loyalty to those in power. Answer Yes if generous benefits should reward supporters and be withheld from opponents. Conditions such as looking for work or paying contributions are not political and count as No.",
+  "q_bertWar": "Liberal institutions means free elections, civil liberties and the rule of law. Answer Yes if a country may use force, alongside pressure and aid, to bring them about abroad. No keeps force for defence, even if you hope other countries become free.",
+  "q_dist": "Answer Yes if spreading ownership should be a main aim of economic policy. Valuing small business or home ownership as one good among many counts as No, and so does leaving the spread of ownership to the market.",
+  "q_fascistInstitution": "A restored mythical past means reviving the greatness of an idealized earlier age, even while using modern industry. A radical technological future means breaking with the past and honouring machines, speed and whatever is new.",
+  "q_freeParliament": "Answer Yes if opponents should keep their seats, newspapers and right to protest, even under a revolutionary nationalist government. No means the revolution may silence them, or do without parliament altogether.",
+  "q_mobility": "This is about public money for training and study after basic schooling, to help people find work or better work. Paying mainly for basic schooling, or leaving training to employers and individuals, counts as No.",
+  "q_natDist": "A guild is a self-governing body of people in the same trade. Answer Yes if the national economy should rest on many families and guild members owning land, shops and workshops. No means large firms or the state may hold that place instead.",
+  "q_nationalLiberalism": "Strategic industries are those a country’s strength or independence depends on, such as steel, grain or arms. Answer Yes if protecting them should be lasting policy. Short-term help for new industries counts as No.",
+  "q_racism": "Racial supremacy means one race ruling over others or excluding them. Answer Yes if this should be an aim of politics. Nationalism based on culture, religion or the state does not by itself mean Yes.",
+  "q_transition": "This asks how the change should start, not how far it should go. Election includes an elected government that calls its changes a revolution. Revolution covers uprisings and other breaks with the existing order, even if elections follow.",
+  "q_trotskyCurrent": "Answer Yes if such a war, however terrible, would bring down capitalism and leave the survivors able to build socialism. Yes does not mean wanting it. No means it would destroy the basis for socialism as well.",
+  "q_nsParty": "A communist party is a political party that sets out to lead the struggle for communism. No covers any other form of leadership, such as an anarchist organization, a peasant movement, or a party that would hand over to workers’ unions.",
+  "q_nsUnions": "Revolutionary unions fight for better conditions now and prepare to run production themselves after capitalism. Answer Yes if they should do both. No means unions may help, but the new society should rest on something else.",
+  "q_nsCommunalLife": "Building communal life means creating shared ways of living now, such as assemblies, communes or communities of faith. No means liberation starts from the revolt of individuals, even if they choose to join with others.",
+  "q_nsConfederations": "Both choices look beyond the state in the end. Coexistence means self-government beside the state as long as it does not interfere, with a right to self-defence. Rival power means contesting the state’s authority until it can be replaced.",
+  "q_nsCommunalInsurrection": "Shared ritual and ecstasy means rites and intense experiences that carry people beyond themselves. Insurrectionary struggle means ties formed by revolting together. Nonresistance means never answering evil with force.",
+  "q_nsCommunalRevolt": "Both value close bonds and a break with the state. The first puts the bonds themselves first, as people who live in revolt recognize and join one another. The second puts first communes that can feed, house and supply themselves.",
+  "q_nsPreAgricultural": "Pre-agricultural means before farming, when people lived in small groups by hunting and gathering. Answer Yes if those ways of life show what freedom could look like, even without a literal return. No means taking no period of the past as the model.",
+  "q_nsReuseTechnology": "Answer Yes if people should salvage and adapt useful things from today, such as tools, medicines and small-scale power, and leave the rest. No means doing without them, or refusing to decide in advance what a free life should use.",
+  "q_nsCommunistSharing": "Communist sharing means holding things in common and giving freely, without counting who owes what. Answer Yes if this makes each person freer, rather than being a duty. No means freedom rests on each keeping control of what they have or make.",
+  "q_councilNationalWar": "A war of liberation here means war against a foreign power that dominates the country. Answer Yes if workers should fight it alongside the rest of the nation, other classes included. No means workers should fight only as a class.",
+  "q_unionAdministration": "An industrial union joins everyone who works in one industry. Answer Yes if these unions should choose the bodies that run production. No means others should, such as the party, the state or factory councils, with unions defending and educating workers.",
+  "q_artisticBreak": "Workers’ education means schools, study circles and clubs where workers build a culture of their own. Avant-garde art means artists breaking with old forms and carrying new ones into everyday life. Choosing one does not rule out the other.",
+  "q_liberalPriority": "This is about cases where law or policy must choose between letting people live as they wish and upholding inherited customs, for example on marriage or a day of rest. Choosing one does not mean rejecting the other.",
+  "q_nationalCouncils": "Workers’ councils here means bodies elected by working people, whose delegates can be recalled at any time. Answer Yes if they should make the laws and appoint the government. No means power should lie elsewhere, such as with a party, a leader or a parliament.",
+  "q_civilizationalPriority": "Civilizational unity means joining peoples with a shared history and culture in one large political bloc. Choose what that bloc is chiefly for: ending capitalist ownership and class rule, or restoring the strength and reach of a great state.",
+  "q_restorationProperty": "Productive property means land, workshops and tools. A guild is a self-governing body of people in the same trade. Answer Yes if a restored order should make most families owners. No means restoring crown, church and rank without spreading property.",
+  "q_planPurpose": "National planning here means the state setting goals that mainly private firms work towards. Answer Yes if this should be a step on the way to socialism. No means it should help the existing economy grow and modernize.",
+  "q_basicIncome": "A universal basic income is a regular cash payment to everyone, with no conditions. Answer Yes if it should take the place of most existing welfare. Adding it on top of that welfare counts as No, and so does a payment only to low earners.",
+  "q_revolution": "Revolution means replacing the existing regime by decisive action outside its own rules, with or without violence. Changes made through existing laws and institutions count as No, even if an elected government calls them a revolution.",
+  "q_investment": "Major investment means large sums for things such as energy, transport and industry. State-owned companies belong to the public but trade as businesses. National plans steer private firms towards set goals. Markets leave firms to decide, within the law.",
+  "q_wildNature": "Answer Yes if forests, rivers and wildlife should be protected even at heavy cost to jobs, food or living standards. No can still mean caring for the land and protecting nature, as long as human needs come first.",
+  "q_armedCaliphate": "Armed struggle means organized violence by a movement to bring the caliphate about. No means working for it only through preaching, argument and political activity, even if the caliphate would later have an army of its own.",
+  "q_christianEthics": "Answer Yes if the case for socialism should rest first on the teaching of Jesus and the Gospel. No means it should rest on something else, such as democracy, equality or workers’ interests, even if many socialists are Christians.",
+  "q_reformMarx": "Answer Yes if reformers should correct Marx’s ideas where they have proved wrong but keep them as the starting point. No means reform should start elsewhere, such as from other economic theories or the study of how government works.",
+  "q_nsWomen": "Answer Yes if ending men’s rule over women is what politics is chiefly for. Believing that other kinds of rule rest on it, while treating women’s freedom as one pillar of a wider aim, counts as No.",
+  "q_libDist": "Answer Yes if spreading ownership should be a main aim of economic policy. Valuing small business or home ownership as one good among many counts as No, and so does leaving the spread of ownership to the market.",
+  "q_neoconWar": "Liberal institutions means free elections, civil liberties and the rule of law. Answer Yes if a country may use force, alongside pressure and aid, to bring them about abroad. No keeps force for defence, even if you hope other countries become free."
+ },
+ "reasons": {
+  "q_authWelf": {
+   "readTwoWays": "“Compliance” could mean ordinary benefit rules, such as looking for work.",
+   "basis": "The site’s own card and its source (Forrat); not re-read this round."
+  },
+  "q_bertWar": {
+   "readTwoWays": "“Military force” could mean force alone, or force beside pressure and aid.",
+   "basis": "read: Rummel (2005), who backs intervention abroad and “the fostering of freedom abroad”; Kristol and Kagan (1996), who name pressure and policy for regime change and approve of troops restoring elected government in Haiti."
+  },
+  "q_dist": {
+   "readTwoWays": "Many people like small business without making it a main aim.",
+   "basis": "Definition; Belloc’s The Servile State, read in a local copy."
+  },
+  "q_fascistInstitution": {
+   "readTwoWays": "A movement can revive the past and still use modern industry.",
+   "basis": "Definition from the two answers and the cards; no text re-read this round."
+  },
+  "q_freeParliament": {
+   "readTwoWays": "“Preserve” could mean keeping parliament or only keeping some debate.",
+   "basis": "Limonov’s 2007 words on his card; no text re-read this round."
+  },
+  "q_mobility": {
+   "readTwoWays": "Nearly everyone supports public money for some schooling.",
+   "basis": "read: Williamson (1990), who puts primary schooling ahead of university; Blair and Schröder (1999) on lifelong learning and training."
+  },
+  "q_natDist": {
+   "readTwoWays": "“Guild” and “disperse” are unfamiliar words.",
+   "basis": "read (local copy): Belloc, The Servile State, on self-governing guilds whose members own their tools."
+  },
+  "q_nationalLiberalism": {
+   "readTwoWays": "Free traders also accept short-term help for new industries.",
+   "basis": "read: Williamson (1990), who allows infant industries “strictly temporary” protection."
+  },
+  "q_racism": {
+   "readTwoWays": "Nationalism is often confused with racial supremacy.",
+   "basis": "Continues the boundary drawn in R91 from Clark’s work on the Legion; not re-read this round."
+  },
+  "q_transition": {
+   "readTwoWays": "Some elected governments call their changes a revolution.",
+   "basis": "Definition; checked against the cards on each side."
+  },
+  "q_trotskyCurrent": {
+   "readTwoWays": "Yes could sound like wanting nuclear war.",
+   "basis": "read: Posadas (1972, Ukrainian translation on marxists.org), who says he does not want atomic war but expects the revolution to triumph after it."
+  },
+  "q_nsParty": {
+   "readTwoWays": "Any revolutionary group could be called a party.",
+   "basis": "Definition; checked against the cards on each side, including De Leon’s."
+  },
+  "q_nsUnions": {
+   "readTwoWays": "Unions can be a useful tool or the basis of the new society.",
+   "basis": "Rocker’s double purpose for unions, as given on the site’s card; not re-read this round."
+  },
+  "q_nsCommunalLife": {
+   "readTwoWays": "“Communal life” could mean assemblies, communes or a religious community.",
+   "basis": "Definition; checked against the cards on each side."
+  },
+  "q_nsConfederations": {
+   "readTwoWays": "Both answers want to leave the state behind in the end.",
+   "basis": "read: Öcalan, Democratic Confederalism, p. 32 (peaceful coexistence while the state does not interfere; overcoming it is a long process); Bookchin (1991) on dual power that contests the state’s legitimacy."
+  },
+  "q_nsCommunalInsurrection": {
+   "readTwoWays": "Three short answers, two of them unfamiliar.",
+   "basis": "Definitions of the three answers; no text re-read this round."
+  },
+  "q_nsCommunalRevolt": {
+   "readTwoWays": "Both answers value close bonds and communes.",
+   "basis": "read: The Coming Insurrection, where a commune is defined by the ties at its core and also “tends by its nature towards self-sufficiency”. Tiqqun rests on the card’s quotation, not re-read this round."
+  },
+  "q_nsPreAgricultural": {
+   "readTwoWays": "“Model” could mean a literal return.",
+   "basis": "Search extract of John Moore, A Primitivist Primer: the aim is not to return but to take inspiration. read: Post-Civ! (2008), which looks forward and draws on all periods."
+  },
+  "q_nsReuseTechnology": {
+   "readTwoWays": "No could mean giving technology up or refusing to plan.",
+   "basis": "read: Post-Civ! (2008): salvaged tools, antibiotics, small water power. Landstreicher rests on his card, not re-read this round."
+  },
+  "q_nsCommunistSharing": {
+   "readTwoWays": "Sharing could be a duty or a choice made for oneself.",
+   "basis": "Stirner’s union as given on the card; not re-read this round."
+  },
+  "q_councilNationalWar": {
+   "readTwoWays": "“Nationalist forces” could mean far-right groups or the rest of the nation.",
+   "basis": "read: Dauvé’s note on national bolshevism: Laufenberg and Wolffheim wanted a council-led war joined by the whole people and refused joint action with reactionary leagues."
+  },
+  "q_unionAdministration": {
+   "readTwoWays": "Unions can help run industry without choosing who directs it.",
+   "basis": "read: Kollontai, The Workers’ Opposition, ch. 2: a central body elected by the producers, against unions as “schools”."
+  },
+  "q_artisticBreak": {
+   "readTwoWays": "Both answers use art and education.",
+   "basis": "Definitions of the two answers; no text re-read this round."
+  },
+  "q_liberalPriority": {
+   "readTwoWays": "It does not say what is in conflict.",
+   "basis": "Definition; checked against the cards on each side."
+  },
+  "q_nationalCouncils": {
+   "readTwoWays": "“Govern” could mean advise, manage workplaces or hold state power.",
+   "basis": "read: Paetel’s 1933 manifesto: recallable delegates, all working people vote, the council congress makes laws and appoints the government."
+  },
+  "q_civilizationalPriority": {
+   "readTwoWays": "Both answers want one large bloc.",
+   "basis": "Definition; checked against the two cards."
+  },
+  "q_restorationProperty": {
+   "readTwoWays": "“Productive property” and “guild” are unfamiliar terms.",
+   "basis": "read (local copy): Belloc, The Servile State."
+  },
+  "q_planPurpose": {
+   "readTwoWays": "Planning can serve capitalism or lead out of it.",
+   "basis": "Definition; checked against the two cards."
+  },
+  "q_basicIncome": {
+   "readTwoWays": "A basic income can replace welfare or be added to it.",
+   "basis": "Search extracts of Zwolinski’s Cato Unbound essays: cash instead of existing programmes. The payment only to low earners keeps Friedman’s 1962 position where the site already places it."
+  },
+  "q_revolution": {
+   "readTwoWays": "Elected governments sometimes call their reforms a revolution.",
+   "basis": "Definition; same rule as the other revolution question."
+  },
+  "q_investment": {
+   "readTwoWays": "State-owned companies can be run like private ones.",
+   "basis": "The State capitalism card (Temasek); not re-read this round."
+  },
+  "q_wildNature": {
+   "readTwoWays": "Conservation and putting nature first are easily confused.",
+   "basis": "Definition; checked against the cards on each side."
+  },
+  "q_armedCaliphate": {
+   "readTwoWays": "A caliphate would have an army even if won without one.",
+   "basis": "The two cards and their sources; not re-read this round."
+  },
+  "q_christianEthics": {
+   "readTwoWays": "Many socialists are Christians without grounding socialism in the Gospel.",
+   "basis": "Definition; checked against the cards on each side."
+  },
+  "q_reformMarx": {
+   "readTwoWays": "Correcting Marx and leaving him behind look alike.",
+   "basis": "read (local copy): Pease, History of the Fabian Society: Mill rather than Marx as the starting point, and Marx’s theory of value dropped."
+  },
+  "q_nsWomen": {
+   "readTwoWays": "Some see women’s subordination as the root of other rule but aim at something wider.",
+   "basis": "read: Öcalan, Democratic Confederalism, pp. 16–17, 21, 38: other slavery rests on woman’s slavery, yet feminism is one of the central pillars."
+  },
+  "q_libDist": {
+   "readTwoWays": "Many people like small business without making it a main aim.",
+   "basis": "Definition; Belloc’s The Servile State, read in a local copy."
+  },
+  "q_neoconWar": {
+   "readTwoWays": "“Military force” could mean force alone, or force beside pressure and aid.",
+   "basis": "read: Rummel (2005), who backs intervention abroad and “the fostering of freedom abroad”; Kristol and Kagan (1996), who name pressure and policy for regime change and approve of troops restoring elected government in Haiti."
+  }
+ },
+ "changedByReading": [
+  "q_nsWomen: Öcalan calls woman’s slavery the oppression other slavery rests on, but makes feminism one of several central pillars. A first wording that defined Yes as “other kinds of rule rest on it” would have sent his followers to the wrong result.",
+  "q_bertWar / q_neoconWar: Kristol and Kagan name pressure and policy, not invasion, for regime change. The wording now makes force one means beside pressure and aid.",
+  "q_councilNationalWar: Dauvé’s note says the Hamburg group refused joint action with reactionary leagues and wanted a war of the whole people. The wording now speaks of the rest of the nation, not of far-right groups.",
+  "q_nsPreAgricultural: John Moore says the aim is not to return to the primitive. The wording now says Yes does not mean a literal return.",
+  "q_trotskyCurrent: Posadas says he does not want atomic war. The wording now says Yes does not mean wanting it."
+ ],
+ "limits": [
+  "Web reading was done through a page reader that answers questions about a page, so quotations were checked in its extracts and not against page images.",
+  "Kristol and Kagan’s text does not say that force should be used to change regimes. The neoconservative Yes rests on their approval of the intervention in Haiti and is a reading.",
+  "The Coming Insurrection defines a commune by its ties as well as by self-sufficiency, so the line between the two communal-revolt answers is one of emphasis.",
+  "The explanations marked “not re-read this round” rest on sources read for earlier editions or on plain definitions."
+ ],
+ "apostrophesCorrected": [
+  "q_fashClergy.explanation",
+  "q_sovereignRole.question",
+  "q_strongmanLegit.question",
+  "q_traditionalValues.question",
+  "q_traditionalValues.explanation",
+  "q_syndicateAuthority.explanation"
+ ]
+}
