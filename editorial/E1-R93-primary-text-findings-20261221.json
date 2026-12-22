@@ -3,7 +3,7 @@
   "edition": "U1.155",
   "date": "2026-12-21",
   "title": "Remaining audit findings, from primary texts",
-  "status": "draft, awaiting the user's review on the private test site; not published",
+  "status": "approved by the user on 2026-12-21 ('publish to the live site', after review on the private test site); published as U1.155",
   "request": "“The next round would be R93.” Now do that. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
   "changes": [
     {
@@ -80,5 +80,5 @@
     }
   ],
   "unchanged": "Results 218 (one route each). Questions 201 (q_massparty, q_corpoFocus, q_traditionalMorality removed; q_stateMachinery, q_workerOwnership, q_publicMorality added).",
-  "publishedDraftCommit": null
+  "publishedDraftCommit": "a54dc5e"
 }
