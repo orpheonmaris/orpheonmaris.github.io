@@ -8,7 +8,7 @@ const U = v => JSON.stringify([v.quoteSource, v.descriptionSource]).includes('UN
 const DONE = ['Socialist', 'Anarchist', 'National-authoritarian', 'Liberal, conservative & corporatist', 'Sovereigntist', 'Other anti-property', 'Other pro-property'];
 
 test('R80: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.165');
+  assert.equal(data.version, 'U1.166');
   assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
 });
 test('R80: no UNVERIFIED note remains in the seven checked families', () => {
@@ -22,5 +22,5 @@ test('R80: narrowed wording', () => {
   assert.doesNotMatch(I['Fabianism'].description, /expert administration/);
   assert.doesNotMatch(I['Tuckerite Mutualism'].description, /1888/);
   assert.match(I['Christian socialism'].quoteSource.label, /p\. xiii/);
-  assert.match(I['Ego-Communism'].quoteSource.citation, /My Intercourse/);
+  assert.match(I['Individualist Anarchism'].quoteSource.citation, /My Intercourse/);
 });

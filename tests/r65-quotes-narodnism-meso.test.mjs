@@ -13,7 +13,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.165');
+ assert.equal(data.version,'U1.166');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[216,216,201,111,40]);
  assert.equal(Object.keys(I).length,216);assert.equal(paths.size,216);assert.equal(Object.keys(g).length,201);
  assert.match(html,/216 ideologies\. 201 questions\./);assert.ok(!/\b198\b/.test(html));
@@ -42,7 +42,7 @@ test('C1: replaced quotations are sourced and the old attributions are gone',()=
  const expect={
   'Narodnism':['Land and Liberty (Zemlya i Volya), programme of 1878',/transfer of all the land into the hands of the rural working class and its equal distribution/],
   'Hereditary Monarchy':['Walter Bagehot',/^The best reason why Monarchy is a strong government is, that it is an intelligible government\.$/],
-  'Individualist Anarchism':['Oscar Wilde',/^All authority is quite degrading\. It degrades those who exercise it, and degrades those over whom it is exercised\.$/],
+  'Individualist Anarchism':['Max Stirner',/^According to the Communists’ opinion the commune should be proprietor\. On the contrary, I am proprietor,/], // R104: Wilde’s essay argues for common ownership
   'National distributism':['Gilbert Keith Chesterton',/^If you don’t see the use of it, I certainly won’t let you clear it away\. Go away and think\./],
   'Paternalistic conservatism':['Benjamin Disraeli',/Two nations; between whom there is no intercourse and no sympathy/],
   'Cameralism':['J. H. G. von Justi (1756)',/advancement of the common happiness/], // R101

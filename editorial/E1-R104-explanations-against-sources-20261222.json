@@ -1,0 +1,194 @@
+{
+ "edition": "U1.166",
+ "round": "R104",
+ "date": "2026-12-22",
+ "basedOn": "U1.165",
+ "title": "The remaining explanations against their sources",
+ "request": "The user wrote: “‘Next would be R104.’ Do this now.” R104 had been named as reading the sources behind the 20 explanations of R103 that did not yet rest on a text read for that round.",
+ "status": "private draft, not published",
+ "scope": "Seven explanations reworded; four cards corrected (three new quotations, three descriptions). No question, answer, route or placement changes.",
+ "explanationsChanged": {
+  "q_authWelf": {
+   "before": "Political compliance means loyalty to those in power. Answer Yes if generous benefits should reward supporters and be withheld from opponents. Conditions such as looking for work or paying contributions are not political and count as No.",
+   "after": "Political compliance means accepting the rule of those in power. Answer Yes if generous welfare should be given in return for it, to build support for the regime. Conditions such as looking for work or paying contributions are not political and count as No.",
+   "why": "Forrat describes a trade of benefits for compliance and rewards to key groups. She does not say benefits are withheld from opponents, so that clause goes.",
+   "basis": "Read this round: Natalia Forrat, “The Authoritarian Welfare State” (2012)."
+  },
+  "q_fascistInstitution": {
+   "before": "A restored mythical past means reviving the greatness of an idealized earlier age, even while using modern industry. A radical technological future means breaking with the past and honouring machines, speed and whatever is new.",
+   "after": "A restored mythical past means taking an idealized earlier age as the model for new greatness, not simply going back to it. A radical technological future means breaking with the past and honouring machines, speed and whatever is new.",
+   "why": "Mussolini calls Rome a starting point and a myth, and says this is “hard preparation for the future”, not nostalgia. A follower could have answered against “reviving” the past.",
+   "basis": "Read this round: Mussolini on Rome (University of Washington course page; dated 21 April 1922 by Giardina, “The fascist myth of romanity”); his Naples speech in the 1923 English edition of his speeches (Project Gutenberg 62754); the founding manifesto of 1909 as described on encyclopedia.com."
+  },
+  "q_freeParliament": {
+   "before": "Answer Yes if opponents should keep their seats, newspapers and right to protest, even under a revolutionary nationalist government. No means the revolution may silence them, or do without parliament altogether.",
+   "after": "Answer Yes if opponents should keep their seats, newspapers and right to protest, even under a revolutionary nationalist government. No means such rights may be set aside whenever the nation’s cause requires it.",
+   "why": "Niekisch treats every form of government as only a means for the nation. The old line, “may silence them, or do without parliament altogether”, was not something his text says.",
+   "basis": "Read this round: Niekisch, a 1930 text in English translation (Jünger Translation Project). It does not discuss parliament or the press by name."
+  },
+  "q_nsCommunalInsurrection": {
+   "before": "Shared ritual and ecstasy means rites and intense experiences that carry people beyond themselves. Insurrectionary struggle means ties formed by revolting together. Nonresistance means never answering evil with force.",
+   "after": "Shared ritual and ecstasy means rites and intense experiences that carry people beyond themselves. Insurrectionary struggle means ties formed by revolting together. Nonresistance means opposing evil without ever answering it with force.",
+   "why": "Tolstoy prints Adin Ballou’s catechism, which says nonresistance does not mean offering no resistance: evil is to be resisted, but never by evil.",
+   "basis": "Read this round: Tolstoy, The Kingdom of God Is Within You (Project Gutenberg 43409), ch. 1; Bataille, “The Sacred Conspiracy” (1936)."
+  },
+  "q_nsCommunistSharing": {
+   "before": "Communist sharing means holding things in common and giving freely, without counting who owes what. Answer Yes if this makes each person freer, rather than being a duty. No means freedom rests on each keeping control of what they have or make.",
+   "after": "Communist sharing means holding things in common, without counting debts. Answer Yes if other people’s wealth and happiness enrich each person, so that sharing is no sacrifice. No means each keeps what is theirs and makes agreements only as it suits them.",
+   "why": "The Right To Be Greedy grounds sharing in enrichment through others. Stirner says the reverse of the commune: “I am proprietor”, who comes to an understanding with others about his property.",
+   "basis": "Read this round: For Ourselves, The Right To Be Greedy (1974), first half; Stirner, The Ego and His Own (Project Gutenberg 34580), “My Intercourse”."
+  },
+  "q_artisticBreak": {
+   "before": "Workers’ education means schools, study circles and clubs where workers build a culture of their own. Avant-garde art means artists breaking with old forms and carrying new ones into everyday life. Choosing one does not rule out the other.",
+   "after": "Workers’ education means workers building their own science, art and ways of living together, as in schools and study circles. Avant-garde art means artists breaking with old forms and using art to rebuild everyday life. Each may make use of the other.",
+   "why": "Bogdanov’s proletarian culture covers daily work, the family, science and art, not only schools. LEF wants art to build life itself.",
+   "basis": "Read this round: Bogdanov, “Socialism in the Present Day” (1911); the LEF manifestos of 1923, first part of the Screen translation."
+  },
+  "q_armedCaliphate": {
+   "before": "Armed struggle means organized violence by a movement to bring the caliphate about. No means working for it only through preaching, argument and political activity, even if the caliphate would later have an army of its own.",
+   "after": "Armed struggle means a movement using organized violence to bring the caliphate about. No means preaching and political struggle, even if this includes winning over officers or other powerful people, and even if the caliphate would later have its own army.",
+   "why": "“Only through preaching, argument and political activity” was too narrow. Hizb ut-Tahrir also seeks support from people with power.",
+   "basis": "Read this round: Al-Khilafah Publications, Khilafah Is the Answer (1989, revised 2002), on struggle and seeking support; the 2005 interview with Jalaluddin Patel, who rejects armed struggle and speaks of winning over elites. Its search for military support is from a search extract of the American Foreign Policy Council’s report."
+  }
+ },
+ "cardsChanged": {
+  "Ego-Communism": {
+   "before": {
+    "quote": "…in short, the society is sacred, the union your own…",
+    "author": "Max Stirner",
+    "description": "A communism grounded in Max Stirner’s egoism: individuals combine in voluntary “unions of egoists” instead of serving the state, society or moral ideals, and share what they share because it serves each of them.",
+    "quoteSource": {
+     "label": "Stirner, The Ego and His Own (trans. Steven T. Byington, 1907)",
+     "url": "https://theanarchistlibrary.org/library/max-stirner-the-ego-and-his-own",
+     "citation": "Max Stirner, Der Einzige und sein Eigentum (1844), part II, “The Owner”, section II, “My Intercourse”, near its end, just before section III, “My Self-Enjoyment”; English trans. Steven T. Byington, The Ego and His Own (1907), The Anarchist Library.",
+     "note": "Replaces “I love communism because it is the most egoistic way of living”, which could not be found in Stirner’s work. Wording and position read on the page; the full sentence continues “the society consumes you, you consume the union”."
+    },
+    "descriptionSource": {
+     "label": "Stirner, The Ego and His Own, part II",
+     "url": "https://theanarchistlibrary.org/library/max-stirner-the-ego-and-his-own",
+     "citation": "Max Stirner, Der Einzige und sein Eigentum (1844), part II, on the union of egoists as against society and the state; translated by Steven T. Byington (1907).",
+     "note": "Stirner did not call himself a communist; the name is the sorter’s label for those who join his egoism to common ownership."
+    }
+   },
+   "after": {
+    "quote": "Greed in its fullest sense is the only possible basis of communist society.",
+    "author": "For Ourselves (1974)",
+    "description": "Communism grounded in egoism. The Right To Be Greedy, written by the group For Ourselves in 1974, starts from Max Stirner’s egoism but argues that other people are part of each person’s wealth, so that sharing enriches the one who shares. Stirner himself rejected communism.",
+    "quoteSource": {
+     "label": "For Ourselves, The Right To Be Greedy (1974), thesis 1",
+     "url": "https://theanarchistlibrary.org/library/for-ourselves-the-right-to-be-greedy-theses-on-the-practical-necessity-of-demanding-everything",
+     "citation": "For Ourselves, The Right To Be Greedy: Theses on the Practical Necessity of Demanding Everything (1974), thesis 1, The Anarchist Library.",
+     "note": "Replaces Stirner’s “…in short, the society is sacred, the union your own…”. In that section Stirner sets his union against society and argues against communism, so the line did not speak for this result. He is now quoted on the Individualist Anarchism card instead."
+    },
+    "descriptionSource": {
+     "label": "For Ourselves, The Right To Be Greedy (1974)",
+     "url": "https://theanarchistlibrary.org/library/for-ourselves-the-right-to-be-greedy-theses-on-the-practical-necessity-of-demanding-everything",
+     "citation": "Theses 11, 39 and 66 (one person’s gain enriches others; the other person as part of one’s wealth), 42 (Stirner’s “Nothing is more to me than myself” as a starting point, and his failure to see that the self is made with others) and 45 (“communist egoism” as the synthesis of individualism and collectivism).",
+     "note": "The first half of the text was read. Last sentence: Stirner, The Ego and His Own, trans. Byington (1907), on communism as “still more horrible” in the power it gives the collectivity (Project Gutenberg 34580, read in a full copy)."
+    }
+   }
+  },
+  "Individualist Anarchism": {
+   "before": {
+    "quote": "All authority is quite degrading. It degrades those who exercise it, and degrades those over whom it is exercised.",
+    "author": "Oscar Wilde",
+    "quoteSource": {
+     "label": "Wilde, The Soul of Man under Socialism (1891)",
+     "url": "https://marxists.org/reference/archive/wilde-oscar/soul-man/",
+     "citation": "Oscar Wilde, “The Soul of Man under Socialism” (1891). Text at the Marxists Internet Archive.",
+     "note": "Replaces “A man who does not think for himself does not think at all.”, which had no source attached; the aphorism’s original provenance was not established."
+    }
+   },
+   "after": {
+    "quote": "According to the Communists’ opinion the commune should be proprietor. On the contrary, I am proprietor, and I only come to an understanding with others about my property.",
+    "author": "Max Stirner",
+    "quoteSource": {
+     "label": "Stirner, The Ego and His Own (trans. Steven T. Byington, 1907)",
+     "url": "https://www.gutenberg.org/ebooks/34580",
+     "citation": "Max Stirner, Der Einzige und sein Eigentum (1844), part II, “The Owner”, section II, “My Intercourse”; English trans. Steven T. Byington, The Ego and His Own (1907), Project Gutenberg 34580.",
+     "note": "Wording read in a full copy of the Gutenberg text; the printed text sets “I” in italics. Replaces Oscar Wilde’s “All authority is quite degrading…”. That essay, The Soul of Man under Socialism, argues for “converting private property into public wealth”, which this result rejects."
+    }
+   }
+  },
+  "Conservative Liberalism": {
+   "before": {
+    "quote": "A State without the means of some change is without the means of its conservation.",
+    "author": "Edmund Burke",
+    "description": "Liberal politics tempered by inherited institutions and gradual reform, while giving individual liberty priority when it conflicts with traditional social norms.",
+    "quoteSource": {
+     "label": "Burke, Reflections on the Revolution in France (1790)",
+     "url": "https://www.gutenberg.org/files/15679/15679-h/15679-h.htm",
+     "citation": "Edmund Burke, Reflections on the Revolution in France (1790), in The Works of the Right Honourable Edmund Burke, vol. III, Project Gutenberg 15679; the sentence follows the argument that change should be confined to “the peccant part only”.",
+     "note": "Checked in two transcriptions of the passage; the Gutenberg page itself was not re-opened."
+    },
+    "descriptionSource": {
+     "label": "Stanford Encyclopedia of Philosophy: Conservatism, §1.5",
+     "url": "https://plato.stanford.edu/entries/conservatism/",
+     "citation": "On the relation between conservatism and liberalism (“the standpoint of freedom vs. standpoint of paternalism”) and Burke’s acceptance of limited reform.",
+     "note": "The priority given to individual liberty is the sorter’s stated boundary between this card and Liberal conservatism, not a claim about every use of the term; the SEP entry supports the reform-and-institutions clauses."
+    }
+   },
+   "after": {
+    "quote": "I should have loved freedom, I believe, at all times, but in the time in which we live I am ready to worship it.",
+    "author": "Alexis de Tocqueville",
+    "description": "Liberal politics tempered by inherited institutions and gradual reform, while giving individual liberty priority when it conflicts with traditional social norms. Alexis de Tocqueville joined his love of freedom to the view that free institutions rest on a people’s manners and religion.",
+    "quoteSource": {
+     "label": "Tocqueville, Democracy in America, vol. II (1840)",
+     "url": "https://www.gutenberg.org/ebooks/816",
+     "citation": "Alexis de Tocqueville, Democracy in America, vol. II (1840), Book Four, chapter VII; English trans. Henry Reeve, Project Gutenberg 816.",
+     "note": "Wording read in a full copy of the Gutenberg text. Replaces Burke’s “A State without the means of some change is without the means of its conservation.” Burke is the author on the Classical conservatism card, and the same book asks that liberty be judged by its union with morality, religion and order, and that the passions of individuals “be subjected”."
+    },
+    "descriptionSource": {
+     "label": "Stanford Encyclopedia of Philosophy: Conservatism, §1.5",
+     "url": "https://plato.stanford.edu/entries/conservatism/",
+     "citation": "On the relation between conservatism and liberalism (“the standpoint of freedom vs. standpoint of paternalism”) and Burke’s acceptance of limited reform.",
+     "note": "The priority given to individual liberty is the sorter’s stated boundary between this card and Liberal conservatism, not a claim about every use of the term; the SEP entry supports the reform-and-institutions clauses. The last sentence follows Tocqueville, Democracy in America, vol. I, chapter XVII, on manners and religion as causes that maintain the democratic republic (Project Gutenberg 815, read in a full copy)."
+    }
+   }
+  },
+  "Social Autocracy / Social Authoritarianism": {
+   "before": {
+    "quote": "An autocracy that provides extensive social welfare but makes it depend on political loyalty: benefits reward supporters and are withheld from opponents. Political scientists discuss such regimes under the heading of the “authoritarian welfare state”.",
+    "description": "An autocracy that provides extensive social welfare but makes it depend on political loyalty: benefits reward supporters and are withheld from opponents. Political scientists discuss such regimes under the heading of the “authoritarian welfare state”.",
+    "quoteSource": {
+     "label": "Forrat (2012)",
+     "url": "https://arch.library.northwestern.edu/downloads/mp48sd02h?locale=en",
+     "citation": "Natalia Forrat, “The Authoritarian Welfare State: A Marginalized Concept,” Comparative-Historical Social Science Working Paper 12-005 (Evanston: Northwestern University, September 2012). Editorial description, not a quotation.",
+     "note": "Replaces “For our friends, everything. For our enemies, not even justice.” Argentine sources report this only as a saying attributed to Juan Perón, and no primary source was found (La Nación, “‘Al enemigo, ni justicia’: del dicho al hecho”)."
+    }
+   },
+   "after": {
+    "quote": "An autocracy that gives extensive social welfare in return for political compliance, using benefits to build support for the regime. Political scientists discuss such regimes under the heading of the “authoritarian welfare state”.",
+    "description": "An autocracy that gives extensive social welfare in return for political compliance, using benefits to build support for the regime. Political scientists discuss such regimes under the heading of the “authoritarian welfare state”.",
+    "quoteSource": {
+     "label": "Forrat (2012)",
+     "url": "https://arch.library.northwestern.edu/downloads/mp48sd02h?locale=en",
+     "citation": "Natalia Forrat, “The Authoritarian Welfare State: A Marginalized Concept,” Comparative-Historical Social Science Working Paper 12-005 (Evanston: Northwestern University, September 2012). Editorial description, not a quotation.",
+     "note": "Replaces “For our friends, everything. For our enemies, not even justice.” Argentine sources report this only as a saying attributed to Juan Perón, and no primary source was found (La Nación, “‘Al enemigo, ni justicia’: del dicho al hecho”). The clause that benefits are “withheld from opponents” is withdrawn: Forrat’s paper describes a trade of benefits for compliance and rewards to key groups, not that."
+    }
+   }
+  }
+ },
+ "confirmedUnchanged": {
+  "q_nsUnions": "Read this round: the C.G.T.’s Amiens resolution of 1906, in Levine, Syndicalism in France (Project Gutenberg 41068): the syndicat is now a group of resistance and will be “the group of production and of distribution, the basis of social organization”, a “double task”; and the I.W.W. preamble in Brissenden (Project Gutenberg 45758). Rocker’s book could not be opened (server error, twice).",
+  "q_basicIncome": "Read this round: Zwolinski’s 2014 lead essay (Cato Unbound), an unconditional grant paid to rich and poor alike, as a replacement and not an addition. He also counts Friedman’s negative income tax as a version of it; the site keeps that under No because its question asks about a universal payment.",
+  "q_wildNature": "Read this round: Biehl and Staudenmaier, Ecofascism, first part: conservation gave way to production goals under Nazi rule, which supports keeping National Socialism on No.",
+  "q_christianEthics": "Read this round: Rauschenbusch excerpt (Teaching American History).",
+  "q_nsCommunalLife": "Read this round: Stirner on individuals who unite with others for their own welfare, which supports the wording of No.",
+  "q_liberalPriority": "Read this round: Burke, Reflections, and Tocqueville, Democracy in America. The wording stands; the Conservative Liberalism card changes.",
+  "q_racism": "Rests on Clark’s study of the Legion, read for R91.",
+  "q_nsParty": "Rests on De Leon’s Socialist Reconstruction of Society (1905), re-read for an earlier round: political bodies would “adjourn themselves”."
+ },
+ "stillOpen": {
+  "q_planPurpose": "The Cambridge page for Desan’s introduction, the source of the Neosocialism card, showed the reader only a summary. The card’s Déat passage was checked earlier, but the claim that planning was a step towards socialism needs a text that can be opened.",
+  "q_transition": "Nyerere’s, Chávez’s and Gaddafi’s own words on how the change should start were not read.",
+  "q_revolution": "The Kemalist principle of revolution (inkılapçılık) was not read in its own texts.",
+  "q_civilizationalPriority": "The left Eurasians’ own writings were not read.",
+  "q_investment": "Definitions only; the Temasek speech was not re-read."
+ },
+ "limits": [
+  "Web pages were read through a page reader that answers questions about a page. Stirner, Burke, Tocqueville, Tolstoy, Wilde, Mussolini’s speeches, Levine and Brissenden were read in full-text copies at the passages concerned, not from cover to cover.",
+  "The route to Ego-Communism has not been tested against the whole of The Right To Be Greedy.",
+  "Tocqueville also says free institutions must take equality as their first principle, so he sits less close to the site’s No side of tradition than a card can show."
+ ]
+}
