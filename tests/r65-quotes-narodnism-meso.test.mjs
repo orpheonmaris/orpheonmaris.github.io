@@ -13,10 +13,10 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.155');
- assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[218,218,201,111,40]);
- assert.equal(Object.keys(I).length,218);assert.equal(paths.size,218);assert.equal(Object.keys(g).length,201);
- assert.match(html,/218 ideologies\. 201 questions\./);assert.ok(!/\b198\b/.test(html));
+ assert.equal(data.version,'U1.156');
+ assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[218,218,202,111,40]);
+ assert.equal(Object.keys(I).length,218);assert.equal(paths.size,218);assert.equal(Object.keys(g).length,202);
+ assert.match(html,/218 ideologies\. 202 questions\./);assert.ok(!/\b198\b/.test(html));
 });
 
 test('B5/C1: Mesoconservatism and its one-answer question are gone; Neoconservatism stays reachable',()=>{
@@ -29,13 +29,13 @@ test('B5/C1: Mesoconservatism and its one-answer question are gone; Neoconservat
 });
 
 test('A3/B3: Narodnism is the village-commune branch of agrarian socialism, not the answer "Terror"',()=>{
- assert.deepEqual(g.q_transition.choices.map(c=>c.label),['Election','Coup','Revolution']);
+ assert.deepEqual(g.q_transition.choices.map(c=>c.label),['Election','Revolution'] /* R94: Coup moved with Blanquism */);
  assert.ok(!/Terror/.test(JSON.stringify(g)));assert.ok(!js.includes('"q_transition:terror"'));
- assert.equal(g.q_peasantCommune.question,'Can peasant village communes let a country skip capitalism on the way to socialism?' /* R89 */);
+ assert.equal(g.q_peasantCommune.question,'Should the peasant village commune be the basis of socialism?' /* R94 */);
  assert.ok(g.q_peasantCommune.explanation&&/obshchina/.test(g.q_peasantCommune.explanation));
- assert.match(paths.get('Narodnism'),/q_transition=Revolution > q_authSoc=No > q_agrSoc=Yes > q_peasantCommune=Yes$/); // R84: q_villagisation moved to the elected branch (Ujamaa)
- assert.match(paths.get('Agrarian socialism'),/q_agrSoc=Yes > q_peasantCommune=No$/);
- assert.match(paths.get('Blanquism'),/q_transition=Coup$/);
+ assert.match(paths.get('Narodnism'),/q_communism=Yes > .*q_nsParty=No > q_peasantCommune=Yes$/ /* R94 */); // R84: q_villagisation moved to the elected branch (Ujamaa)
+ assert.match(paths.get('Agrarian socialism'),/q_agrSoc=Yes > q_villageAutonomy=No$/ /* R94 */);
+ assert.match(paths.get('Blanquism'),/q_foco=Yes > q_uprising=Yes$/ /* R94 */);
 });
 
 test('C1: replaced quotations are sourced and the old attributions are gone',()=>{
@@ -88,7 +88,7 @@ test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
   const cr=[...diag.values()].filter(n=>n>1).length;
   assert.equal(layout[side].crossings,cr,side); // R71: no extended arrow remains
  }
- assert.equal(new Set(all).size,418);assert.equal(all.length,418);
+ assert.equal(new Set(all).size,419);assert.equal(all.length,419);
  const nodes=new Set([...Object.keys(g).map(q=>'question:'+q),...Object.keys(I).map(n=>'result:'+n)]);nodes.delete('question:'+data.start);
  assert.deepEqual([...nodes].sort(),[...new Set(all)].sort());
  const at=k=>['pro','anti'].flatMap(s=>layout[s].cells).find(c=>c.key===k);

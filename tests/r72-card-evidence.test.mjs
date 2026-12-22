@@ -8,8 +8,8 @@ const FAMILIES = ['Socialist', 'Other anti-property', 'Fictional regimes'];
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R72: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.155');
-  assert.deepEqual(data.counts, { ideologies:218,questions:201,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55 });
+  assert.equal(data.version, 'U1.156');
+  assert.deepEqual(data.counts, { ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55 });
 });
 test('R72: every card in the three families meets C4', () => {
   const fam = Object.entries(I).filter(([, v]) => FAMILIES.includes(v.family));

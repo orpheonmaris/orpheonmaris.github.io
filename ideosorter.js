@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const assetVersion = "U1.155";
+  const assetVersion = "U1.156";
   const byId = (id) => document.getElementById(id);
   const viewNames = ["home", "quiz", "result", "results", "tree", "about"];
   const ambientProperties = ["--ambient-a", "--ambient-b", "--ambient-c", "--ambient-d", "--ambient-e", "--ambient-f"];
@@ -70,6 +70,9 @@
     "q_nsTendencies:cooperate and experiment freely": "/assets/icons/solid/code-fork.svg",
     "q_nsDistribution:according to work contributed": "/assets/quark/buttons/labor.svg",
     "q_nsDistribution:according to need": "/assets/icons/solid/hand-holding-heart.svg",
+    "q_nsDistribution:as each community decides": "/assets/icons/solid/code-fork.svg",
+    "q_economicBodies:councils of workers and consumers": "/assets/quark/buttons/cooperation.svg",
+    "q_economicBodies:congresses of the whole people": "/assets/quark/buttons/direct democracy.svg",
     "q_nsConfederations:negotiate autonomous coexistence": "/assets/icons/solid/handshake.svg",
     "q_nsConfederations:build rival power to replace it": "/assets/icons/solid/hand-fist.svg",
     "q_nsCommunalRevolt:deepening ties between rebellious ways of life": "/assets/icons/solid/people-arrows.svg",
@@ -88,7 +91,6 @@
     "q_nazbol:representative parliament": "/assets/quark/buttons/parliament.svg",
     "q_nazbol:popular leader": "/assets/quark/buttons/charisma.svg",
     "q_nsCommunalInsurrection:christian love and nonresistance": "/assets/left/buttons/christianity.svg",
-    "q_nsConfederations:govern autonomously without it": "/assets/left/buttons/autonomous-communes.svg",
     "q_organic:organic centralism": "/assets/quark/buttons/group.svg",
     "q_organic:formal democratic organization": "/assets/quark/buttons/direct democracy.svg",
     "q_organic:no prescriptive organizational model": "/assets/left/buttons/none.svg",

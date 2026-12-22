@@ -8,9 +8,9 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R88: edition and counts', () => {
-  assert.equal(data.version, 'U1.155');
-  assert.deepEqual(data.counts, {ideologies:218,questions:201,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
-  assert.equal(Object.keys(g).length,201); assert.equal(paths.size, 218);
+  assert.equal(data.version, 'U1.156');
+  assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.equal(Object.keys(g).length,202); assert.equal(paths.size, 218);
   for (const q of ['q_pluralistAlliance','q_unitedFront','q_unions','q_nsDreams','q_sovietBureaucracy']) assert.equal(g[q], undefined, q);
 });
 test('R88: Eurocommunism rejects the dictatorship of the proletariat', () => {
@@ -38,7 +38,7 @@ test('R88: council communism, Situationism, Surrealism, syndicalism', () => {
   assert.match(paths.get('Acid Communism'), /q_nsCulture=Yes$/);
   assert.match(paths.get('Syndicalism'), /q_nsStrikeMyth=No > q_unionNeutrality=Yes$/);
   assert.match(paths.get('Anarcho-syndicalism'), /q_nsStrikeMyth=No > q_unionNeutrality=No$/);
-  assert.match(paths.get('Blanquism'), /q_communism=No > .*q_transition=Coup$/);
+  assert.match(paths.get('Blanquism'), /q_communism=Yes > .*q_uprising=Yes$/ /* R94: new evidence reverses R88 */);
 });
 test('R88: anti layout adjacency, size and crossings', () => {
   const side = layout.anti; const at = new Map(side.cells.map(c => [c.key, c]));

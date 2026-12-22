@@ -15,10 +15,10 @@ const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
 
 test('R71: edition and counts',()=>{
- assert.equal(data.version,'U1.155');
- assert.match(js,/assetVersion\s*=\s*"U1\.155"/);
- assert.deepEqual(data.counts,{ideologies:218,questions:201,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
- assert.match(html,/218 ideologies\. 201 questions\./);
+ assert.equal(data.version,'U1.156');
+ assert.match(js,/assetVersion\s*=\s*"U1\.156"/);
+ assert.deepEqual(data.counts,{ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+ assert.match(html,/218 ideologies\. 202 questions\./);
  assert.equal(paths.size,218);
 });
 
@@ -35,7 +35,7 @@ test('R71: the 23 new questions match the approved wording and branching',()=>{
  // three results reached by a new option on an existing question
  assert.equal(g.q_nazbol.choices.at(-1).label,'Popular leader');assert.equal(g.q_nazbol.choices.at(-1).ideology,'Nasserism');
  assert.equal(g.q_nsCommunalInsurrection.choices.at(-1).ideology,'Christian anarchism');
- assert.equal(g.q_nsConfederations.choices.at(-1).ideology,'Zapatismo');
+ assert.equal(g.q_villageAutonomy.choices[0].ideology,'Zapatismo'); // R94
 });
 
 test('R71: every new result has one route at the planned place',()=>{
@@ -61,7 +61,7 @@ test('R71: every new result has one route at the planned place',()=>{
   'Austromarxism':/q_stateMachinery=No > q_nationalCulture=Yes$/, // R86: q_deLeon removed
   'Anarcha-feminism':/q_nsClassStruggle=No > q_nsWomen=Yes$/,
   'Christian anarchism':/q_nsCommunalInsurrection=Christian love and nonresistance$/,
-  'Zapatismo':/q_nsConfederations=Govern autonomously without it$/};
+  'Zapatismo':/q_agrSoc=Yes > q_villageAutonomy=Yes$/ /* R94 */};
  assert.equal(Object.keys(want).length,22); // R86: four removed
  for(const n of removedR86) assert.equal(I[n],undefined,n);
  for(const [n,re] of Object.entries(want)) assert.match(paths.get(n),re,n);
@@ -105,7 +105,7 @@ test('R71: all 22 remaining new cards meet the card standard, with their own ban
 });
 
 test('R71: new answers have their own icons and the layout has no extended arrows',()=>{
- for(const k of ['q_nazbol:popular leader','q_nsCommunalInsurrection:christian love and nonresistance','q_nsConfederations:govern autonomously without it']) assert.ok(js.includes(`"${k}":`),k);
+ for(const k of ['q_nazbol:popular leader','q_nsCommunalInsurrection:christian love and nonresistance']) assert.ok(js.includes(`"${k}":`),k);
  const key=c=>c.type==='question'?'question:'+c.id:'result:'+c.ideology;
  for(const side of ['pro','anti']){
   const pos=new Map(layout[side].cells.map(c=>[c.key,c]));

@@ -1,0 +1,76 @@
+{
+  "round": "R94",
+  "edition": "U1.156",
+  "date": "2026-12-21",
+  "title": "The final-goal question, from primary texts",
+  "status": "draft; awaiting approval",
+  "request": "“Next would be R94, the classless, stateless and moneyless question.” Now do that. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
+  "changes": [
+    {
+      "id": "R94-1",
+      "node": "q_communism",
+      "change": "“Should post-capitalist society ultimately be classless, stateless, and moneyless?” replaced by “Should the state ultimately disappear?”, with a new explanation of what the state means here.",
+      "evidence": "The three parts pull apart. Money: Gaddafi, Green Book, part 2, wants a last stage in which “profit and money disappear”, but part 3 says “The national state is the only political form which is consistent with the natural social structure” and that a nation-state lasts. Guillaume, Ideas on Social Organization (1874/1876), lets each community pay in goods or currency and uses exchange vouchers, yet abolishes government. Class: socialists on both sides of the question reject class division (Albert wants an economy without class division but keeps a polity), so class does not separate them. The state does.",
+      "effect": "The new question asks only one of the three things the old one asked. A result that rightly answered Yes before still answers Yes."
+    },
+    {
+      "id": "R94-2",
+      "node": "Blanquism; q_foco, q_uprising, q_transition",
+      "change": "Blanquism moves from “Coup” on the No side to the Yes side, through the dictatorship question. q_foco reworded to “Should a small armed group start the revolution before the masses are organized?”; new q_uprising “Should power be won in one sudden uprising rather than a long guerrilla war?” Yes ⇒ Blanquism, No ⇒ Focoism. “Coup” removed from q_transition. One sentence added to the card.",
+      "evidence": "Blanqui, “Fragments philosophiques et politiques (1840s–70s)”, The Blanqui Archive, Kingston University: “L’anarchie régulière est l’avenir de l’humanité”; power rests only on the ignorance of the masses, and once that root is pulled up “le pouvoir tombe pour ne plus se relever”. Bensaïd and Löwy date the manuscript to November 1848. Engels, The Housing Question, part 3 (marxists.org): the Blanquist refugees in London adopted the dictatorship of the proletariat “as the transitional stage to the abolition of classes and with them of the state”. Small minority acting at the right moment: Engels, 26 June 1874 (already the card’s source).",
+      "contrary": "Engels in 1874 says Blanqui’s own dictatorship is that of the small minority that made the revolution, not of the proletariat. The later Blanquists’ programme is what supports Yes at q_dotp.",
+      "reading": "The Blanqui passage and the Engels passage were read as extracts returned by search from those two pages, not as whole pages."
+    },
+    {
+      "id": "R94-3",
+      "node": "Narodnism; q_peasantCommune, q_nsParty",
+      "change": "Narodnism moves to the Yes side, after q_nsParty=No. q_peasantCommune reworded to “Should the peasant village commune be the basis of socialism?” One sentence added to the card.",
+      "evidence": "Programme of Land and Liberty (May 1878), The Anarchist Library: “Our ultimate political and economic ideal is anarchy and collectivism.” It wants land in the hands of the rural working class, expects two-thirds of Russia to hold it on a communal basis, and calls for a violent revolution as soon as possible.",
+      "contrary": "The programme’s immediate demand lets each union of communities decide what functions to give a government, so statelessness is its ideal, not its near demand. Other populist groups, such as People’s Will, were not read."
+    },
+    {
+      "id": "R94-4",
+      "node": "Libertarian socialism; q_nsDistribution",
+      "change": "Libertarian socialism moves to the Yes side as a third answer, “As each community decides”, to “How should goods from collective production be distributed?”, which gains an explanation. One sentence added to the card.",
+      "evidence": "Rocker, Anarcho-Syndicalism (1938), chapter 1, libcom.org: anarchists advocate “the abolition of economic monopolies and of all political and social coercive institutions within society”; mutualism, collectivism and communism are economic assumptions about how to safeguard a free community, and several may operate side by side.",
+      "contrary": "Rocker himself also answers for Anarcho-syndicalism. The two results differ on whether unions should organize the future economy. Anarchism Without Adjectives also leaves economic forms open, but makes uniting the anarchist schools its founding principle."
+    },
+    {
+      "id": "R94-5",
+      "node": "Zapatismo; q_nsConfederations, q_villageAutonomy",
+      "change": "Zapatismo moves to the No side beside Agrarian socialism: “Should villages govern themselves outside the state’s institutions?” Yes ⇒ Zapatismo, No ⇒ Agrarian socialism. q_nsConfederations keeps two answers.",
+      "evidence": "EZLN, Sixth Declaration of the Lacandon Jungle (2005), The Anarchist Library: the peoples decide “among themselves, who governs and how”; the campaign is not electoral and seeks no public office; but it calls for “A new Constitution which recognizes the rights and liberties of the people”. No passage calls for the state to end. Ackerman (2024, abstract), on the first six Declarations: the EZLN contests the Mexican nation-state, “not to abandon it or even overcome it”.",
+      "contrary": "Texts after 2005 were not read and could point the other way. This is the least certain move in the round."
+    },
+    {
+      "id": "R94-6",
+      "node": "Participism, Third international theory; q_participation, q_natSocLib, q_economicBodies",
+      "change": "Both stay on the No side. Two questions removed (q_participation, q_natSocLib) and one added: “Which bodies should decide how the economy is run?” Councils of workers and consumers ⇒ Participism; Congresses of the whole people ⇒ Third international theory.",
+      "evidence": "Albert, “Engaging the State Today and Tomorrow” (ZNetwork): the aim is not “eliminating polity per se” but “creating a new polity, partly by altering what is”, with courts, police and public agencies. Gaddafi, Green Book, part 1: People’s Committees run all public institutions and answer to the Basic Popular Conferences; part 2: control over ownership by all the people is “practised through the Popular Conferences and People’s Committees”; part 3 on the national state, as above.",
+      "contrary": "Shalom’s interview on participatory politics treats only one reading of “abolishing the state” as mistaken, so some supporters may answer Yes."
+    }
+  ],
+  "corrections": [
+    "R88 kept Blanquism under No because the 1869 essay did not establish a stateless goal. The 1840s–70s fragments do, so that finding is reversed.",
+    "R93 expected Participism to move to Yes and called the Third International Theory misplaced. Their texts on the state put both under No; only the “moneyless” part of the old question was at fault."
+  ],
+  "deferred": [
+    {
+      "node": "Zapatismo",
+      "reason": "EZLN texts after 2005 on the state are unread."
+    },
+    {
+      "node": "Agrarian socialism",
+      "reason": "The Plan of Ayala was not re-read this round; the No answer to q_villageAutonomy rests on the plan’s demand for restitution and names no village self-government in the passage already on the card."
+    },
+    {
+      "node": "Focoism",
+      "reason": "Guevara’s preference for the countryside is in the same three lessons the card cites, but was not re-read this round."
+    },
+    {
+      "node": "Acid Communism, Eurocommunism, Juche",
+      "reason": "Their texts on whether the state finally disappears were not read. The old question asked the same of them, so nothing changes here."
+    }
+  ],
+  "unchanged": "Results 218 (one route each). Questions 202 (q_participation and q_natSocLib removed; q_uprising, q_villageAutonomy and q_economicBodies added)."
+}

@@ -8,12 +8,12 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R86: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.155');
-  assert.deepEqual(data.counts, {ideologies:218,questions:201,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
-  assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,201);
+  assert.equal(data.version, 'U1.156');
+  assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,202);
 });
 test('R86: De Leonism rejects a transitional dictatorship and contests elections', () => {
-  assert.match(paths.get('De Leonism'), /q_dotp=No > q_nsClassStruggle=Yes > q_nsCulture=No > q_nsLeadership=Yes > q_nsParty=No > q_partyBallot=Yes$/);
+  assert.match(paths.get('De Leonism'), /q_dotp=No > q_nsClassStruggle=Yes > q_nsCulture=No > q_nsLeadership=Yes > q_nsParty=No > q_peasantCommune=No > q_partyBallot=Yes$/ /* R94 */);
   assert.equal(g.q_partyBallot.question, g.q_reform.question);
   assert.equal(g.q_partyBallot.explanation, g.q_reform.explanation);
   assert.equal(g.q_deLeon, undefined);
@@ -44,7 +44,7 @@ test('R86: Green politics, Liberal feminism, Eco-socialism and Socialist feminis
     for (const p of [`assets/editorial/flags/${s}.svg`, `assets/thumbs/${s}.webp`, `assets/display/${s}.webp`]) assert.ok(!fs.existsSync(new URL('../' + p, import.meta.url)), p);
   }
   for (const q of ['q_ecoLimits', 'q_womenPrimary', 'q_ecoLimitsLeft', 'q_womenPrimaryLeft']) assert.equal(g[q], undefined, q);
-  assert.match(paths.get('Blanquism'), /q_weed=No > q_transition=Coup$/);
+  assert.match(paths.get('Blanquism'), /q_foco=Yes > q_uprising=Yes$/ /* R94 */);
   assert.equal(g.q_nsWomen.question, 'Should ending women’s subordination be the primary aim of politics?');
 });
 test('R86: layout adjacency and crossings', () => {

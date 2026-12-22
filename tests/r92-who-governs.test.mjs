@@ -6,8 +6,8 @@ const g = data.graph;
 const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R92: edition and counts', () => {
-  assert.equal(data.version, 'U1.155');
-  assert.deepEqual(data.counts, {ideologies:218,questions:201,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.equal(data.version, 'U1.156');
+  assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(paths.size, 218); assert.equal(g.q_palingenesis, undefined);
 });
 test('R92: military rule, emergency powers and conditioning', () => {
