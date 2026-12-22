@@ -7,7 +7,7 @@ const g = data.graph, I = data.ideologies;
 const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R89: edition and counts', () => {
-  assert.equal(data.version, 'U1.158');
+  assert.equal(data.version, 'U1.159');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
   for (const q of ['q_natSynd','q_fumivFascfu','q_spiritualNation','q_experts']) assert.equal(g[q], undefined, q);
@@ -22,7 +22,7 @@ test('R89: Fiumanism moves to the pro-property tree', () => {
 test('R89: reworded anti-property questions', () => {
   assert.equal(g.q_weed.question, 'Can socialism be reached without political struggle?');
   assert.equal(g.q_producerCorporations.question, 'Should political representation be organized by occupation?');
-  assert.match(paths.get('Fabianism'), /q_weed=No > q_transition=Election/);
+  assert.match(paths.get('Fabianism'), /q_weed=No > q_soleEmployer=No > q_transition=Election/ /* R97 */);
   assert.match(paths.get('Saint-Simonianism'), /q_weed=Yes > q_utopianSchool=Skill > q_newReligion=Yes$/);
   assert.match(paths.get('Technocracy'), /q_utopianSchool=Skill > q_newReligion=No$/);
   assert.match(g.q_peasantCommune.question, /peasant village commune be the basis/ /* R94 */);

@@ -8,14 +8,14 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R87: edition and counts', () => {
-  assert.equal(data.version, 'U1.158');
+  assert.equal(data.version, 'U1.159');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
 });
 test('R87: Nazi maoism is in the anti-property tree', () => {
-  assert.match(paths.get('Nazi maoism'), /^q_privateProperty=No > .*q_authSoc=Yes > q_dugin=No > q_naziLarp=Yes$/);
+  assert.match(paths.get('Nazi maoism'), /^q_privateProperty=No > .*q_natSocAuth=Yes > q_congresses=No > q_naziLarp=Yes$/ /* R97 */);
   assert.equal(I['Nazi maoism'].branch, 'Anti-private property');
-  assert.match(paths.get('Niekischism'), /q_naziLarp=No > q_natSocAuth=Yes/);
+  assert.match(paths.get('Niekischism'), /q_natSocAuth=Yes > q_congresses=No > q_naziLarp=No/);
   assert.match(paths.get('Legionarism'), /q_fashClergy=No > q_legionaryRenewal=Yes$/); // R91
   assert.match(paths.get('Siegism'), /q_racism=Yes > q_siegeAcceleration=Yes$/); // R91
   assert.ok(layout.anti.cells.some(c => c.key === 'result:Nazi maoism'));

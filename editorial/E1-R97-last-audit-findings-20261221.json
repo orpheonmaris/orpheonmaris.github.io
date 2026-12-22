@@ -1,0 +1,78 @@
+{
+  "round": "R97",
+  "edition": "U1.159",
+  "date": "2026-12-21",
+  "title": "Last open findings of the second audit",
+  "status": "draft; awaiting approval",
+  "request": "“Next would be R97, the last open findings from the second audit.” Do this now. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
+  "changes": [
+    {
+      "id": "R97-1",
+      "node": "State socialism, Ingsoc, Benefactorism; q_soleEmployer, q_authSoc",
+      "change": "New question before the one on election or revolution: “Should the state be the only employer?” Yes → q_benefactor (Ingsoc, Benefactorism, State socialism). State socialism no longer requires “Revolution”. q_authSoc (“Should revolutionary socialism be built through centralized state authority?”) removed. The card now quotes Bellamy and describes his peaceful change.",
+      "evidence": "Bellamy, Looking Backward (1888), chapter 5: “there was absolutely no violence. The change had been long foreseen”; “Public opinion had become fully ripe for it”. Chapter 6: “When the nation became the sole employer, all the citizens, by virtue of their citizenship, became employees”. Chapter 5 was read in extracts of the Washington University in St. Louis copy, chapter 6 on marxists.org. The page extract has “the sole employer”; the reading tool’s own quotation added “of labor”, so the card follows the extract.",
+      "contrary": "A national-revolutionary who wants the state to run everything would now reach State socialism before the national questions."
+    },
+    {
+      "id": "R97-2",
+      "node": "Third international theory, Nazi maoism, Zapatismo, Agrarian socialism, Participism; q_dugin, q_natSocAuth, q_congresses, q_agrSoc, q_economicBodies",
+      "change": "The revolutionary branch now asks about civilizational blocs, then “Should national interests come before all other commitments?”. Yes → “Should congresses of the whole people replace parties and parliaments?” (Yes ⇒ Third international theory; No → q_naziLarp and the national-revolutionary results). No → “What should socialist production be built around?”: Villages and the land → q_villageAutonomy; Councils of workers and consumers ⇒ Participism. q_economicBodies removed.",
+      "evidence": "Gaddafi, Green Book, parts 1 and 3 (read in R94): Popular Conferences and People’s Committees in place of parties and parliaments; the national state as the only political form consistent with the natural social structure."
+    },
+    {
+      "id": "R97-3",
+      "node": "q_markets",
+      "change": "Gains an explanation: lasting means for good, so a temporary use of markets counts as No.",
+      "evidence": "Titoism and Bukharinism, which use markets on the way to a goal without them, sit under No; the wording left that to be guessed."
+    },
+    {
+      "id": "R97-4",
+      "node": "Communization (Chuang)",
+      "change": "Placement and question confirmed. One sentence added to the card on its history of the Mao era.",
+      "evidence": "Chuang, “Red Dust”, “Overview: Faultlines”, chuangcn.org: the developmental regime “was not able to cohere as a true mode of production”, and had “stalled the transition to capitalism”. China FAQ (2022), as reposted by Anti*Capitalist Resistance: “communism requires the end of nation-states”."
+    },
+    {
+      "id": "R97-5",
+      "node": "Italian Left-Communism (Programma and Battaglia)",
+      "change": "The No answer to national liberation “today” is confirmed for both. One sentence added to each card.",
+      "evidence": "The Communist Party no. 55 (2023), international-communist-party.org: “National liberation struggles … no longer have any progressive social conte[nt]” (extract). Internationalist Communist Tendency, leftcom.org, printing the 1952 theses of the Damen tendency: “Rosa Luxemburg and not Lenin was right on the national question.” The same tendency’s For Communism (2013): it “has never supported so-called ‘national liberation struggles’”. This confirms the user’s remark in R88 about present-day parties descended from Programma.",
+      "contrary": "The group around Le Prolétaire still treats the Palestinian struggle by the older position (International Communist Current, a critic)."
+    },
+    {
+      "id": "R97-6",
+      "node": "Schmittianism",
+      "change": "Placement confirmed. One sentence added to the card.",
+      "evidence": "Schmitt, Political Theology, chapter 1, trans. Schwab (University of Chicago Press), read on the page: he decides whether there is an extreme emergency “as well as what must be done to eliminate it” (p. 7); he “stands outside the normally valid legal system” and “nevertheless belongs to it” (p. 7).",
+      "contrary": "Schmitt lists God, the emperor, the prince and the people as claimed holders of sovereignty (p. 10), so one leader is the usual reading, not a definition."
+    }
+  ],
+  "checkedAndKept": [
+    {
+      "node": "Juche",
+      "reason": "Kim Il Sung, speech of 25 May 1967: the dictatorship of the proletariat must continue “until the higher phase of communism is attained”, and the state cannot disappear while capitalism remains in the world. The state is meant to go in the end, so Yes fits, and so does Yes to q_classStruggleSocialism."
+    },
+    {
+      "node": "Acid Communism",
+      "reason": "Underdetermined. The unfinished introduction does not discuss ending the state. Fisher’s Capitalist Realism (as quoted on Goodreads) says a new left should “subordinate the state to the general will”, which points toward No, but it states a present aim, not the final one."
+    },
+    {
+      "node": "Eurocommunism",
+      "reason": "Not settled. Carrillo’s Eurocomunismo y Estado (1977) could not be opened. Spanish Wikipedia says he abandoned the withering away of the state, but the sentence it quotes is about democratic strategy, not the final goal. Kept in the communist-party branch, as the user chose in R88."
+    }
+  ],
+  "deferred": [
+    {
+      "node": "Eurocommunism",
+      "reason": "Carrillo’s book, or a PCI text on the final goal."
+    },
+    {
+      "node": "Strasserism",
+      "reason": "Otto Strasser’s Fourteen Theses."
+    },
+    {
+      "node": "Blanquism",
+      "reason": "Blanqui’s page at the Kingston archive."
+    }
+  ],
+  "unchanged": "Results 217 (one route each). Questions 202 (q_authSoc and q_economicBodies removed; q_soleEmployer and q_congresses added)."
+}

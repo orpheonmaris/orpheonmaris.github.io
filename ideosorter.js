@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const assetVersion = "U1.158";
+  const assetVersion = "U1.159";
   const byId = (id) => document.getElementById(id);
   const viewNames = ["home", "quiz", "result", "results", "tree", "about"];
   const ambientProperties = ["--ambient-a", "--ambient-b", "--ambient-c", "--ambient-d", "--ambient-e", "--ambient-f"];
@@ -71,10 +71,10 @@
     "q_nsDistribution:according to work contributed": "/assets/quark/buttons/labor.svg",
     "q_nsDistribution:according to need": "/assets/icons/solid/hand-holding-heart.svg",
     "q_nsDistribution:as each community decides": "/assets/icons/solid/code-fork.svg",
+    "q_agrSoc:villages and the land": "/assets/quark/buttons/land ownership.svg",
+    "q_agrSoc:councils of workers and consumers": "/assets/quark/buttons/cooperation.svg",
     "q_uprising:sudden uprising": "/assets/quark/buttons/insurrection.svg",
     "q_uprising:long guerrilla war": "/assets/quark/buttons/guerrilla.svg",
-    "q_economicBodies:councils of workers and consumers": "/assets/quark/buttons/cooperation.svg",
-    "q_economicBodies:congresses of the whole people": "/assets/quark/buttons/direct democracy.svg",
     "q_nsConfederations:negotiate autonomous coexistence": "/assets/icons/solid/handshake.svg",
     "q_nsConfederations:build rival power to replace it": "/assets/icons/solid/hand-fist.svg",
     "q_nsCommunalRevolt:deepening ties between rebellious ways of life": "/assets/icons/solid/people-arrows.svg",

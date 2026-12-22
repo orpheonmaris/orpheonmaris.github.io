@@ -13,7 +13,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.158');
+ assert.equal(data.version,'U1.159');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[217,217,202,111,40]);
  assert.equal(Object.keys(I).length,217);assert.equal(paths.size,217);assert.equal(Object.keys(g).length,202);
  assert.match(html,/217 ideologies\. 202 questions\./);assert.ok(!/\b198\b/.test(html));
@@ -34,7 +34,7 @@ test('A3/B3: Narodnism is the village-commune branch of agrarian socialism, not 
  assert.equal(g.q_peasantCommune.question,'Should the peasant village commune be the basis of socialism?' /* R94 */);
  assert.ok(g.q_peasantCommune.explanation&&/obshchina/.test(g.q_peasantCommune.explanation));
  assert.match(paths.get('Narodnism'),/q_communism=Yes > .*q_nsParty=No > q_peasantCommune=Yes$/ /* R94 */); // R84: q_villagisation moved to the elected branch (Ujamaa)
- assert.match(paths.get('Agrarian socialism'),/q_agrSoc=Yes > q_villageAutonomy=No$/ /* R94 */);
+ assert.match(paths.get('Agrarian socialism'),/q_agrSoc=Villages and the land > q_villageAutonomy=No$/ /* R94 */);
  assert.match(paths.get('Blanquism'),/q_foco=Yes > q_uprising=Sudden uprising$/ /* R94 */);
 });
 

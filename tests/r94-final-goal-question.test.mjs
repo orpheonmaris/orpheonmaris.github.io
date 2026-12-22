@@ -8,7 +8,7 @@ const g = data.graph, I = data.ideologies;
 const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R94: edition and counts', () => {
-  assert.equal(data.version, 'U1.158');
+  assert.equal(data.version, 'U1.159');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
   for (const q of ['q_participation','q_natSocLib']) assert.equal(g[q], undefined, q);
@@ -26,13 +26,13 @@ test('R94: stateless goals under Yes', () => {
 test('R94: currents that keep a state under No', () => {
   assert.match(paths.get('Zapatismo'), /q_communism=No > .*q_villageAutonomy=Yes$/);
   assert.match(paths.get('Agrarian socialism'), /q_communism=No > .*q_villageAutonomy=No$/);
-  assert.match(paths.get('Participism'), /q_communism=No > .*q_economicBodies=Councils of workers and consumers$/);
-  assert.match(paths.get('Third international theory'), /q_communism=No > .*q_economicBodies=Congresses of the whole people$/);
+  assert.match(paths.get('Participism'), /q_communism=No > .*q_agrSoc=Councils of workers and consumers$/ /* R97 */);
+  assert.match(paths.get('Third international theory'), /q_communism=No > .*q_congresses=Yes$/ /* R97 */);
 });
 test('R94: new answers have icons, explanations are short, cards carry the evidence', () => {
-  for (const k of ['q_uprising:sudden uprising','q_uprising:long guerrilla war','q_nsDistribution:as each community decides','q_economicBodies:councils of workers and consumers','q_economicBodies:congresses of the whole people']) assert.ok(js.includes(`"${k}":`), k);
+  for (const k of ['q_uprising:sudden uprising','q_uprising:long guerrilla war','q_nsDistribution:as each community decides','q_agrSoc:councils of workers and consumers']) assert.ok(js.includes(`"${k}":`), k);
   assert.ok(!js.includes('q_nsConfederations:govern autonomously'));
-  for (const q of ['q_communism','q_foco','q_uprising','q_peasantCommune','q_nsDistribution','q_villageAutonomy','q_economicBodies']) assert.ok(g[q].explanation.length <= 260, q);
+  for (const q of ['q_communism','q_foco','q_uprising','q_peasantCommune','q_nsDistribution','q_villageAutonomy','q_congresses']) assert.ok(g[q].explanation.length <= 260, q);
   assert.match(I['Blanquism'].description, /regular anarchy/);
   assert.match(I['Narodnism'].description, /anarchy and collectivism/);
   assert.match(I['Libertarian socialism'].description, /left open/);

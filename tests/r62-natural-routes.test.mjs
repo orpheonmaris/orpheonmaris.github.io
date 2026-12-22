@@ -15,7 +15,7 @@ walk(data.start);
 const route=(name)=>paths.get(name).map(([q,a])=>`${q}=${a}`).join(' > ');
 
 test('R62 edition and counts',()=>{
- assert.equal(data.version,'U1.158');
+ assert.equal(data.version,'U1.159');
  assert.equal(data.counts.questions,202);
  assert.equal(Object.keys(g).length,202);
  assert.equal(paths.size,217);
@@ -39,10 +39,10 @@ test('national-revolutionary currents that keep market exchange sit on the marke
 });
 
 test('Third International Theory leaves the centralized-state branch',()=>{
- assert.match(route('Third international theory'),/q_markets=No > .*q_authSoc=No > .*q_economicBodies=Congresses of the whole people$/ /* R94 */);
+ assert.match(route('Third international theory'),/q_markets=No > .*q_natSocAuth=Yes > q_congresses=Yes$/ /* R97 */);
  assert.match(route('Libertarian socialism'),/q_communism=Yes > .*q_nsDistribution=As each community decides$/ /* R94 */);
  assert.equal(g.q_classStruggleTool,undefined);
- assert.match(route('National Bolshevism (Paetel)'),/q_natSocAuth=Yes > q_nationalCouncils=Yes$/);
+ assert.match(route('National Bolshevism (Paetel)'),/q_natSocAuth=Yes > .*q_nationalCouncils=Yes$/);
 });
 
 test('no new question wording: the two new nodes repeat the site’s own question',()=>{
