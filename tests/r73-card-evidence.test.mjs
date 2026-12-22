@@ -9,7 +9,7 @@ const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) &
 
 test('R73: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, { ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55 });
+  assert.deepEqual(data.counts, { ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54 });
 });
 test('R73: every card in the family meets C4', () => {
   const fam = Object.entries(I).filter(([, v]) => v.family === FAMILY);

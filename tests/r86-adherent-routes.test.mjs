@@ -9,8 +9,8 @@ const paths = new Map();
 
 test('R86: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
-  assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,202);
+  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(paths.size, 217); assert.equal(Object.keys(g).length,201);
 });
 test('R86: De Leonism rejects a transitional dictatorship and contests elections', () => {
   assert.match(paths.get('De Leonism'), /q_dotp=No > q_nsClassStruggle=Yes > q_nsCulture=No > q_nsLeadership=Yes > q_nsParty=No > q_peasantCommune=No > q_partyBallot=Yes$/ /* R94 */);

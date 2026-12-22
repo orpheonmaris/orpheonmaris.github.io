@@ -9,8 +9,8 @@ const paths = new Map();
 
 test('R87: edition and counts', () => {
   assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
-  assert.equal(paths.size, 218);
+  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(paths.size, 217);
 });
 test('R87: Nazi maoism is in the anti-property tree', () => {
   assert.match(paths.get('Nazi maoism'), /^q_privateProperty=No > .*q_authSoc=Yes > q_dugin=No > q_naziLarp=Yes$/);

@@ -13,8 +13,8 @@ const paths=new Map();
 
 test('R64 edition and counts',()=>{
  assert.equal(data.version,'U1.157');
- assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared],[218,218,202,111]);
- assert.equal(paths.size,218);
+ assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared],[217,217,201,111]);
+ assert.equal(paths.size,217);
 });
 
 test('Nilssonianism stays (removal withdrawn after the user identified its source book)',()=>{
@@ -60,7 +60,7 @@ test('replaced quotations are sourced and the old attributions are gone',()=>{
 
 test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
  const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));
- assert.equal(new Set(cells).size,419);
+ assert.equal(new Set(cells).size,417);
  assert.ok(cells.includes('result:Nilssonianism')&&cells.includes('question:q_separation'));
  assert.equal(layout.pro.crossings,3); // R71 relayout; R82: +1
 });

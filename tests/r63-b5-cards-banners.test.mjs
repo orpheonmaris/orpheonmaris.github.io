@@ -13,9 +13,9 @@ const paths=new Map();
 
 test('R63 edition and counts (updated for R64)',()=>{
  assert.equal(data.version,'U1.157');
- assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[218,218,202]);
- assert.equal(Object.keys(I).length,218);assert.equal(paths.size,218);assert.equal(Object.keys(g).length,202);
- const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));assert.equal(new Set(cells).size,419);
+ assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[217,217,201]);
+ assert.equal(Object.keys(I).length,217);assert.equal(paths.size,217);assert.equal(Object.keys(g).length,201);
+ const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));assert.equal(new Set(cells).size,417);
 });
 
 test('B5: joke results and their single-answer questions are gone',()=>{
@@ -46,5 +46,5 @@ test('replacement banners exist and are referenced with a new cache key',()=>{
 test('D5: byline in footer and author metadata',()=>{
  assert.match(html,/<meta name="author" content="Orphéon Maris">/);
  assert.match(html,/Ideology Sorter · by Orphéon Maris · GPL-3\.0 · 2026/);
- assert.match(html,/218 ideologies\. 202 questions\./);
+ assert.match(html,/217 ideologies\. 201 questions\./);
 });

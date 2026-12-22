@@ -8,10 +8,10 @@ const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) &
 
 test('R77: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
 });
-test('R77: every one of the 218 cards meets C4', () => {
-  assert.equal(Object.keys(I).length, 218);
+test('R77: every one of the 217 cards meets C4', () => {
+  assert.equal(Object.keys(I).length, 217);
   for (const [n, v] of Object.entries(I)) {
     assert.ok(v.quote && v.author && v.description, n);
     assert.ok(src(v.quoteSource), n + ' quoteSource');

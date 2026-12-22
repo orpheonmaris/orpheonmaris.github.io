@@ -12,7 +12,7 @@ test('R70: Social Credit and its question are gone, with their artwork',()=>{
  assert.equal(I['Social Credit'],undefined);assert.equal(g.q_creditDividend,undefined);
  const s=JSON.stringify(data);assert.ok(!s.includes('Social Credit')&&!s.includes('q_creditDividend')&&!s.includes('social-credit'));
  for(const p of ['assets/thumbs/social-credit.webp','assets/display/social-credit.webp','assets/expanded/flags/social-credit.svg']) assert.ok(!existsSync(resolve(root,p)),p);
- assert.deepEqual(g.q_revolution.choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),[['Yes','q_laicism'],['No','q_futarchy']] /* R95 */);
+ assert.deepEqual(g.q_revolution.choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),[['Yes','q_laicism'],['No','q_lvt']]);
  assert.ok(!/\b197\b|\b182\b/.test(html));
 });
 

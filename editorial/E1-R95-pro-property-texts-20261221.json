@@ -22,8 +22,8 @@
     {
       "id": "R95-3",
       "node": "Futarchy; q_futarchy, q_zeBugz",
-      "change": "The prediction-market question moves up, before land rent, investment and welfare. q_zeBugz=No ⇒ Neoliberalism. One sentence added to the card.",
-      "evidence": "Hanson, “Futarchy: Vote Values, But Bet Beliefs”, mason.gmu.edu: it “is intended to be ideologically neutral” and could end anywhere from “an extreme socialism to an extreme minarchy”. The old route made its supporters answer eight policy questions first."
+      "change": "Removed at the user’s instruction (2026-12-21, “Get rid of futarchy”): the result card, its question and its artwork. “Should companies serve workers, customers, and communities as well as shareholders?” now ends the branch: No ⇒ Neoliberalism. The first version of this draft (172ed0f) had moved it earlier in the branch instead.",
+      "evidence": "Hanson, “Futarchy: Vote Values, But Bet Beliefs”, mason.gmu.edu: it “is intended to be ideologically neutral” and could end anywhere from “an extreme socialism to an extreme minarchy”."
     },
     {
       "id": "R95-4",
@@ -93,5 +93,5 @@
       "reason": "Not reached this round."
     }
   ],
-  "unchanged": "Results 218 (one route each). Questions 202 (q_nationalEconomicPlan and q_rulesDiscretion removed; q_developmentPlan and q_competitionOrder added)."
+  "unchanged": "Results 217 (218 less Futarchy; one route each). Questions 201 (q_nationalEconomicPlan, q_rulesDiscretion and q_futarchy removed; q_developmentPlan and q_competitionOrder added)."
 }

@@ -8,7 +8,7 @@ const U = v => JSON.stringify([v.quoteSource, v.descriptionSource]).includes('UN
 
 test('R81: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
+  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
 });
 test('R81: no UNVERIFIED note remains anywhere on the site', () => {
   for (const [n, v] of Object.entries(I)) assert.ok(!U(v), n);

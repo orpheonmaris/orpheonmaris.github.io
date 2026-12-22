@@ -9,8 +9,8 @@ const paths = new Map();
 
 test('R85: edition and unchanged counts', () => {
   assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
-  assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,202);
+  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(paths.size, 217); assert.equal(Object.keys(g).length,201);
 });
 test('R85: the conservative welfare question asks about broad social protection', () => {
   assert.equal(g.q_safetyNet.question, 'Should the state provide broad social protection beyond a minimal safety net?');

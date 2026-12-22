@@ -17,9 +17,9 @@ const paths=new Map();
 test('R71: edition and counts',()=>{
  assert.equal(data.version,'U1.157');
  assert.match(js,/assetVersion\s*=\s*"U1\.157"/);
- assert.deepEqual(data.counts,{ideologies:218,questions:202,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
- assert.match(html,/218 ideologies\. 202 questions\./);
- assert.equal(paths.size,218);
+ assert.deepEqual(data.counts,{ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+ assert.match(html,/217 ideologies\. 201 questions\./);
+ assert.equal(paths.size,217);
 });
 
 test('R71: the 23 new questions match the approved wording and branching',()=>{

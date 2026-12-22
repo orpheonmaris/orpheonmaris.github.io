@@ -16,9 +16,9 @@ const route=(name)=>paths.get(name).map(([q,a])=>`${q}=${a}`).join(' > ');
 
 test('R62 edition and counts',()=>{
  assert.equal(data.version,'U1.157');
- assert.equal(data.counts.questions,202);
- assert.equal(Object.keys(g).length,202);
- assert.equal(paths.size,218);
+ assert.equal(data.counts.questions,201);
+ assert.equal(Object.keys(g).length,201);
+ assert.equal(paths.size,217);
 });
 
 test('JONS result carries its correct name and no wrong alias',()=>{
@@ -62,7 +62,7 @@ test('Spartacism moves to the council side; parliament question separates it fro
 test('Stakeholder capitalism leaves the strongman branch for the elected market-liberal chain',()=>{
  assert.match(route('Stakeholder capitalism'),/q_stateFunctions=Elected representatives > .*q_mobility=No > q_zeBugz=Yes$/);
  assert.match(route('Third way'),/q_mobility=Yes$/);
- assert.match(route('Neoliberalism'),/q_mobility=No > q_zeBugz=No$/); // R95: Futarchy moved up; R69: q_hegemony removed
+ assert.match(route('Neoliberalism'),/q_mobility=No > q_zeBugz=No$/); // R95: Futarchy removed; R69: q_hegemony removed
  assert.match(route('Autocratic capitalism'),/q_authWelf=No > q_klepto=No$/); // R64: q_soe moved to the elected branch
 });
 
@@ -70,7 +70,7 @@ test('both diagrams hold one cell per node with adjacent edges',()=>{
  const key=c=>c.type==='question'?`question:${c.id}`:`result:${c.ideology}`;
  const cells=new Map();
  for(const side of ['pro','anti'])for(const c of layout[side].cells)cells.set(c.key,[side,c.column,c.row]);
- assert.equal(cells.size,419);
+ assert.equal(cells.size,417);
  assert.ok(!cells.has('question:q_classStruggleTool'));
  for(const [q,n] of Object.entries(g))for(const c of n.choices){
   const a=cells.get(`question:${q}`),b=cells.get(key(c));
