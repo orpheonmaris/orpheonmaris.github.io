@@ -1,0 +1,84 @@
+{
+  "round": "R93",
+  "edition": "U1.155",
+  "date": "2026-12-21",
+  "title": "Remaining audit findings, from primary texts",
+  "status": "draft, awaiting the user's review on the private test site; not published",
+  "request": "“The next round would be R93.” Now do that. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
+  "changes": [
+    {
+      "id": "IA-A19",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_massparty, q_stateMachinery; Classical Marxism, Orthodox Marxism, Austromarxism",
+      "change": "“Should proletarian rule follow a fixed organizational model of mass parties?” replaced by “Should workers replace the existing state machinery instead of taking it over?” Yes ⇒ Classical Marxism; No → q_nationalCulture (Austromarxism, Orthodox Marxism). R91 called this split underdetermined; that was wrong, because the texts disagree on the state, not on whether a form is fixed in advance.",
+      "evidence": "Marx, The Civil War in France (1871), third address, marxists.org: “the working class cannot simply lay hold of the ready-made state machinery, and wield it for its own purposes”; the Commune’s first decree suppressed the standing army. Engels to Bernstein, 1 January 1884, marxists.org: the victorious proletariat “must first refashion the old bureaucratic, administratively centralised state power” before using it. Kautsky, “Die neue Taktik” (Die Neue Zeit, 1912), part IV, marxists.org: “Eroberung der Staatsgewalt durch Gewinnung der Mehrheit im Parlament und Erhebung des Parlaments zum Herrn der Regierung. Nicht aber Zerstörung der Staatsgewalt”; none of today’s ministries would be removed. Linz Programme (SDAPÖ, 1926), section III, marxists.org: “den Staatsapparat den Bedürfnissen der Arbeiterklasse anzupassen und ihn als Machtmittel zu benützen”.",
+      "contrary": "Engels’s “refashion” is milder than breaking up, and in 1891 he named the democratic republic as the form of the dictatorship of the proletariat (not re-read this round)."
+    },
+    {
+      "id": "IA-P35",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_corpoFocus, q_workerOwnership; Yellow socialism, State corporatism",
+      "change": "Yellow socialism moves from the one-leader branch to the elected branch: … q_investment = Private firms and markets → q_needs = No → new question “Should making workers co-owners of their firms be the main aim of economic policy?” Yes ⇒ Yellow socialism; No → q_regulation. q_corpoFocus, which only separated Yellow socialism from State corporatism, is removed; “Organized occupational interests” now leads straight to State corporatism.",
+      "evidence": "Pierre Biétry, Le Socialisme et les Jaunes (Plon, 1906), archive.org full text: the Yellows direct “tous leurs efforts vers la conquête par l’ouvrier de la propriété individuelle” (p. 323); the congress resolves to work for “l’accession des travailleurs à la propriété” (p. 267) and for using profit shares to buy “parts ou actions” (p. 297); they rely “non sur les Pouvoirs publics, mais sur leur activité personnelle” (p. 323); assistance should be organized “surtout … en dehors de l’Etat” (p. 324); workers should unite “pour perfectionner la République” (p. 323). Page numbers from OCR text. Nothing found in the parts read calls for a dictator.",
+      "contrary": "The congress also asked for a State subsidy to voluntary pensions (pp. 288–289) and for profit-sharing to be imposed on new public concessions (p. 299), so the programme is not purely anti-state."
+    },
+    {
+      "id": "IA-P32",
+      "severity": "S2",
+      "criterion": "A4",
+      "node": "q_traditionalMorality, q_publicMorality; Social conservatism, Liberal conservatism",
+      "change": "New question straight after the Islamic-law question: “Should the law punish immoral conduct even when it harms no one directly?” Yes ⇒ Social conservatism; No → q_safetyNet. q_traditionalMorality is removed and q_hierarchy = No now leads to Liberal conservatism. Before, a social conservative had to reject broad social protection and inherited hierarchy first, positions the card’s source does not take.",
+      "evidence": "Patrick Devlin, “The Enforcement of Morals” (1959): society “has the right to legislate against immorality as such” (p. 139); “it is not possible to set theoretical limits to the power of the State to legislate against immorality” (p. 140); “The suppression of vice is as much the law’s business as the suppression of subversive activities” (p. 140). The lecture does not discuss welfare. On the other side: Aquinas, Summa theologiae I–II, q. 96, a. 2 (New Advent): “human laws do not forbid all vices”, chiefly those that injure others; the Thatcher quotation on the Liberal conservatism card.",
+      "contrary": "Not checked in primary texts: how Burke, Disraeli or Muslim democrats would answer the new question."
+    },
+    {
+      "id": "IA-P33",
+      "severity": "S3",
+      "criterion": "A1",
+      "node": "q_identityLevel; Paleoconservatism",
+      "change": "Route kept; explanation added: National means the central government has the final say; Regional means states, regions and local communities keep powers it cannot override.",
+      "evidence": "Chronicles essay on the meaning of paleoconservatism (chroniclesmagazine.org/?p=37652; author not named on the page): “the rights of states and local communities to regulate their own economic affairs”. Samuel Francis, “The Paleo Persuasion” (The American Conservative, 16 December 2002): paleos “mainly reject the whole concept of the ‘leviathan state’”; “Empires and the tenth amendment aren’t friends”."
+    },
+    {
+      "id": "IA-P23",
+      "severity": "S3",
+      "criterion": "A4",
+      "node": "Paleolibertarianism card",
+      "change": "Route kept; the description now says the 1990 manifesto does not settle whether any state should remain, and where a stateless paleolibertarian lands.",
+      "evidence": "Rockwell, “The Case for Paleo-Libertarianism” (Liberty, January 1990), principle I: “The leviathan State as the institutional source of evil throughout history”; the essay never says whether some state is legitimate. Rothbard, “Why Paleo?” (May 1990) does not say either."
+    },
+    {
+      "id": "IA-P25",
+      "severity": "S3",
+      "criterion": "C4",
+      "node": "Reactionary Esotericism card",
+      "change": "Route kept; the quotation is now sourced to the book itself instead of a publisher’s excerpt.",
+      "evidence": "Evola, Revolt Against the Modern World (Inner Traditions, 1995), Foreword, p. xxx. The translator’s preface (p. xxiii) says Evola differed from Guénon on the rank of priesthood and regality, which fits the “Warriors” answer for Evola. Evola, Men Among the Ruins, ch. 3, p. 124, on establishing “the true State” supports “Rebuilding political authority” for Superfascism. Ride the Tiger, ch. “States and Parties: Apoliteia”, could not be opened; only extracts quoted on another site were seen."
+    },
+    {
+      "id": "R93-L",
+      "severity": "S3",
+      "criterion": "layout",
+      "node": "Pro-property tree layout",
+      "change": "The basic-needs subtree and the conservative block were re-placed. Every edge adjacent; crossings unchanged (pro 3, anti 1)."
+    }
+  ],
+  "corrections": [
+    "R92 said Biétry’s book was not digitized in a reachable source. It was: the Yellow socialism card already linked the archive.org scan, whose full text was read this round.",
+    "R92 described its Schmitt evidence as read directly. What was read was the first sentence of Politische Theologie as given in a bookseller’s description, a title list, and the introduction and table of contents of Der Hüter der Verfassung in a publisher’s sample. The chapters themselves have still not been read; two copies tried this round were not accessible."
+  ],
+  "deferred": [
+    {
+      "node": "q_communism (classless, stateless and moneyless in one question)",
+      "reason": "Confirmed as a real fault, but the fix moves several results at once and needs its own round. Gaddafi, Green Book, part 2, expects a final stage in which “profit and money disappear”, yet the Third International Theory sits under No; Öcalan’s Democratic Confederalism does not discuss money at all, yet sits under Yes. Dropping “moneyless” would send Libertarian socialism, Participism and probably Narodnism to Yes, so each needs its text read and a new place."
+    },
+    {
+      "node": "Remaining R90 items (Peronism, Developmentalism, Neosocialism, Strasserism, National conservatism card, Muslim democracy, Ordoliberalism, Futarchy and Stakeholder ordering, Reactionaryism, Scholar-bureaucracy)",
+      "reason": "Sources not yet read."
+    }
+  ],
+  "unchanged": "Results 218 (one route each). Questions 201 (q_massparty, q_corpoFocus, q_traditionalMorality removed; q_stateMachinery, q_workerOwnership, q_publicMorality added).",
+  "publishedDraftCommit": null
+}

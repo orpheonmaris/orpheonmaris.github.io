@@ -15,19 +15,19 @@ const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
 
 test('R71: edition and counts',()=>{
- assert.equal(data.version,'U1.154');
- assert.match(js,/assetVersion\s*=\s*"U1\.154"/);
+ assert.equal(data.version,'U1.155');
+ assert.match(js,/assetVersion\s*=\s*"U1\.155"/);
  assert.deepEqual(data.counts,{ideologies:218,questions:201,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
  assert.match(html,/218 ideologies\. 201 questions\./);
  assert.equal(paths.size,218);
 });
 
 test('R71: the 23 new questions match the approved wording and branching',()=>{
- for(const id of ['q_ecoLimits','q_womenPrimary','q_ecoLimitsLeft','q_womenPrimaryLeft']){assert.equal(g[id],undefined,id);delete spec[id];} // R86
- assert.equal(Object.keys(spec).length,19);
+ for(const id of ['q_ecoLimits','q_womenPrimary','q_ecoLimitsLeft','q_womenPrimaryLeft','q_traditionalMorality']){assert.equal(g[id],undefined,id);delete spec[id];} // R86
+ assert.equal(Object.keys(spec).length,18); // R93: q_traditionalMorality removed
  for(const [id,[q,choices]] of Object.entries(spec)){
   assert.equal(g[id].question,q,id);
-  const want=id==='q_laicism'?[['Yes','Kemalism'],['No','q_producerCorporations']]:id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_investment']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
+  const want=id==='q_sharia'?[['Yes','Islamism'],['No','q_publicMorality']]:id==='q_laicism'?[['Yes','Kemalism'],['No','q_producerCorporations']]:id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_investment']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
   assert.deepEqual(g[id].choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),want,id);
  }
  // shared wordings reused with separate nodes
@@ -44,7 +44,7 @@ test('R71: every new result has one route at the planned place',()=>{
   'Islamism':/q_liberalPriority=Traditional social norms > q_sharia=Yes$/,
   'Christian democracy':/q_safetyNet=Yes > q_christianSocial=Yes$/,
   'Muslim democracy':/q_christianSocial=No > q_islamicValues=Yes$/,
-  'Social conservatism':/q_hierarchy=No > q_traditionalMorality=Yes$/,
+  'Social conservatism':/q_sharia=No > q_publicMorality=Yes$/,
   'Religious nationalism':/q_identityLevel=National > q_religiousHeritage=Yes$/,
   'Gaullism':/q_religiousHeritage=No > q_nationalPlans=Yes$/,
   'Kemalism':/q_revolution=Yes > q_laicism=Yes$/,
@@ -58,7 +58,7 @@ test('R71: every new result has one route at the planned place',()=>{
   'Revisionism':/q_gradualReform=Yes > q_reformMarx=Yes$/,
   'Fabianism':/q_gradualReform=Yes > q_reformMarx=No$/,
   'Ujamaa':/q_transition=Election > q_democraticNorms=No > q_villagisation=Yes$/, // R84
-  'Austromarxism':/q_massparty=Yes > q_nationalCulture=Yes$/, // R86: q_deLeon removed
+  'Austromarxism':/q_stateMachinery=No > q_nationalCulture=Yes$/, // R86: q_deLeon removed
   'Anarcha-feminism':/q_nsClassStruggle=No > q_nsWomen=Yes$/,
   'Christian anarchism':/q_nsCommunalInsurrection=Christian love and nonresistance$/,
   'Zapatismo':/q_nsConfederations=Govern autonomously without it$/};

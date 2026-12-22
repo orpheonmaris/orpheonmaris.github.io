@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R86: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.154');
+  assert.equal(data.version, 'U1.155');
   assert.deepEqual(data.counts, {ideologies:218,questions:201,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,201);
 });
@@ -17,7 +17,7 @@ test('R86: De Leonism rejects a transitional dictatorship and contests elections
   assert.equal(g.q_partyBallot.question, g.q_reform.question);
   assert.equal(g.q_partyBallot.explanation, g.q_reform.explanation);
   assert.equal(g.q_deLeon, undefined);
-  assert.match(paths.get('Austromarxism'), /q_massparty=Yes > q_nationalCulture=Yes$/);
+  assert.match(paths.get('Austromarxism'), /q_stateMachinery=No > q_nationalCulture=Yes$/);
   assert.match(paths.get('Platformism'), /q_partyBallot=No > q_nsAnarchistStrategy=Yes/);
   assert.match(paths.get('Dialectical Prometheanism'), /q_nsParty=Yes > q_democraticState=No > q_nsWorldwideParty=/ /* R88 */);
 });
@@ -34,7 +34,7 @@ test('R86: investment comes before the basic-needs question', () => {
   assert.match(paths.get('Dirigism'), /q_lvt=No > q_investment=Private firms under national plans$/);
   assert.doesNotMatch(paths.get('Dirigism'), /q_needs/);
   assert.match(paths.get('Social democracy'), /q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_labourReform=Yes$/);
-  assert.match(paths.get('Neoliberalism'), /q_investment=Private firms and markets > q_needs=No > q_regulation=No/);
+  assert.match(paths.get('Neoliberalism'), /q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_regulation=No/);
 });
 test('R86: Green politics, Liberal feminism, Eco-socialism and Socialist feminism are removed', () => {
   for (const n of ['Green politics', 'Liberal feminism', 'Eco-socialism', 'Socialist feminism']) {

@@ -8,14 +8,14 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R85: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.154');
+  assert.equal(data.version, 'U1.155');
   assert.deepEqual(data.counts, {ideologies:218,questions:201,routes:218,shared:111,quarkOnly:12,leftOnly:40,curated:55});
   assert.equal(paths.size, 218); assert.equal(Object.keys(g).length,201);
 });
 test('R85: the conservative welfare question asks about broad social protection', () => {
   assert.equal(g.q_safetyNet.question, 'Should the state provide broad social protection beyond a minimal safety net?');
   assert.match(g.q_safetyNet.explanation, /^Broad social protection means public pensions, health care, unemployment support/);
-  for (const n of ['Liberal conservatism', 'Classical conservatism', 'Social conservatism']) assert.match(paths.get(n), /q_safetyNet=No/, n);
+  for (const n of ['Liberal conservatism', 'Classical conservatism'] /* R93: Social conservatism splits earlier */) assert.match(paths.get(n), /q_safetyNet=No/, n);
   for (const n of ['Paternalistic conservatism', 'Christian democracy', 'Muslim democracy']) assert.match(paths.get(n), /q_safetyNet=Yes/, n);
 });
 test('R85: Situationism sits with the council communists', () => {
