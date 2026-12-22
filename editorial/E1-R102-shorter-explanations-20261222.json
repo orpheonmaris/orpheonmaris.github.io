@@ -1,0 +1,94 @@
+{
+ "round": "R102",
+ "edition": "U1.164",
+ "date": "2026-12-22",
+ "title": "Nine shorter question explanations",
+ "status": "draft; awaiting the user’s approval of the exact commit",
+ "request": "“Next would be R102.” do this now.",
+ "changes": [
+  {
+   "node": "q_dotp",
+   "question": "Should a transitional power of the working class, a dictatorship of the proletariat, rule after the revolution?",
+   "before": "Yes covers this power whether it is exercised through a party state or through workers’ councils. No covers both a transition through a democratic state in which rival parties go on competing and the abolition of class rule at once; a later question tells them apart.",
+   "after": "Yes covers this power whether it is exercised through a party state or through workers’ councils. No covers both a transition through a democratic state in which rival parties go on competing and the abolition of class rule at once.",
+   "lengthBefore": 267,
+   "lengthAfter": 232,
+   "note": "Kept in full except the closing remark that a later question tells the two kinds of No apart."
+  },
+  {
+   "node": "q_electMon",
+   "question": "What should qualify someone for political authority?",
+   "before": "This compares grounds for governing authority, not merely how a ruler is chosen. Virtue and merit means excellence of character and ability. Share ownership means owning shares in a state run like a company. Property qualifications means a minimum of wealth. Military honor means distinction in war and love of honor.",
+   "after": "This is about the right to govern, not how rulers are chosen. Virtue and merit means character and ability. Share ownership means shares in a state run like a company. Property qualifications means a minimum of wealth. Military honor means honor won in war.",
+   "lengthBefore": 317,
+   "lengthAfter": 257,
+   "note": "Kept: what each of the four answers means. “Distinction in war and love of honor” becomes “honor won in war”."
+  },
+  {
+   "node": "q_pragmaticStrongman",
+   "question": "Should a strongman regime follow an ideological program?",
+   "before": "Answer Yes if the regime should pursue a defined programme for society or the economy: a doctrine such as a racial, national-revolutionary or religious one, or a policy model such as welfare in return for loyalty, rule in the interest of big business or capitalist growth. Answer No if the strongman should rule mainly for order, stability or personal power, without such a programme.",
+   "after": "A program can be a doctrine, such as a racial, national-revolutionary or religious one, or a policy model, such as welfare in return for loyalty, rule for big business or capitalist growth. No means ruling mainly for order, stability or personal power.",
+   "lengthBefore": 384,
+   "lengthAfter": 252,
+   "note": "Kept: doctrines and policy models both count as a program, with every example. Dropped: the repeated “for society or the economy”. Spelling now matches the question (“program”)."
+  },
+  {
+   "node": "q_safetyNet",
+   "question": "Should the state provide broad social protection beyond a minimal safety net?",
+   "before": "Broad social protection means public pensions, health care, unemployment support and similar programmes, not only last-resort relief for the destitute. Answer No if welfare should rest mainly on families, churches, charity and the market, with the state as a last resort.",
+   "after": "Broad social protection means public pensions, health care, unemployment support and similar programmes. No means welfare should rest mainly on families, churches, charity and the market, with the state giving only last-resort relief to the destitute.",
+   "lengthBefore": 271,
+   "lengthAfter": 251,
+   "note": "Kept: the list of programmes and the bodies welfare would rest on. The last-resort relief is now described once instead of twice."
+  },
+  {
+   "node": "q_sovereignRole",
+   "question": "What function should define the sovereign's rule?",
+   "before": "Judgment means the ruler chiefly settles disputes and upholds customary rights. Commandment means law and government proceed from the ruler’s authority, whether the ruler exercises it alone or through ministers and a parliament. Management means the ruler administers the state’s economy and welfare.",
+   "after": "Judgment means chiefly settling disputes and upholding customary rights. Commandment means law and government proceed from the ruler, whether alone or through ministers and a parliament. Management means administering the state’s economy and welfare.",
+   "lengthBefore": 300,
+   "lengthAfter": 250,
+   "note": "Kept: ministers and a parliament under Commandment, and customary rights under Judgment."
+  },
+  {
+   "node": "q_stateFunctions",
+   "question": "Who should ultimately govern the state?",
+   "before": "Choose who should have final political authority. Constitutional restrictions may still bind elected officials, and other institutions may coexist with a sovereign or ruler. Ruling elites include a hereditary house, a council of controllers or officers, or any other small ruling group.",
+   "after": "This asks who has final political authority. A constitution may still bind elected officials, and other institutions may exist beside a ruler. Ruling elites include a hereditary house, a council of controllers or officers, or any other small ruling group.",
+   "lengthBefore": 286,
+   "lengthAfter": 255,
+   "note": "Kept: constitutional limits, other institutions beside a ruler, and what counts as a ruling elite."
+  },
+  {
+   "node": "q_trad",
+   "question": "Should politics be guided chiefly by inherited traditions and institutions?",
+   "before": "Answer Yes if inherited moral, religious, national or constitutional traditions and institutions should be the main guide of domestic politics, even where restoring them, or returning to a founding religious law, calls for large reforms. Answer No if domestic politics should be guided mainly by principles or goals such as individual liberty, equality or welfare, whether pursued gradually or through revolution.",
+   "after": "This is about domestic politics. Yes covers moral, religious, national and constitutional traditions, even where restoring them or returning to a founding religious law means large reforms. No means goals such as liberty, equality or welfare should come first.",
+   "lengthBefore": 413,
+   "lengthAfter": 260,
+   "note": "Kept: domestic politics only; restoration by large reforms; a founding religious law. Dropped: the second “whether pursued gradually or through revolution” clause, since either way the answer is No."
+  },
+  {
+   "node": "q_nsExpropriation",
+   "question": "Should individual expropriation be a central means of escaping wage labour?",
+   "before": "Individual expropriation means taking property from the rich directly, for example by theft or fraud, in order to live without wage labour. No means individual revolt should take other forms, such as free association with other individuals, without making illegal expropriation a way of life.",
+   "after": "Individual expropriation means taking property from the rich directly, for example by theft or fraud, to live without wage labour. No means individual revolt should take other forms, such as free association, and not make illegal expropriation a way of life.",
+   "lengthBefore": 292,
+   "lengthAfter": 258,
+   "note": "Kept: theft and fraud as examples, and free association as the alternative."
+  },
+  {
+   "node": "q_natLib",
+   "question": "Can national liberation struggles still advance the proletarian revolution today?",
+   "before": "This asks about the present. Answer Yes if struggles of colonized or oppressed nations for independence can still advance the international working-class revolution. No means such movements now end up serving one capitalist power or another, even if they could advance it in an earlier period.",
+   "after": "This asks about the present. Yes means colonized or oppressed nations fighting for independence can still advance the workers’ revolution. No means such struggles now serve one capitalist power or another, even if they could advance it in an earlier period.",
+   "lengthBefore": 293,
+   "lengthAfter": 257,
+   "note": "Kept: the present tense and the earlier period. “International working-class revolution” becomes “workers’ revolution”."
+  }
+ ],
+ "rule": "No explanation on the site is longer than 260 characters.",
+ "research": "No new claim is made, so no source was consulted. Each shortened text was compared with the reasons recorded for its clauses in R82–R92 and with the cards they protect.",
+ "unchanged": "All questions, answers, routes, cards and layout cells."
+}

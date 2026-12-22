@@ -5,7 +5,7 @@ const data = JSON.parse(fs.readFileSync(new URL('../data/quiz-data.json', import
 const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R101-quotations-20261222.json', import.meta.url)));
 const I = data.ideologies;
 test('R101: edition; the tree itself is unchanged', () => {
-  assert.equal(data.version, 'U1.163');
+  assert.equal(data.version, 'U1.164');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
 });
 test('R101: eight cards carry a real quotation with its own source', () => {

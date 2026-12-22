@@ -11,7 +11,7 @@ const family=Object.entries(I).filter(([,v])=>v.family===FAM);
 const UNDONE=[]; // R77: the two cards left for the user are now complete
 
 test('R67: edition and counts',()=>{
- assert.equal(data.version,'U1.163');
+ assert.equal(data.version,'U1.164');
  assert.deepEqual(data.counts,{ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
  assert.equal(Object.keys(I).length,217);
 });

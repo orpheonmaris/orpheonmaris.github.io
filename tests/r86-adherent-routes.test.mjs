@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R86: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.163');
+  assert.equal(data.version, 'U1.164');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217); assert.equal(Object.keys(g).length,202);
 });
@@ -23,7 +23,7 @@ test('R86: De Leonism rejects a transitional dictatorship and contests elections
 });
 test('R86: the continuity and conservative nation questions', () => {
   assert.equal(g.q_trad.question, 'Should politics be guided chiefly by inherited traditions and institutions?');
-  assert.match(g.q_trad.explanation, /even where restoring them, or returning to a founding religious law, calls for large reforms\. Answer No if domestic politics should be guided mainly by principles or goals such as individual liberty, equality or welfare/ /* R87 */);
+  assert.match(g.q_trad.explanation, /even where restoring them or returning to a founding religious law means large reforms\. No means goals such as liberty, equality or welfare should come first/ /* R102 */);
   assert.equal(g.q_conNation.question, 'Should the nation be the central focus of politics?');
   assert.notEqual(g.q_conNation.question, g.q_natSocAuth.question);
   assert.match(paths.get('Distributism'), /q_trad=Yes/); assert.match(paths.get('Islamism'), /q_trad=Yes/);
