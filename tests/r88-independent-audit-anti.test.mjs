@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R88: edition and counts', () => {
-  assert.equal(data.version, 'U1.160');
+  assert.equal(data.version, 'U1.161');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(Object.keys(g).length,202); assert.equal(paths.size, 217);
   for (const q of ['q_pluralistAlliance','q_unitedFront','q_unions','q_nsDreams','q_sovietBureaucracy']) assert.equal(g[q], undefined, q);
@@ -17,7 +17,7 @@ test('R88: Eurocommunism rejects the dictatorship of the proletariat', () => {
   assert.deepEqual(g.q_dotp.choices.map(c => c.label), ['Yes','No']);
   assert.match(paths.get('Eurocommunism'), /q_dotp=No > q_nsClassStruggle=Yes > q_nsCulture=No > q_nsLeadership=Yes > q_nsParty=Yes > q_democraticState=Yes$/);
   assert.match(paths.get('Anarcho-communism'), /q_dotp=No > q_nsClassStruggle=Yes > q_nsCulture=No/);
-  assert.match(paths.get('Dialectical Prometheanism'), /q_nsParty=Yes > q_democraticState=No > q_nsWorldwideParty=/);
+  assert.match(paths.get('Dialectical Prometheanism'), /q_stateMachinery=Yes > q_worldParty=In one worldwide party of their own$/ /* R99 */);
   assert.match(g.q_nsCulture.explanation, /through a party or unions counts as No/);
   assert.match(paths.get('Titoism'), /q_stalinCope=Yes > q_socialistMarkets=Yes/);
 });

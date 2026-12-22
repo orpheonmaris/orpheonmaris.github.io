@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const assetVersion = "U1.160";
+  const assetVersion = "U1.161";
   const byId = (id) => document.getElementById(id);
   const viewNames = ["home", "quiz", "result", "results", "tree", "about"];
   const ambientProperties = ["--ambient-a", "--ambient-b", "--ambient-c", "--ambient-d", "--ambient-e", "--ambient-f"];
@@ -79,8 +79,8 @@
     "q_nsConfederations:build rival power to replace it": "/assets/icons/solid/hand-fist.svg",
     "q_nsCommunalRevolt:deepening ties between rebellious ways of life": "/assets/icons/solid/people-arrows.svg",
     "q_nsCommunalRevolt:building materially autonomous communes": "/assets/icons/solid/people-roof.svg",
-    "q_nsWorldwideParty:through a single, globally integrated communist party.": "/assets/icons/solid/globe.svg",
-    "q_nsWorldwideParty:across multiple interacting communist organizations.": "/assets/icons/solid/diagram-project.svg",
+    "q_worldParty:in one worldwide party of their own": "/assets/icons/solid/globe.svg",
+    "q_worldParty:within each country’s workers’ party": "/assets/icons/solid/people-group.svg",
     "q_nsCommunalInsurrection:shared ritual and ecstasy": "/assets/left/buttons/aesthetic-ritual.svg",
     "q_nsCommunalInsurrection:common insurrectionary struggle": "/assets/icons/solid/hand-fist.svg",
     "q_fumivFascfu:aesthetic myth and ritual": "/assets/left/buttons/aesthetic-ritual.svg",

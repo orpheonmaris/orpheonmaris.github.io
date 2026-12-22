@@ -1,0 +1,53 @@
+{
+ "round": "R99",
+ "edition": "U1.161",
+ "date": "2026-12-21",
+ "title": "Dialectical Prometheanism beside Classical Marxism",
+ "status": "draft; awaiting the user’s approval of the exact commit",
+ "request": "“I want you to move my ideology next to Classical Marxism, what would you say legitimately separates my tendency from Marx’s most meaningfully?”",
+ "changes": [
+  {
+   "id": "R99-1",
+   "node": "q_stateMachinery, q_worldParty; Dialectical Prometheanism, Classical Marxism",
+   "change": "q_stateMachinery = Yes now leads to a new question, “Where should communists organize?”. “In one worldwide party of their own” leads to Dialectical Prometheanism; “Within each country’s workers’ party” leads to Classical Marxism.",
+   "evidence": "Marx’s side: Manifesto, ch. II (“The Communists do not form a separate party opposed to the other working-class parties”); Marx to Freiligrath, 29 February 1860 (after 1852 he belonged to no society; the League was an episode in a party springing up from modern society); International, London Conference 1871 and Hague Congress 1872 (the working class must constitute itself into a political party). The author’s side: his stated plan for a single worldwide communist party and his Global Communist Party project.",
+   "contraryEvidence": "Engels to Sorge, 12–17 September 1874: the next International “will be directly Communist”. The author has also said (27 November 2026) that he was beginning to question his views on the party."
+  },
+  {
+   "id": "R99-2",
+   "node": "q_dotp; Dialectical Prometheanism",
+   "change": "The result moves from No to Yes on the dictatorship of the proletariat, with the move above.",
+   "evidence": "The author has stated that he affirms proletarian dictatorship and, by November 2026, a transitional semi-state."
+  },
+  {
+   "id": "R99-3",
+   "node": "q_nsWorldwideParty (removed), q_democraticState; Immortalist Communism",
+   "change": "The old question “How should communist revolutionary leadership be organized?” is removed, because only one of its two results is left there. q_democraticState = No now leads straight to Immortalist Communism."
+  },
+  {
+   "id": "R99-4",
+   "node": "Dialectical Prometheanism, Classical Marxism (cards)",
+   "change": "Both descriptions state the difference on the party.",
+   "before": {
+    "Dialectical Prometheanism": "Orphéon Maris’s communism: not an ideal to be realized or a doctrine to be built, but the real movement immanent to capital, an invariant tendency arising from the contradictions of the capitalist mode of production and aiming at the abolition of value within an open, post-Hegelian totality.",
+    "Classical Marxism": "Marx and Engels argued that workers must win political power and replace capitalist production with common ownership of the means of production, in which producers would no longer exchange their products. They left no ready-made blueprint for the new society; later Marxists developed different strategies and forms of organization."
+   },
+   "after": {
+    "Dialectical Prometheanism": "Orphéon Maris’s communism: not an ideal to be realized or a doctrine to be built, but the real movement immanent to capital, an invariant tendency arising from the contradictions of the capitalist mode of production and aiming at the abolition of value within an open, post-Hegelian totality. Like Marx, it wants the working class to hold power during the transition and to replace the old state machinery. Unlike him, it wants communists to form one worldwide party of their own.",
+    "Classical Marxism": "Marx and Engels argued that workers must win political power and replace capitalist production with common ownership of the means of production, in which producers would no longer exchange their products. In the Communist Manifesto they wrote that communists do not form a separate party opposed to the other working-class parties. They left no ready-made blueprint for the new society; later Marxists developed different strategies and forms of organization."
+   }
+  },
+  {
+   "id": "R99-5",
+   "node": "tree layout (anti-property side)",
+   "change": "The branch below q_stalinCope is rearranged so that the two results sit in neighbouring cells of one row."
+  }
+ ],
+ "openForTheAuthor": "The shared route asks him to answer Yes to “Can a proletarian movement’s electoral victory begin the transition in developed countries?”. His recorded position allows elections only for agitation.",
+ "consideredAndNotUsed": [
+  "A moral ground for communism: the author holds that there is a moral imperative, and The German Ideology says communists preach no morality. Not used, because whether Marx had an ethics is disputed and because the author’s own card says communism is “not an ideal to be realized”.",
+  "Elections: already asked above this point and shared with most of the revolutionary left.",
+  "Abolition of value: common ground with Marx, not a difference."
+ ],
+ "unchanged": "All other questions, answers, routes, explanations and cards."
+}

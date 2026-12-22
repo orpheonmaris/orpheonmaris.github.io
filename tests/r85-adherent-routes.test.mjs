@@ -8,7 +8,7 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R85: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.160');
+  assert.equal(data.version, 'U1.161');
   assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217); assert.equal(Object.keys(g).length,202);
 });
@@ -35,7 +35,7 @@ test('R85: the transitional-power question names the dictatorship of the proleta
 test('R85: Mao-Spontex sits with the Maoists', () => {
   assert.match(paths.get('Mao-Spontex'), /q_dotp=Yes > .*q_laborAristocracy=No > q_nsCulturalRevolution=Yes$/);
   assert.match(paths.get('Maoism'), /q_nsCulturalRevolution=No > q_peopleWar=Yes > q_universalPPW=No$/);
-  assert.match(paths.get('Dialectical Prometheanism'), /q_nsParty=Yes > q_democraticState=No > q_nsWorldwideParty=/ /* R88 */);
+  assert.match(paths.get('Dialectical Prometheanism'), /q_stateMachinery=Yes > q_worldParty=In one worldwide party of their own$/ /* R99 */);
 });
 test('R85: layout adjacency and crossings', () => {
   const at = new Map(layout.anti.cells.map(c => [c.key, c]));
