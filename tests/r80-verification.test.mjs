@@ -8,8 +8,8 @@ const U = v => JSON.stringify([v.quoteSource, v.descriptionSource]).includes('UN
 const DONE = ['Socialist', 'Anarchist', 'National-authoritarian', 'Liberal, conservative & corporatist', 'Sovereigntist', 'Other anti-property', 'Other pro-property'];
 
 test('R80: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(data.version, 'U1.158');
+  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
 });
 test('R80: no UNVERIFIED note remains in the seven checked families', () => {
   for (const [n, v] of Object.entries(I)) if (DONE.includes(v.family)) assert.ok(!U(v), n);

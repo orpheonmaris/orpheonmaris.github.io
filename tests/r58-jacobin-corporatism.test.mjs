@@ -21,9 +21,9 @@ function visit(id,path=[],ancestry=new Set()){
 }
 visit(d.start);
 const answer=(name,id)=>routes.get(name)?.find(([q])=>q===id)?.[1];
-test('217 outcomes, 201 fixed questions, 417 single-parent edges',()=>{
- assert.equal(d.version,'U1.157');assert.equal(d.counts.ideologies,217);assert.equal(d.counts.routes,217);assert.equal(d.counts.questions,201);
- assert.equal(routes.size,217);assert.equal(questions.size,201);assert.equal(incoming.size,417);assert.ok([...incoming.values()].every(n=>n===1));
+test('217 outcomes, 202 fixed questions, 418 single-parent edges',()=>{
+ assert.equal(d.version,'U1.158');assert.equal(d.counts.ideologies,217);assert.equal(d.counts.routes,217);assert.equal(d.counts.questions,202);
+ assert.equal(routes.size,217);assert.equal(questions.size,202);assert.equal(incoming.size,418);assert.ok([...incoming.values()].every(n=>n===1));
  assert.deepEqual([...routes.keys()].sort(),Object.keys(d.ideologies).sort());
  assert.deepEqual([...questions].sort(),Object.keys(d.graph).sort());
 });
@@ -53,7 +53,7 @@ test('renamed author outcome, Immortalist Communism, q_weed, and R57 improvement
  assert.equal(d.graph.q_stateFunctions.question,'Who should ultimately govern the state?');
 });
 test('tree visual still contains one cell per non-root node',()=>{
- const keys=Object.values(layout).flatMap(v=>v.cells.map(c=>c.key));assert.equal(new Set(keys).size,417);
+ const keys=Object.values(layout).flatMap(v=>v.cells.map(c=>c.key));assert.equal(new Set(keys).size,418);
  for(const id of questions)if(id!==d.start)assert.ok(keys.includes('question:'+id));
  for(const name of routes.keys())assert.ok(keys.includes('result:'+name));
 });

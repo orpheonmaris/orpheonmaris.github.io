@@ -7,13 +7,13 @@ const g = data.graph, I = data.ideologies;
 const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R95: edition and counts', () => {
-  assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(data.version, 'U1.158');
+  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
   for (const q of ['q_nationalEconomicPlan','q_rulesDiscretion']) assert.equal(g[q], undefined, q);
 });
 test('R95: planning results', () => {
-  assert.match(paths.get('Neosocialism'), /q_stateFunctions=Elected representatives > .*q_investment=Private firms under national plans > q_planPurpose=Yes$/);
+  assert.match(paths.get('Neosocialism'), /q_stateFunctions=Elected representatives > .*q_investment=Private firms under national plans > q_labourMovement=No > q_planPurpose=Yes$/);
   assert.match(paths.get('Dirigism'), /q_planPurpose=No$/);
   assert.match(paths.get('Developmentalism'), /q_corpo=No > q_developmentPlan=Yes$/);
   assert.equal(g.q_developmentPlan.question, g.q_nationalPlans.question);
@@ -35,8 +35,8 @@ test('R95: Islamic values, then Islamic law', () => {
   assert.match(paths.get('Christian democracy'), /q_christianSocial=Yes$/);
 });
 test('R95: restoration before the source of legitimacy', () => {
-  for (const n of ['Reactionaryism','Distributist Reactionaryism']) { assert.match(paths.get(n), /q_proOrganic=No > q_restoration=Yes > q_restorationProperty=/, n); assert.doesNotMatch(paths.get(n), /q_sovereignType/, n); }
-  assert.match(paths.get('Absolute monarchy'), /q_restoration=No > q_sovereignType=Inheritance/);
+  for (const n of ['Reactionaryism','Distributist Reactionaryism']) { assert.match(paths.get(n), /q_stateFunctions=Monarchs or ruling elites > q_restoration=Yes > q_restorationProperty=/ /* R96 */, n); assert.doesNotMatch(paths.get(n), /q_sovereignType/, n); }
+  assert.match(paths.get('Absolute monarchy'), /q_restoration=No > q_proOrganic=No > q_sovereignType=Inheritance/);
 });
 test('R95: National conservatism card and question', () => {
   assert.equal(g.q_religiousHeritage.question, 'Should the nation be defined by a single religion?');
@@ -47,7 +47,7 @@ test('R95: National conservatism card and question', () => {
 });
 test('R95: pro layout is complete and adjacent', () => {
   const side = layout.pro; const at = new Map(side.cells.map(c => [c.key, c]));
-  assert.equal(side.cells.length, 202); assert.equal(side.crossings, 3); assert.equal(side.width, 15); assert.equal(side.height, 18);
+  assert.equal(side.cells.length, 203); assert.equal(side.crossings, 2); assert.equal(side.width, 15); assert.equal(side.height, 18);
   for (const c of side.cells) if (c.key.startsWith('question:')) for (const ch of g[c.key.slice(9)].choices) {
     const o = at.get(ch.type === 'question' ? 'question:' + ch.id : 'result:' + ch.ideology); assert.ok(o, c.key);
     assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1, c.key); }

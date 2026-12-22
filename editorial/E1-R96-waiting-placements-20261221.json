@@ -1,0 +1,62 @@
+{
+  "round": "R96",
+  "edition": "U1.158",
+  "date": "2026-12-21",
+  "title": "Placements that were waiting on a text",
+  "status": "draft; awaiting approval",
+  "request": "“Next would be R96, the placements still waiting on a text.” Now do this. (Standing instruction of 2026-12-21: read direct sources instead of common understandings.)",
+  "changes": [
+    {
+      "id": "R96-1",
+      "node": "Peronism; q_labourMovement, q_investment, q_corpo",
+      "change": "Moves from “One powerful leader” to “Elected representatives”, under private firms under national plans: “Should a popular leader unite workers and the nation in one movement?” Yes ⇒ Peronism; No → q_planPurpose (Neosocialism, Dirigism). The old question, on organized labour as the backbone of the ruling movement, would also have caught labour parties that plan. q_corpo=Yes ⇒ State corporatism. Card extended; family changed from National-authoritarian to Other pro-property.",
+      "evidence": "La doctrina nacional (Buenos Aires: Editorial Mundo Peronista, 1954), Doctrina Política Interna, art. 4: “El Gobierno debe ser libremente elegido por el Pueblo libre”; the same text calls Perón “nuestro Conductor”. Qué es un Plan Quinquenal (Presidencia de la Nación, 1952): the plan supports private firms “que se entronquen a nuestra economía social”. Twenty Truths (1950), no. 1 on government doing what the people want, no. 11 on national unity.",
+      "contrary": "These are doctrine, not practice: Perón’s government also restricted its opponents, and the 1954 text says unions may organize freely only if they serve the common ends of the doctrine."
+    },
+    {
+      "id": "R96-2",
+      "node": "Reactionaryism, Distributist Reactionaryism; q_restoration, q_proOrganic",
+      "change": "The restoration question is now the first one after “Monarchs or ruling elites”, before the question on merging spiritual and political power.",
+      "evidence": "Maistre, The Pope (1819), trans. Dawson, Book II: the “spiritual sovereignty” may dispense subjects from their oath (p. 122); sovereignty is “an emanation of Divine power” (p. 122); popes struggled “sometimes with sovereigns, never with sovereignty” (p. 128). A spiritual power ranked above the temporal counts as “merged” in the site’s own explanation, so a supporter of Maistre left for Integralism before reaching the result that quotes him. Evola, Men Among the Ruins (quoted on Goodreads): fidelity is owed “not to past forms and institutions, but rather to principles”, so Superfascism still answers No.",
+      "contrary": "Some supporters of other monarchies may also answer Yes to restoration."
+    },
+    {
+      "id": "R96-3",
+      "node": "Scholar-bureaucracy, Aristocracy, World State; q_examinations, q_conditioning, q_proSpiritualFunctions",
+      "change": "Scholar-bureaucracy moves to selection by virtue and merit: new question “Should officials be chosen through examinations?” Yes ⇒ Scholar-bureaucracy, No ⇒ Aristocracy. The conditioning question now comes before the one on spiritual functions (Yes ⇒ World State), which keeps two answers, Clerics and Warriors.",
+      "evidence": "Analects, trans. Legge: “raise to office men of virtue and talents” (XIII.2); “To govern means to rectify” (XII.17); wisdom is, “while respecting spiritual beings, to keep aloof from them” (VI.20). The last does not fit “a common spiritual authority”, which the old route required. The card itself defines the result by selection through examinations, not birth, force or election.",
+      "contrary": "The examinations are later than Confucius; the page on them that the card cites could not be reopened this round."
+    },
+    {
+      "id": "R96-4",
+      "node": "Strasserism",
+      "change": "Placement confirmed. The card now quotes and describes the Strasser circle’s own draft programme instead of an editorial text.",
+      "evidence": "Strasser programme (1925/26), printed by Reinhard Kühnl, georg-elser-arbeitskreis.de: “die nationale Diktatur” as the precondition; a president with “weitgehenden Vollmachten”; “Grund und Boden sind Eigentum der Nation!”; 51% of vital industries to the public; Jewish citizens “werden als Ausländer (Palästiner) erklärt”.",
+      "contrary": "Otto Strasser’s own Fourteen Theses (1929/1930) still could not be opened."
+    },
+    {
+      "id": "R96-5",
+      "node": "Zapatismo",
+      "change": "Placement confirmed. One sentence on “the common” added to the card.",
+      "evidence": "Moisés, “Twentieth and Last Part: The Common and Non-Property” (December 2023), read on the EZLN’s own site: recovered land that belongs to no one, worked in shifts, by agreement between residents and not with “bad governments”. It does not call for abolishing the state. An anarchist critique, “The Sixth Declaration, the Zapatistas, nationalism and the state” (The Anarchist Library, 2007), finds that the Sixth Declaration “nowhere calls for the abolition of the state”. Ackerman (2024, abstract) reads the first six Declarations the same way.",
+      "contrary": "Moisés’s speech of 31 December 2023 rejects those who govern. That is a refusal of the present governments; no text read calls for the end of the state."
+    }
+  ],
+  "checkedAndKept": [
+    {
+      "node": "Blanquism (R94)",
+      "reason": "Engels, The Housing Question, part 3, read on the page: the Blanquist refugees adopted “the dictatorship of the proletariat as the transitional stage to the abolition of classes and with them of the state”. The Kingston archive was still down for maintenance, so Blanqui’s own page rests on the extract read in R94."
+    }
+  ],
+  "deferred": [
+    {
+      "node": "Strasserism",
+      "reason": "The Fourteen Theses, in a copy that opens."
+    },
+    {
+      "node": "Blanquism",
+      "reason": "Blanqui’s full page, once the Kingston archive is back."
+    }
+  ],
+  "unchanged": "Results 217 (one route each). Questions 202 (q_examinations added)."
+}

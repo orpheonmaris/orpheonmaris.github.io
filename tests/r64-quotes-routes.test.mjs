@@ -12,8 +12,8 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R64 edition and counts',()=>{
- assert.equal(data.version,'U1.157');
- assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared],[217,217,201,111]);
+ assert.equal(data.version,'U1.158');
+ assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared],[217,217,202,111]);
  assert.equal(paths.size,217);
 });
 
@@ -60,7 +60,7 @@ test('replaced quotations are sourced and the old attributions are gone',()=>{
 
 test('layout: one cell per node, adjacent edges, crossings recorded',()=>{
  const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));
- assert.equal(new Set(cells).size,417);
+ assert.equal(new Set(cells).size,418);
  assert.ok(cells.includes('result:Nilssonianism')&&cells.includes('question:q_separation'));
- assert.equal(layout.pro.crossings,3); // R71 relayout; R82: +1
+ assert.equal(layout.pro.crossings,2); // R71 relayout; R82: +1
 });

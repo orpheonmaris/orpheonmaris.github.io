@@ -8,10 +8,10 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R84: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(data.version, 'U1.158');
+  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
-  assert.equal(Object.keys(g).length,201);
+  assert.equal(Object.keys(g).length,202);
 });
 test('R84: Ujamaa is reached through elected one-party rule, not the decentralized branch', () => {
   assert.match(paths.get('Ujamaa'), /q_transition=Election > q_democraticNorms=No > q_villagisation=Yes$/);
@@ -37,5 +37,5 @@ test('R84: layout keeps every edge adjacent and crossings unchanged', () => {
       }
     }
   }
-  assert.equal(layout.pro.crossings,3); assert.equal(layout.anti.crossings,1); // R85: anti +1
+  assert.equal(layout.pro.crossings,2); assert.equal(layout.anti.crossings,1); // R85: anti +1
 });

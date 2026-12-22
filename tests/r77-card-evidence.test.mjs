@@ -7,8 +7,8 @@ const I = data.ideologies;
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R77: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(data.version, 'U1.158');
+  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
 });
 test('R77: every one of the 217 cards meets C4', () => {
   assert.equal(Object.keys(I).length, 217);

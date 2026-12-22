@@ -15,10 +15,10 @@ const paths=new Map();
 (function walk(id,p=[]){for(const c of g[id].choices){const s=[...p,`${id}=${c.label}`];if(c.type==='question')walk(c.id,s);else paths.set(c.ideology,s.join(' > '))}})(data.start);
 
 test('R71: edition and counts',()=>{
- assert.equal(data.version,'U1.157');
- assert.match(js,/assetVersion\s*=\s*"U1\.157"/);
- assert.deepEqual(data.counts,{ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
- assert.match(html,/217 ideologies\. 201 questions\./);
+ assert.equal(data.version,'U1.158');
+ assert.match(js,/assetVersion\s*=\s*"U1\.158"/);
+ assert.deepEqual(data.counts,{ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+ assert.match(html,/217 ideologies\. 202 questions\./);
  assert.equal(paths.size,217);
 });
 
@@ -26,8 +26,8 @@ test('R71: the 23 new questions match the approved wording and branching',()=>{
  for(const id of ['q_ecoLimits','q_womenPrimary','q_ecoLimitsLeft','q_womenPrimaryLeft','q_traditionalMorality']){assert.equal(g[id],undefined,id);delete spec[id];} // R86
  assert.equal(Object.keys(spec).length,18); // R93: q_traditionalMorality removed
  for(const [id,[q,choices]] of Object.entries(spec)){
-  assert.equal(g[id].question,({q_islamicValues:'Should Islamic values guide public policy?',q_religiousHeritage:'Should the nation be defined by a single religion?'})[id]??q,id); // R95 reworded two
-  const want=id==='q_sharia'?[['Yes','Islamism'],['No','Muslim democracy']]:id==='q_islamicValues'?[['Yes','q_sharia'],['No','q_liberalPriority']]:id==='q_labourMovement'?[['Yes','Peronism'],['No','State corporatism']]:id==='q_christianSocial'?[['Yes','Christian democracy'],['No','Paternalistic conservatism']]:id==='q_laicism'?[['Yes','Kemalism'],['No','q_producerCorporations']]:id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_investment']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
+  assert.equal(g[id].question,({q_islamicValues:'Should Islamic values guide public policy?',q_religiousHeritage:'Should the nation be defined by a single religion?',q_labourMovement:'Should a popular leader unite workers and the nation in one movement?'})[id]??q,id); // R95 reworded two, R96 one
+  const want=id==='q_sharia'?[['Yes','Islamism'],['No','Muslim democracy']]:id==='q_islamicValues'?[['Yes','q_sharia'],['No','q_liberalPriority']]:id==='q_labourMovement'?[['Yes','Peronism'],['No','q_planPurpose']]:id==='q_christianSocial'?[['Yes','Christian democracy'],['No','Paternalistic conservatism']]:id==='q_laicism'?[['Yes','Kemalism'],['No','q_producerCorporations']]:id==='q_womenPrimary'?[['Yes','Liberal feminism'],['No','q_investment']]:id==='q_villagisation'?[['Yes','Ujamaa'],['No','Socialism of the 21st Century']]:id==='q_wildNature'?[['Yes','Eco-fascism'],['No','q_feudalRebirth']]:choices; // R82: q_needs now follows q_womenPrimary; R84: q_villagisation moved to the elected branch; Strasserism now follows q_wildNature
   assert.deepEqual(g[id].choices.map(c=>[c.label,c.type==='result'?c.ideology:c.id]),want,id);
  }
  // shared wordings reused with separate nodes
@@ -48,7 +48,7 @@ test('R71: every new result has one route at the planned place',()=>{
   'Religious nationalism':/q_identityLevel=National > q_religiousHeritage=Yes$/,
   'Gaullism':/q_religiousHeritage=No > q_nationalPlans=Yes$/,
   'Kemalism':/q_revolution=Yes > q_laicism=Yes$/,
-  'Peronism':/q_corpo=Yes > q_labourMovement=Yes$/,
+  'Peronism':/q_investment=Private firms under national plans > q_labourMovement=Yes$/ /* R96 */,
   'Eco-fascism':/q_raceLarp=No > q_wildNature=Yes$/,
   'Guardianship of the Jurist':/q_guelph=Spiritual > q_jurist=Yes$/,
   'Salafi-jihadism':/q_jurist=No > q_caliph=Yes > q_armedCaliphate=Yes$/,
@@ -112,5 +112,5 @@ test('R71: new answers have their own icons and the layout has no extended arrow
   for(const [q,n] of Object.entries(g)){const a=pos.get('question:'+q);if(!a)continue;
    for(const c of n.choices){const b=pos.get(key(c));assert.ok(b,key(c));assert.equal(Math.max(Math.abs(a.column-b.column),Math.abs(a.row-b.row)),1,`${q} -> ${key(c)}`)}}
  }
- assert.equal(layout.pro.crossings,3);assert.equal(layout.anti.crossings,1); // R82: pro +1; R85: anti +1
+ assert.equal(layout.pro.crossings,2);assert.equal(layout.anti.crossings,1); // R82: pro +1; R85: anti +1
 });

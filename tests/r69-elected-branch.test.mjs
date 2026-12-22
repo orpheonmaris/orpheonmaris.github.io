@@ -17,11 +17,11 @@ function walk(id,path=[],active=new Set()){
 walk(data.start);
 
 test('R69: edition, pins and counts',()=>{
- assert.equal(data.version,'U1.157');
- assert.match(js,/assetVersion\s*=\s*"U1\.157"/);
- assert.equal((html.match(/U1\.157/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
- assert.deepEqual(data.counts,{ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
- assert.equal(Object.keys(g).length,201);assert.equal(paths.size,217);
+ assert.equal(data.version,'U1.158');
+ assert.match(js,/assetVersion\s*=\s*"U1\.158"/);
+ assert.equal((html.match(/U1\.158/g)||[]).length,4);assert.ok(!/U1\.131/.test(html+js));
+ assert.deepEqual(data.counts,{ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+ assert.equal(Object.keys(g).length,202);assert.equal(paths.size,217);
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
 });
 
@@ -58,7 +58,7 @@ test('R69: the elected-representatives branch follows the approved plan, one rou
  ["Social democracy","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_labourReform=Yes"],
  ["Social liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=Yes > q_socCorp=No > q_labourReform=No"],
  ["State capitalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=State-owned companies"],
- ["Dirigism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms under national plans > q_planPurpose=No"],
+ ["Dirigism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms under national plans > q_labourMovement=No > q_planPurpose=No"],
  ["Ordoliberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=Yes"],
  ["Tripartite corporatism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=No > q_regulation=Yes > q_tripartite=Yes"],
  ["Progressive liberalism","q_abolish=No > q_trad=No > q_revolution=No > q_lvt=No > q_investment=Private firms and markets > q_needs=No > q_workerOwnership=No > q_competitionOrder=No > q_regulation=Yes > q_tripartite=No"],
@@ -93,8 +93,8 @@ test('R69: new and reused wordings',()=>{
 
 test('R69: pro layout keeps every edge adjacent',()=>{
  const pos=new Map(layout.pro.cells.map(c=>[c.key,c]));
- assert.equal(pos.size,202); // R95: two removed with Futarchy; R92: +1; R89: Fiumanism and its question added; R71; R86: four pro cells removed; R87: two moved to the anti tree
+ assert.equal(pos.size,203); // R96: q_examinations added; R95: two removed with Futarchy; R92: +1; R89: Fiumanism and its question added; R71; R86: four pro cells removed; R87: two moved to the anti tree
  const sf=pos.get('question:q_stateFunctions'),ab=pos.get('question:q_abolish');
  assert.equal(Math.max(Math.abs(sf.column-ab.column),Math.abs(sf.row-ab.row)),1);
- assert.equal(layout.pro.crossings,3); // R71 relayout; R82: +1
+ assert.equal(layout.pro.crossings,2); // R71 relayout; R82: +1
 });

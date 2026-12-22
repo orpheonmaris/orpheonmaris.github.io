@@ -8,8 +8,8 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R82: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(data.version, 'U1.158');
+  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
 });
 test('R82: ecology and women’s questions come before the basic-needs question', () => {
@@ -28,5 +28,5 @@ test('R82: the Jacobinism clause names both route questions', () => {
 test('R82: moved cells and crossings', () => {
   const at = k => layout.pro.cells.find(c => c.key === k);
   for (const [k, x, y] of []) assert.deepEqual /* R89: both cells re-placed */([at(k).column, at(k).row], [x, y], k); // R86: the other R82 cells moved again or were removed
-  assert.equal(layout.pro.crossings,3);
+  assert.equal(layout.pro.crossings,2);
 });

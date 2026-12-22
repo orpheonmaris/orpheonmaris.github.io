@@ -8,8 +8,8 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R87: edition and counts', () => {
-  assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(data.version, 'U1.158');
+  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
 });
 test('R87: Nazi maoism is in the anti-property tree', () => {
@@ -37,7 +37,7 @@ test('R87: reworded questions and explanations', () => {
   assert.match(g.q_religiousHeritage.explanation, /privileges the majority faith/);
   assert.doesNotMatch(g.q_stateFunctions.explanation, /public services/);
   assert.match(paths.get('National distributism'), /q_total=No > q_natDist=Yes$/);
-  assert.match(paths.get('Peronism'), /q_natDist=No > q_corpo=Yes > q_labourMovement=Yes$/);
+  assert.match(paths.get('Peronism'), /q_investment=Private firms under national plans > q_labourMovement=Yes$/ /* R96 */);
 });
 test('R87: layout adjacency and crossings', () => {
   for (const side of ['pro', 'anti']) {
@@ -47,5 +47,5 @@ test('R87: layout adjacency and crossings', () => {
       assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1, c.key);
     }
   }
-  assert.equal(layout.pro.crossings,3); assert.equal(layout.anti.crossings,1);
+  assert.equal(layout.pro.crossings,2); assert.equal(layout.anti.crossings,1);
 });

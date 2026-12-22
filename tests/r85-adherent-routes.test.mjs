@@ -8,9 +8,9 @@ const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 
 test('R85: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
-  assert.equal(paths.size, 217); assert.equal(Object.keys(g).length,201);
+  assert.equal(data.version, 'U1.158');
+  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(paths.size, 217); assert.equal(Object.keys(g).length,202);
 });
 test('R85: the conservative welfare question asks about broad social protection', () => {
   assert.equal(g.q_safetyNet.question, 'Should the state provide broad social protection beyond a minimal safety net?');
@@ -44,5 +44,5 @@ test('R85: layout adjacency and crossings', () => {
     assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1);
   }
   assert.ok(!at.has('question:q_nsCulturalRevolt'));
-  assert.equal(layout.anti.crossings,1); assert.equal(layout.pro.crossings,3);
+  assert.equal(layout.anti.crossings,1); assert.equal(layout.pro.crossings,2);
 });

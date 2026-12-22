@@ -8,12 +8,12 @@ const FAMILY = 'National-authoritarian';
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R74: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, { ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54 });
+  assert.equal(data.version, 'U1.158');
+  assert.deepEqual(data.counts, { ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54 });
 });
 test('R74: every card in the family meets C4', () => {
   const fam = Object.entries(I).filter(([, v]) => v.family === FAMILY);
-  assert.equal(fam.length, 31);
+  assert.equal(fam.length, 30); // R96: Peronism to Other pro-property
   for (const [n, v] of fam) {
     assert.ok(v.quote && v.author && v.description, n);
     assert.ok(src(v.quoteSource), n + ' quoteSource');

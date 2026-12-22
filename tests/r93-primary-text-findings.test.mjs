@@ -7,8 +7,8 @@ const g = data.graph, I = data.ideologies;
 const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R93: edition and counts', () => {
-  assert.equal(data.version, 'U1.157');
-  assert.deepEqual(data.counts, {ideologies:217,questions:201,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
+  assert.equal(data.version, 'U1.158');
+  assert.deepEqual(data.counts, {ideologies:217,questions:202,routes:217,shared:111,quarkOnly:12,leftOnly:40,curated:54});
   assert.equal(paths.size, 217);
   for (const q of ['q_massparty','q_corpoFocus','q_traditionalMorality']) assert.equal(g[q], undefined, q);
 });
@@ -19,7 +19,7 @@ test('R93: Marx, Kautsky and Bauer split on the state machinery', () => {
 });
 test('R93: Yellow socialism is elected, State corporatism direct', () => {
   assert.match(paths.get('Yellow socialism'), /q_stateFunctions=Elected representatives > .*q_needs=No > q_workerOwnership=Yes$/);
-  assert.match(paths.get('State corporatism'), /q_corpo=Yes > q_labourMovement=No$/ /* R95 */);
+  assert.match(paths.get('State corporatism'), /q_natDist=No > q_corpo=Yes$/ /* R96 */);
 });
 test('R93: Social conservatism before the welfare question', () => {
   assert.match(paths.get('Social conservatism'), /q_liberalPriority=Traditional social norms > q_publicMorality=Yes$/ /* R95 */);
@@ -37,5 +37,5 @@ test('R93: layouts adjacent', () => {
     for (const c of layout[side].cells) if (c.key.startsWith('question:')) for (const ch of g[c.key.slice(9)].choices) {
       const o = at.get(ch.type === 'question' ? 'question:' + ch.id : 'result:' + ch.ideology); assert.ok(o, c.key);
       assert.equal(Math.max(Math.abs(o.column - c.column), Math.abs(o.row - c.row)), 1, c.key); } }
-  assert.equal(layout.pro.crossings, 3); assert.equal(layout.anti.crossings, 1);
+  assert.equal(layout.pro.crossings,2); assert.equal(layout.anti.crossings, 1);
 });

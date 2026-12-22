@@ -15,7 +15,7 @@ walk(data.start);
 const answer=(name,id)=>paths.get(name)?.find(([q])=>q===id)?.[1];
 const members=(id)=>[...paths.keys()].filter(n=>answer(n,id)!==undefined);
 test('the current graph has 217 unique results and 200 questions',()=>{
- assert.equal(data.version,'U1.157');assert.equal(paths.size,217);assert.equal(reached.size,201);
+ assert.equal(data.version,'U1.158');assert.equal(paths.size,217);assert.equal(reached.size,202);
  assert.deepEqual([...reached].sort(),Object.keys(data.graph).sort());
  assert.deepEqual([...paths.keys()].sort(),Object.keys(data.ideologies).sort());
 });
@@ -26,7 +26,7 @@ test('the yes/no state gateway now reaches all 110 pro-property state and statel
 });
 test('the elected, leader and sovereign branches preserve distinct outcomes',()=>{
  const counts=Object.fromEntries(['Elected representatives','One powerful leader','Monarchs or ruling elites'].map(label=>[label,members('q_stateFunctions').filter(n=>answer(n,'q_stateFunctions')===label).length]));
- assert.deepEqual(counts,{'Elected representatives':43,'One powerful leader':26,'Monarchs or ruling elites':29} /* R95: Neosocialism to elected, Futarchy removed; R93: Yellow socialism to elected; R92: Stratocracy, World State to elites; Schmittianism to leader */); // R86: Green politics and Liberal feminism removed; R71: +10, +2, +3; // R62: Stakeholder capitalism moved; R63: Combatocracy removed; R64: State capitalism moved; R65: Mesoconservatism removed
+ assert.deepEqual(counts,{'Elected representatives':44,'One powerful leader':25,'Monarchs or ruling elites':29} /* R96: Peronism to elected; R95: Neosocialism to elected, Futarchy removed; R93: Yellow socialism to elected; R92: Stratocracy, World State to elites; Schmittianism to leader */); // R86: Green politics and Liberal feminism removed; R71: +10, +2, +3; // R62: Stakeholder capitalism moved; R63: Combatocracy removed; R64: State capitalism moved; R65: Mesoconservatism removed
 });
 test('R42 minarchy evidence remains available as an historical audit',()=>{
  assert.equal(historic.classification_status,'OPEN — not independently certified');
