@@ -8,7 +8,7 @@ const FAMILY = 'Other pro-property';
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R75: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.166');
+  assert.equal(data.version, 'U1.167');
   assert.deepEqual(data.counts, { ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53 });
 });
 test('R75: every card in the family meets C4', () => {
@@ -22,7 +22,7 @@ test('R75: every card in the family meets C4', () => {
 });
 test('R75: corrected and replaced quotations', () => {
   assert.match(I['Left-rothbardianism'].quote, /^Libertarianism is rejected by the modern Left — /);
-  assert.match(I['Scholar-bureaucracy'].quote, /^To govern means to rectify\./);
+  assert.match(I['Scholar-bureaucracy'].quote, /^The student, having completed his learning,/); // R105
   for (const n of ['Hoppeanism', 'Archeofuturism', 'Landian Accelerationism'])
     assert.ok(rec.quotationsReplacedOrCorrected[n], n);
 });

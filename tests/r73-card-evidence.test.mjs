@@ -8,7 +8,7 @@ const FAMILY = 'Liberal, conservative & corporatist';
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R73: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.166');
+  assert.equal(data.version, 'U1.167');
   assert.deepEqual(data.counts, { ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53 });
 });
 test('R73: every card in the family meets C4', () => {
@@ -23,7 +23,7 @@ test('R73: every card in the family meets C4', () => {
 test('R73: corrected and replaced quotations', () => {
   assert.match(I['Classical conservatism'].quote, /to what port we steer\.$/);
   assert.match(I['Social liberalism'].quote, /Necessitous men are not free men/);
-  assert.match(I['Distributism'].quote, /treachery to comrades/);
+  assert.match(I['Distributism'].quote, /^Property is merely the art of the democracy\./); // R105
   assert.equal(I['Georgism'].quote, 'It is not necessary to confiscate land; it is only necessary to confiscate rent.');
   for (const n of ['Bismarckism', 'Tripartite corporatism', 'National liberalism', 'Ordoliberalism'])
     assert.ok(rec.quotationsReplacedOrCorrected[n], n);

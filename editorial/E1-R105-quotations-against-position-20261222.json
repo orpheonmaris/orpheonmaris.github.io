@@ -1,0 +1,325 @@
+{
+ "edition": "U1.167",
+ "round": "R105",
+ "date": "2026-12-22",
+ "basedOn": "U1.166",
+ "title": "Quotations against their own position, and the open explanations",
+ "request": "The user wrote: “‘Next would be R105.’ Do this now.” R105 had been named as checking whether cards quote an author against their own position, finishing the five open explanations, and testing the route to Ego-Communism against the second half of The Right To Be Greedy.",
+ "status": "private draft, not published",
+ "scope": "Eleven cards changed: nine new quotations, one description that now limits what its author speaks for, and one description source. One explanation reworded. No question, answer, route or placement changes.",
+ "method": "All 202 quotations were read against the answers that lead to their results, and authors quoted on more than one card were compared for opposite answers. Only the suspect ones were then checked in their texts; the others were not re-read this round.",
+ "cardsChanged": {
+  "Ego-Communism": {
+   "before": {
+    "quote": "Greed in its fullest sense is the only possible basis of communist society.",
+    "author": "For Ourselves (1974)",
+    "description": "Communism grounded in egoism. The Right To Be Greedy, written by the group For Ourselves in 1974, starts from Max Stirner’s egoism but argues that other people are part of each person’s wealth, so that sharing enriches the one who shares. Stirner himself rejected communism.",
+    "quoteSource": {
+     "label": "For Ourselves, The Right To Be Greedy (1974), thesis 1",
+     "url": "https://theanarchistlibrary.org/library/for-ourselves-the-right-to-be-greedy-theses-on-the-practical-necessity-of-demanding-everything",
+     "citation": "For Ourselves, The Right To Be Greedy: Theses on the Practical Necessity of Demanding Everything (1974), thesis 1, The Anarchist Library.",
+     "note": "Replaces Stirner’s “…in short, the society is sacred, the union your own…”. In that section Stirner sets his union against society and argues against communism, so the line did not speak for this result. He is now quoted on the Individualist Anarchism card instead."
+    },
+    "descriptionSource": {
+     "label": "For Ourselves, The Right To Be Greedy (1974)",
+     "url": "https://theanarchistlibrary.org/library/for-ourselves-the-right-to-be-greedy-theses-on-the-practical-necessity-of-demanding-everything",
+     "citation": "Theses 11, 39 and 66 (one person’s gain enriches others; the other person as part of one’s wealth), 42 (Stirner’s “Nothing is more to me than myself” as a starting point, and his failure to see that the self is made with others) and 45 (“communist egoism” as the synthesis of individualism and collectivism).",
+     "note": "The first half of the text was read. Last sentence: Stirner, The Ego and His Own, trans. Byington (1907), on communism as “still more horrible” in the power it gives the collectivity (Project Gutenberg 34580, read in a full copy)."
+    }
+   },
+   "after": {
+    "quote": "With the abolition of private property, then, we shall have true, beautiful, healthy Individualism.",
+    "author": "Oscar Wilde",
+    "description": "Communism for the sake of the individual: goods are held in common so that each person can live freely, with no government over them. Oscar Wilde argued for this in 1891. The “communist egoists” of the group For Ourselves (1974) drew on Max Stirner as well, but accepted a transitional power of workers’ councils. Stirner himself rejected communism.",
+    "quoteSource": {
+     "label": "Wilde, The Soul of Man under Socialism (1891)",
+     "url": "https://www.gutenberg.org/ebooks/1017",
+     "citation": "Oscar Wilde, “The Soul of Man under Socialism” (1891), Project Gutenberg 1017.",
+     "note": "Wording read in a full copy of the Gutenberg text. Replaces “Greed in its fullest sense is the only possible basis of communist society” (For Ourselves, The Right To Be Greedy, 1974), whose authors defend a dictatorship of the proletariat through workers’ councils."
+    },
+    "descriptionSource": {
+     "label": "Wilde, The Soul of Man under Socialism (1891)",
+     "url": "https://www.gutenberg.org/ebooks/1017",
+     "citation": "Wilde, on common property (“converting private property into public wealth”), on government (“the State must give up all idea of government”) and on its aim (“Individualism, then, is what through Socialism we are to attain to”).",
+     "note": "Wilde did not use the name of this result. The sentence on For Ourselves follows The Right To Be Greedy (1974), theses 42 and 45 and its notes on workers’ councils (The Anarchist Library). The last sentence follows Stirner, The Ego and His Own, on communism (Project Gutenberg 34580)."
+    }
+   },
+   "why": "R104 gave this card a line from The Right To Be Greedy. The second half of that text, read this round, defends a dictatorship of the proletariat exercised by workers’ councils, so its authors would leave this route at the question on a transitional power. Wilde’s essay fits the whole route: no authoritarian socialism, no government, and common property for the sake of the individual."
+  },
+  "Democratic socialism": {
+   "before": {
+    "quote": "Socialism without democracy is pseudo-socialism, just as democracy without socialism is pseudo-democracy.",
+    "author": "Wilhelm Liebknecht",
+    "quoteSource": {
+     "label": "Liebknecht, On the Political Position of Social-Democracy (1869, revised 1889)",
+     "url": "https://www.marxists.org/archive/liebknecht-w/1889/political-position.htm",
+     "citation": "Wilhelm Liebknecht, Über die politische Stellung der Sozialdemokratie (1869; 1889 edition), English text from the Moscow edition of 1958, Marxists Internet Archive.",
+     "note": "The quotation previously on this card could not be traced and has been replaced."
+    },
+    "descriptionSource": {
+     "label": "Liebknecht, On the Political Position of Social-Democracy",
+     "url": "https://www.marxists.org/archive/liebknecht-w/1889/political-position.htm",
+     "citation": "The same work, on the relation between socialism and democracy.",
+     "note": "Only the quoted sentence was checked word for word."
+    }
+   },
+   "after": {
+    "quote": "…create the first socialist society built according to a democratic, pluralistic and libertarian model.",
+    "author": "Salvador Allende (1971)",
+    "quoteSource": {
+     "label": "Allende, first annual message to Congress (21 May 1971)",
+     "url": "https://www.marxists.org/archive/allende/1970/september/20.htm",
+     "citation": "Salvador Allende, first annual message to the National Congress of Chile, 21 May 1971; English text at the Marxists Internet Archive.",
+     "note": "The page is filed under 1970; the date follows the archive’s Spanish text of the same message. Translator not named. Replaces Wilhelm Liebknecht’s “Socialism without democracy is pseudo-socialism…”, from a pamphlet that rejects the parliamentary road."
+    },
+    "descriptionSource": {
+     "label": "Allende, first annual message to Congress (21 May 1971)",
+     "url": "https://www.marxists.org/archive/allende/1970/september/20.htm",
+     "citation": "The same message: legality and institutional order as “inseparable from a socialist regime”, freedom for the opposition, and a change in “the relations of ownership” in place of capitalism."
+    }
+   },
+   "why": "Liebknecht’s pamphlet says the question of socialism “cannot be decided in parliament” and treats elections mainly as propaganda. This route requires elections and parliamentary rules. Allende describes a break with capitalism won and carried through by legal, pluralist means."
+  },
+  "Social distributism": {
+   "before": {
+    "quote": "To be smart enough to get all that money you must be dull enough to want it.",
+    "author": "Gilbert Keith Chesterton",
+    "quoteSource": {
+     "label": "Chesterton, “The Miser and His Friends”, A Miscellany of Men (1912)",
+     "url": "https://gutenberg.org/files/2015/2015-h/2015-h.htm",
+     "citation": "G. K. Chesterton, “The Miser and His Friends”, in A Miscellany of Men (London: Methuen; New York: Dodd, Mead, 1912); Project Gutenberg 2015.",
+     "note": "Replaces the better-known variant, which Chesterton gives to the character Muscari in “The Paradise of Thieves” (The Wisdom of Father Brown, 1914)."
+    },
+    "descriptionSource": {
+     "label": "Belloc, The Servile State (1912)",
+     "url": "https://gutenberg.org/files/64882/64882-h/64882-h.htm",
+     "citation": "Hilaire Belloc, The Servile State (1912), on the Distributive State.",
+     "note": "A composite label: the unconditional guarantee of basic needs is the sorter’s addition to classical distributism, not Belloc’s programme."
+    }
+   },
+   "after": {
+    "quote": "The majority must somehow become owners, or at least in part, of the instruments of production.",
+    "author": "National Catholic War Council (1919)",
+    "quoteSource": {
+     "label": "National Catholic War Council, Program of Social Reconstruction (1919)",
+     "url": "https://evangelizationstation.com/oldsite/htm_html/Moral%20Theology/Social%20Justice%20and%20Peace/program_of_social_reconstruction.htm",
+     "citation": "Administrative Committee of the National Catholic War Council, Program of Social Reconstruction, 12 February 1919, paragraph 36; written by John A. Ryan.",
+     "note": "The sentence speaks of the majority of workers, who should not “remain mere wage-earners”. Replaces G. K. Chesterton’s “To be smart enough to get all that money you must be dull enough to want it.”"
+    },
+    "descriptionSource": {
+     "label": "National Catholic War Council, Program of Social Reconstruction (1919)",
+     "url": "https://evangelizationstation.com/oldsite/htm_html/Moral%20Theology/Social%20Justice%20and%20Peace/program_of_social_reconstruction.htm",
+     "citation": "The same programme: ownership “by individuals, not by the state” (paragraph 36), public insurance against illness, invalidity, unemployment and old age (paragraph 25), and a decent livelihood as the worker’s right (paragraph 40).",
+     "note": "The programme ties its guarantees mainly to workers. The fully unconditional guarantee is the sorter’s boundary."
+    }
+   },
+   "why": "Chesterton’s line on money says nothing about guaranteed needs, and Belloc, his fellow distributist, attacked state insurance in The Servile State. The 1919 programme joins both halves of this result: workers as owners, and public insurance."
+  },
+  "Distributism": {
+   "before": {
+    "quote": "Men feel that the cruelty to the poor is a kind of cruelty to animals. They never feel that it is injustice to equals; nay, it is treachery to comrades.",
+    "author": "Gilbert Keith Chesterton",
+    "quoteSource": {
+     "label": "Chesterton, Charles Dickens: A Critical Study (1906), ch. XI",
+     "url": "https://gutenberg.org/files/68682/68682-h/68682-h.htm",
+     "citation": "G. K. Chesterton, Charles Dickens: A Critical Study (New York: Dodd, Mead, 1906), chapter XI, “On the Alleged Optimism of Dickens”, p. 277; Project Gutenberg 68682.",
+     "note": "Corrects the card’s earlier wording and restores the closing clause."
+    }
+   },
+   "after": {
+    "quote": "Property is merely the art of the democracy. It means that every man should have something that he can shape in his own image, as he is shaped in the image of heaven.",
+    "author": "Gilbert Keith Chesterton",
+    "quoteSource": {
+     "label": "Chesterton, What’s Wrong with the World (1910)",
+     "url": "https://www.gutenberg.org/ebooks/1717",
+     "citation": "G. K. Chesterton, What’s Wrong with the World (1910), Part One, chapter VI, “The Enemies of Property”; Project Gutenberg 1717.",
+     "note": "Wording read in a full copy of the Gutenberg text. Replaces “Men feel that the cruelty to the poor is a kind of cruelty to animals…” from his study of Dickens."
+    }
+   },
+   "why": "The old line, from a book on Dickens, is about cruelty to the poor. This one is about property, which is what the result is about."
+  },
+  "National distributism": {
+   "before": {
+    "quote": "If you don’t see the use of it, I certainly won’t let you clear it away. Go away and think. Then, when you can come back and tell me that you do see the use of it, I may allow you to destroy it.",
+    "author": "Gilbert Keith Chesterton",
+    "quoteSource": {
+     "label": "Chesterton, The Thing (1929), “The Drift from Domesticity”",
+     "url": "https://www.chesterton.org/taking-a-fence-down/",
+     "citation": "G. K. Chesterton, The Thing (1929), chapter “The Drift from Domesticity”. Passage as given by the American Chesterton Society; page numbers were not checked.",
+     "note": "Replaces the common paraphrase “Don’t ever take a fence down until you know why it was put up.”, which condenses this passage and is not Chesterton’s wording."
+    }
+   },
+   "after": {
+    "quote": "If we are to save property, we must distribute property, almost as sternly and sweepingly as did the French Revolution. If we are to preserve the family we must revolutionize the nation.",
+    "author": "Gilbert Keith Chesterton",
+    "quoteSource": {
+     "label": "Chesterton, What’s Wrong with the World (1910)",
+     "url": "https://www.gutenberg.org/ebooks/1717",
+     "citation": "G. K. Chesterton, What’s Wrong with the World (1910), Part Five, chapter III, “The Dreadful Duty of Gudge”; Project Gutenberg 1717.",
+     "note": "Wording read in a full copy of the Gutenberg text. Chesterton speaks for the distribution of property, not for a strongman regime. Replaces his passage on the fence, from The Thing (1929)."
+    }
+   },
+   "why": "The fence passage is about reform in general. This one asks for a sweeping distribution of property for the sake of the family, which is the point of the result. The strongman frame is still the sorter’s own, as the card says."
+  },
+  "Distributist Reactionaryism": {
+   "before": {
+    "description": "Restoration of a traditional monarchical and religious order combined with widely distributed productive property in families, small producers and guilds.",
+    "quoteSource": {
+     "label": "Belloc, The Servile State (1912), title page",
+     "url": "https://gutenberg.org/files/64882/64882-h/64882-h.htm",
+     "citation": "Hilaire Belloc, The Servile State (London and Edinburgh: T. N. Foulis, 1912), epigraph on the title page; Project Gutenberg text.",
+     "note": "Belloc speaks here only for the restoration of widely held property."
+    }
+   },
+   "after": {
+    "description": "Restoration of a traditional monarchical and religious order combined with widely distributed productive property in families, small producers and guilds. Hilaire Belloc, quoted here, speaks only for the property half: he defended the political theory of the French Revolution.",
+    "quoteSource": {
+     "label": "Belloc, The Servile State (1912), title page",
+     "url": "https://gutenberg.org/files/64882/64882-h/64882-h.htm",
+     "citation": "Hilaire Belloc, The Servile State (London and Edinburgh: T. N. Foulis, 1912), epigraph on the title page; Project Gutenberg text.",
+     "note": "Belloc speaks here only for the restoration of widely held property. In The French Revolution (1911) he writes of its political theory: “It is universal, it is eternal, and it is true” (Project Gutenberg 35215)."
+    }
+   },
+   "why": "Belloc is quoted for a result about undoing the Revolution, but his book The French Revolution calls its political theory “universal”, “eternal” and “true”. No sourced replacement was found, so the card now says plainly that he speaks for the property half only."
+  },
+  "Syndicalism": {
+   "before": {
+    "quote": "Socialism, i.e., revolutionary syndicalism, is a philosophy of the producers.",
+    "author": "Édouard Berth",
+    "quoteSource": {
+     "label": "Berth, “Anarchism and Syndicalism” (1908)",
+     "url": "https://libcom.org/article/anarchism-and-syndicalism-edouard-berth",
+     "citation": "Édouard Berth, “Anarchisme et syndicalisme” (1908), English translation on libcom.org.",
+     "note": "Translator not named. The quotation previously on this card could not be traced and has been replaced."
+    }
+   },
+   "after": {
+    "quote": "…the syndicat, now a group of resistance, will be in the future the group of production and of distribution, the basis of social organization.",
+    "author": "Charter of Amiens (1906)",
+    "quoteSource": {
+     "label": "C.G.T., Charter of Amiens (1906), in Levine, Syndicalism in France",
+     "url": "https://www.gutenberg.org/ebooks/41068",
+     "citation": "Resolution of the Congress of Amiens of the Confédération Générale du Travail, October 1906, in English in Louis Levine, Syndicalism in France (1914), Project Gutenberg 41068.",
+     "note": "“Syndicat” is the French word for a union. Wording read in a full copy of the Gutenberg text. Replaces Édouard Berth’s “Socialism, i.e., revolutionary syndicalism, is a philosophy of the producers.”"
+    }
+   },
+   "why": "The C.G.T.’s own charter states the position, including the unions as the basis of the future society and their independence from every party and school. Berth’s line only names a philosophy."
+  },
+  "Scholar-bureaucracy": {
+   "before": {
+    "quote": "To govern means to rectify. If you lead on the people with correctness, who will dare not to be correct?",
+    "author": "Confucius",
+    "quoteSource": {
+     "label": "Analects XII.17 (trans. James Legge)",
+     "url": "https://www.international.ucla.edu/ccs/article/18487",
+     "citation": "Confucius, Analects, book XII, chapter 17, in James Legge’s translation (The Chinese Classics, 1861; rev. 1893); UCLA Center for Chinese Studies text.",
+     "note": "Replaces D. C. Lau’s copyrighted translation of the same passage with Legge’s public-domain one."
+    }
+   },
+   "after": {
+    "quote": "The student, having completed his learning, should apply himself to be an officer.",
+    "author": "Zixia, in the Analects",
+    "quoteSource": {
+     "label": "Analects XIX.13 (trans. James Legge)",
+     "url": "https://www.gutenberg.org/ebooks/3330",
+     "citation": "Zixia (Legge: Tsze-hsia), a disciple of Confucius, Analects, book XIX, chapter 13, trans. James Legge, The Chinese Classics; Project Gutenberg 3330.",
+     "note": "Wording read in a full copy of the Gutenberg text. The saying is older than the examinations. Replaces Analects XII.17 (“To govern means to rectify…”)."
+    }
+   },
+   "why": "Confucius’s line is about ruling by example, and examinations for office came centuries after him. Zixia’s saying in the same book is about learning as the way into office."
+  },
+  "Social georgism": {
+   "before": {
+    "quote": "…he is the only animal whose desires increase as they are fed; the only animal that is never satisfied.",
+    "author": "Henry George",
+    "quoteSource": {
+     "label": "George, Progress and Poverty (1879), Book II, ch. 3",
+     "url": "https://standardebooks.org/ebooks/henry-george/progress-and-poverty/text/chapter-2-3",
+     "citation": "Henry George, Progress and Poverty (1879), Book II, chapter 3, “Inferences from Analogy”; Standard Ebooks text.",
+     "note": "Corrects the card’s earlier wording, which began “Man is…”."
+    }
+   },
+   "after": {
+    "quote": "This revenue arising from the common property could be applied to the common benefit, as were the revenues of Sparta.",
+    "author": "Henry George",
+    "quoteSource": {
+     "label": "George, Progress and Poverty (1879), Book IX, ch. IV",
+     "url": "https://www.gutenberg.org/ebooks/55308",
+     "citation": "Henry George, Progress and Poverty (1879), Book IX, chapter IV, on the changes that land-value taxation would bring; Project Gutenberg 55308.",
+     "note": "Wording read in a full copy of the Gutenberg text. George goes on to public baths, libraries, universities, and heat and light at public expense. Replaces “…he is the only animal whose desires increase as they are fed…”."
+    }
+   },
+   "why": "The old line, on human desires, comes from George’s argument against Malthus. This one is about spending land rent on common benefits, which is the point of the result."
+  },
+  "Progressive liberalism": {
+   "before": {
+    "quote": "Democracy has to be born anew every generation, and education is its midwife.",
+    "author": "John Dewey",
+    "quoteSource": {
+     "label": "Dewey, “The Need of an Industrial Education in an Industrial Democracy” (1916)",
+     "url": "https://www.hanahauoli.org/pdc-blogposts/2025/deweytee",
+     "citation": "John Dewey, “The Need of an Industrial Education in an Industrial Democracy”, Manual Training and Vocational Education 17 (1916); in Jo Ann Boydston, ed., The Middle Works, 1899–1924, vol. 10 (Carbondale: Southern Illinois University Press, 1980), pp. 137–143 (the sentence falls on pp. 138–139). The linked page reproduces a scan of the source.",
+     "note": "The quotation is often misattributed to Democracy and Education (1916)."
+    }
+   },
+   "after": {
+    "quote": "I strongly urged the inauguration of a system of thoroughgoing and drastic Governmental regulation and control over all big business combinations engaged in inter-State industry.",
+    "author": "Theodore Roosevelt",
+    "quoteSource": {
+     "label": "Roosevelt, An Autobiography (1913), ch. XII",
+     "url": "https://www.gutenberg.org/ebooks/3335",
+     "citation": "Theodore Roosevelt, An Autobiography (1913), chapter XII, “The Big Stick and the Square Deal”; Project Gutenberg 3335.",
+     "note": "Wording read in a full copy of the Gutenberg text. Replaces John Dewey’s “Democracy has to be born anew every generation, and education is its midwife.”"
+    }
+   },
+   "why": "Dewey’s line is about education. Roosevelt states the result’s own test, extensive public regulation of business."
+  },
+  "Neosocialism": {
+   "before": {
+    "descriptionSource": {
+     "label": "Desan, Order, Authority, Nation (Cambridge University Press)",
+     "url": "https://www.cambridge.org/core/books/order-authority-nation/introduction/7B16AA05BFFDB29EE4FD1138F327EC3C",
+     "citation": "Mathieu Hikaru Desan’s study of French neo-socialism, its 1933 split from the SFIO and its planist and national programme.",
+     "note": "The voters’ approval follows Marcel Déat, Perspectives socialistes (1930): opinion must know the programme, discuss it and have “sanctionné de son vote”; legality is not to be put “en vacances”. Excerpt at L’histoire socialiste (https://histoire-socialiste.over-blog.fr/article-marcel-deat-perspectives-socialistes-1930-89731048.html)."
+    }
+   },
+   "after": {
+    "descriptionSource": {
+     "label": "Déat, Perspectives socialistes (1930), extracts",
+     "url": "https://histoire-socialiste.over-blog.fr/article-marcel-deat-perspectives-socialistes-1930-89731048.html",
+     "citation": "Marcel Déat, Perspectives socialistes (1930): an intermediate regime rather than a revolution, with power socialized first, then profit, then property; a wide anticapitalist rally that includes the middle classes; and a programme approved by vote.",
+     "note": "The 1933 split and the national framework follow Mathieu Hikaru Desan, Order, Authority, Nation (Cambridge University Press, 2026), whose open page now shows only a summary of the introduction."
+    }
+   },
+   "why": "The Cambridge page behind this description now shows readers only a summary. Déat’s own text, which can be opened, supports the central claim: an intermediate regime reached by stages, with the voters’ approval."
+  }
+ },
+ "explanationsChanged": {
+  "q_civilizationalPriority": {
+   "before": "Civilizational unity means joining peoples with a shared history and culture in one large political bloc. Choose what that bloc is chiefly for: ending capitalist ownership and class rule, or restoring the strength and reach of a great state.",
+   "after": "Civilizational unity means joining peoples with a shared history and culture in one large political bloc. Choose what that bloc is chiefly for: building socialism, at home and abroad, or restoring the strength and reach of a great state.",
+   "why": "Smirnov’s article presents the left Eurasians’ aim as socialism, for Russia-Eurasia and internationally. It does not discuss class rule, which the old wording named.",
+   "basis": "Read this round: Nikolay Smirnov, “Left-Wing Eurasianism and Postcolonial Theory”, e-flux journal 97 (2019). The left Eurasians’ own writings were read only as he quotes them."
+  }
+ },
+ "confirmedUnchanged": {
+  "q_planPurpose": "Read this round: extracts of Déat, Perspectives socialistes (1930): an intermediate regime by stages, not a revolution.",
+  "q_investment": "Read this round: the 2013 Temasek speech: the state is sole shareholder, the company runs on commercial principles, and the government does not direct its investments."
+ },
+ "partlySettled": {
+  "q_transition": "The Arusha Declaration (search extracts) requires a government elected and led by peasants and workers, which supports Ujamaa under Election. The Chávez speech on the 21st-century socialism card does not say how the change should come."
+ },
+ "stillOpen": {
+  "q_revolution": "The Turkish encyclopedia entry on Kemalism now needs a script-running browser and could not be read.",
+  "Libertarian socialism": "Its author, Rocker, also speaks for Anarcho-syndicalism, and in that same book gives the unions the future economy, which this route denies. Guillaume’s “Ideas on Social Organization” (1876) fits the last question, since each community decides its own method of distribution, but he also builds production on industrial federations. No clearly better quotation was found.",
+  "Distributist Reactionaryism": "The best candidate is René de La Tour du Pin, a legitimist who wanted property spread and occupational bodies restored. His own words were not found this round.",
+  "Dirigism and Gaullism": "Both quote de Gaulle, though their routes answer the question on inherited traditions differently. Each quotation fits its own card.",
+  "Fascist Futurism and Political Futurism": "Both quote Marinetti, from 1924 and 1909, though their routes differ on private property. Not checked."
+ },
+ "reviewedAndKept": "Aristotle, Plato and Evola also appear on more than one card. Aristotle and Plato describe several constitutions, and the two Evola cards follow different periods. Fred Foldvary argues for both of his results.",
+ "limits": [
+  "Web pages were read through a page reader that answers questions about a page. Wilde, Chesterton, George, Roosevelt, Belloc, Legge’s Analects and Levine were read in full-text copies at the passages concerned, Wilde’s essay in long stretches; none was read from cover to cover.",
+  "The Program of Social Reconstruction joins ownership to public insurance, but not to an unconditional guarantee.",
+  "Allende’s message is quoted from an English text whose translator is not named. His opponents in Congress later accused his government of breaking the constitution; that dispute was not looked up this round, and the card describes his stated programme."
+ ]
+}

@@ -6,7 +6,7 @@ const css=fs.readFileSync(new URL('../ideosorter.css',import.meta.url),'utf8');
 const I=data.ideologies;
 test('R61 attributions',()=>{
   assert.equal(I['Theocracy'].author,'Flavius Josephus');
-  assert.equal(I['Ego-Communism'].quote,'Greed in its fullest sense is the only possible basis of communist society.'); // R104: Stirner argues against communism in that section
+  assert.equal(I['Ego-Communism'].quote,'With the abolition of private property, then, we shall have true, beautiful, healthy Individualism.'); // R105: Wilde; R104: Stirner argues against communism in that section
   assert.equal(I['Liberal conservatism'].author,'Margaret Thatcher');
   for(const n of ['Theocracy','Ego-Communism','Liberal conservatism']) assert.ok(I[n].quoteSource?.url);
 });

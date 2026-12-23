@@ -5,7 +5,7 @@ const data = JSON.parse(fs.readFileSync(new URL('../data/quiz-data.json', import
 const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R102-shorter-explanations-20261222.json', import.meta.url)));
 const g = data.graph;
 test('R102: edition and counts', () => {
-  assert.equal(data.version, 'U1.166');
+  assert.equal(data.version, 'U1.167');
   assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
 });
 test('R102: no explanation is longer than 260 characters', () => {

@@ -17,7 +17,7 @@ test('R103: the 37 added explanations are live, recorded and reasoned', () => {
   assert.equal(Object.keys(rec.explanationsAdded).length, 37);
   assert.equal(new Set(Object.values(rec.explanationsAdded)).size, 35);
   for (const [q, t] of Object.entries(rec.explanationsAdded)) {
-    if (!['q_authWelf','q_fascistInstitution','q_freeParliament','q_nsCommunalInsurrection','q_nsCommunistSharing','q_artisticBreak','q_armedCaliphate'].includes(q)) assert.equal(g[q].explanation, t, q); // R104 reworded seven after reading their sources
+    if (!['q_authWelf','q_fascistInstitution','q_freeParliament','q_nsCommunalInsurrection','q_nsCommunistSharing','q_artisticBreak','q_armedCaliphate','q_civilizationalPriority'].includes(q)) assert.equal(g[q].explanation, t, q); // R104 reworded seven after reading their sources; R105 one
     assert.ok(rec.reasons[q].readTwoWays && rec.reasons[q].basis, q);
   }
 });
