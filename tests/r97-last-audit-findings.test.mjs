@@ -8,7 +8,7 @@ const g = data.graph, I = data.ideologies;
 const paths = new Map();
 (function walk(q, p) { for (const c of g[q].choices) { const s = [...p, `${q}=${c.label}`]; if (c.type === 'result') paths.set(c.ideology, s.join(' > ')); else walk(c.id, s); } })(data.start, []);
 test('R97: edition and counts', () => {
-  assert.equal(data.version, 'U1.167');
+  assert.equal(data.version, 'U1.168');
   assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
   for (const q of ['q_authSoc','q_economicBodies']) assert.equal(g[q], undefined, q);
 });
@@ -32,7 +32,7 @@ test('R97: explanations and cards', () => {
   assert.match(I['Communization (Chuang)'].description, /mode of production of its own/);
   assert.match(I['Italian Left-Communism (Programma)'].description, /2023/);
   assert.match(I['Italian Left-Communism (Battaglia)'].description, /Rosa Luxemburg, not Lenin/);
-  assert.match(I['Schmittianism'].descriptionSource.note, /pp\. 5–15/);
+  assert.match(I['Schmittianism'].descriptionSource.citation, /pp\. 5–15/);
 });
 test('R97: anti layout is complete and adjacent', () => {
   const side = layout.anti; const at = new Map(side.cells.map(c => [c.key, c]));

@@ -13,7 +13,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R65 edition and counts',()=>{
- assert.equal(data.version,'U1.167');
+ assert.equal(data.version,'U1.168');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared,data.counts.leftOnly],[216,216,201,111,40]);
  assert.equal(Object.keys(I).length,216);assert.equal(paths.size,216);assert.equal(Object.keys(g).length,201);
  assert.match(html,/216 ideologies\. 201 questions\./);assert.ok(!/\b198\b/.test(html));
@@ -52,15 +52,15 @@ test('C1: replaced quotations are sourced and the old attributions are gone',()=
  };
  for(const [n,[author,re]] of Object.entries(expect)){
   const v=I[n];assert.equal(v.author,author,n);assert.match(v.quote,re,n);
-  assert.ok(v.quoteSource&&v.quoteSource.url&&v.quoteSource.citation&&v.quoteSource.note,n);
+  assert.ok(v.quoteSource&&v.quoteSource.url&&v.quoteSource.citation,n); // R106: replacement notes moved to the editorial record
   assert.match(v.quoteSource.url,/^https:\/\//,n);
  }
  for(const n of ['Stratocracy']) assert.equal(I[n].quoteKind,'description',n); // R101: Cameralism and Dirigism quoted
  for(const n of ['Narodnism','Hereditary Monarchy','Individualist Anarchism','National distributism','Paternalistic conservatism','Platformism']) assert.ok(!I[n].quoteKind,n);
  const all=JSON.stringify(Object.values(I).map(v=>[v.quote,v.author]));
  for(const gone of ['two hundred rats','A man who does not think for himself','Don’t ever take a fence down','greatest good you can do for another','My people and I have come to an agreement','orders to give','shining bauble','Socialist-Revolutionary Party pamphlet','Dennis Prager']) assert.ok(!all.includes(gone),gone);
- // the old wording survives only inside each replacement note, which names it as the replaced text
- assert.match(I['Hereditary Monarchy'].quoteSource.note,/^Replaces “I would rather obey a fine lion/);
+ // R106: the old wording survives only in the editorial record
+ assert.equal(I['Hereditary Monarchy'].quoteSource.note,undefined);
 });
 
 test('every quotation source has a label and a web link; every description card says so',()=>{

@@ -12,7 +12,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R64 edition and counts',()=>{
- assert.equal(data.version,'U1.167');
+ assert.equal(data.version,'U1.168');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions,data.counts.shared],[216,216,201,111]);
  assert.equal(paths.size,216);
 });
@@ -52,7 +52,7 @@ test('replaced quotations are sourced and the old attributions are gone',()=>{
  };
  for(const [n,[author,re]] of Object.entries(expect)){
   const v=I[n];assert.equal(v.author,author,n);assert.match(v.quote,re,n);
-  assert.ok(v.quoteSource&&v.quoteSource.url&&v.quoteSource.citation&&v.quoteSource.note,n);
+  assert.ok(v.quoteSource&&v.quoteSource.url&&v.quoteSource.citation,n); // R106: replacement notes moved to the editorial record
  }
  for(const n of ['Social Autocracy / Social Authoritarianism','Patronalism']) assert.equal(I[n].quoteKind,'description');
  assert.ok(!/Perón|Putin|Sergieff/.test(JSON.stringify([I['Divine monarchy'].author,I['Patronalism'].author,I['Social Autocracy / Social Authoritarianism'].author])));

@@ -6,12 +6,13 @@ const data = JSON.parse(read('data/quiz-data.json'));
 const rec = JSON.parse(read('editorial/E1-R105-quotations-against-position-20261222.json'));
 const g = data.graph, I = data.ideologies;
 
+const same = (a, b, m) => a && typeof a === 'object' ? (assert.equal(a.label, b.label, m), assert.equal(a.url, b.url, m)) : assert.deepEqual(a, b, m); // R106 cleaned citations and notes
 test('R105: eleven cards match the record, each with a reason', () => {
   assert.equal(Object.keys(rec.cardsChanged).length, 11);
   assert.equal(Object.values(rec.cardsChanged).filter(c => c.after.quote).length, 9);
   for (const [n, c] of Object.entries(rec.cardsChanged)) {
     assert.ok(c.why, n);
-    for (const [k, v] of Object.entries(c.after)) assert.deepEqual(I[n][k], v, `${n}.${k}`);
+    for (const [k, v] of Object.entries(c.after)) same(I[n][k], v, `${n}.${k}`);
     if (c.after.quote) { assert.notEqual(c.before.quote, c.after.quote, n); assert.match(c.after.quoteSource.note, /Replaces/, n); }
   }
 });

@@ -6,7 +6,7 @@ const rec = JSON.parse(fs.readFileSync(new URL('../editorial/E1-R83-question-exp
 const g = data.graph;
 
 test('R83: edition, counts and coverage', () => {
-  assert.equal(data.version, 'U1.167');
+  assert.equal(data.version, 'U1.168');
   assert.deepEqual(data.counts, {ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53});
   assert.equal(Object.keys(rec.explanationsAdded).length, 90);
   assert.equal(Object.values(g).filter(n => n.explanation).length, 201); // R103: every question; R99: +1; R97: +2; R96: +2; R95: net 0; R94: +2; R93: +2; R92: +1; R91: +1; R90: +1; R89: +6; R88: net +2; R85: q_councilCulture shares q_nsCulture's explanation; R87: q_religiousHeritage gained one

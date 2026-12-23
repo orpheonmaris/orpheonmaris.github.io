@@ -12,7 +12,7 @@ const I=data.ideologies;
 const family=Object.entries(I).filter(([,v])=>v.family.startsWith('Vanguard')).map(([k])=>k);
 
 test('R66 edition and counts are unchanged apart from the version',()=>{
- assert.equal(data.version,'U1.167');
+ assert.equal(data.version,'U1.168');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[216,216,201]);
  assert.equal(family.length,18);
 });
@@ -63,7 +63,7 @@ test('C1: quotation corrections made while sourcing',()=>{
  assert.match(I['Orthodox Trotskyism'].quote,/inevitably and very quickly confronted/);
  assert.match(I['Posadism'].quote,/It is very possible\. The atomic war is going to provoke/);
  assert.ok(!/Frasnelli/.test(I['Posadism'].author));
- assert.match(I['Posadism'].quoteSource.note,/not confirmed against a primary source/);
+ assert.match(I['Posadism'].quoteSource.note,/^Quoted at second hand\./);
  assert.match(I['Heterodox Trotskyism (Cliffite)'].quote,/classical Marxism\.$/);
  assert.ok(!/researchgate/.test(JSON.stringify(I['Maoism'])));
 });

@@ -12,7 +12,7 @@ const paths=new Map();
 (function walk(id,path=[]){for(const c of g[id].choices){const p=[...path,`${id}=${c.label}`];if(c.type==='question')walk(c.id,p);else paths.set(c.ideology,p.join(' > '))}})(data.start);
 
 test('R63 edition and counts (updated for R64)',()=>{
- assert.equal(data.version,'U1.167');
+ assert.equal(data.version,'U1.168');
  assert.deepEqual([data.counts.ideologies,data.counts.routes,data.counts.questions],[216,216,201]);
  assert.equal(Object.keys(I).length,216);assert.equal(paths.size,216);assert.equal(Object.keys(g).length,201);
  const cells=['pro','anti'].flatMap(s=>layout[s].cells.map(c=>c.key));assert.equal(new Set(cells).size,416);

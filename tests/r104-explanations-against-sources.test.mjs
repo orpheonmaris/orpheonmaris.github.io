@@ -6,6 +6,7 @@ const data = JSON.parse(read('data/quiz-data.json'));
 const rec = JSON.parse(read('editorial/E1-R104-explanations-against-sources-20261222.json'));
 const g = data.graph, I = data.ideologies;
 
+const same = (a, b, m) => a && typeof a === 'object' ? (assert.equal(a.label, b.label, m), assert.equal(a.url, b.url, m)) : assert.deepEqual(a, b, m); // R106 cleaned citations and notes
 test('R104: seven explanations match the record, with a reason and a basis', () => {
   assert.equal(Object.keys(rec.explanationsChanged).length, 7);
   for (const [q, c] of Object.entries(rec.explanationsChanged)) {
@@ -22,7 +23,7 @@ test('R104: the seven name no result', () => {
 });
 test('R104: four cards match the record', () => {
   assert.equal(Object.keys(rec.cardsChanged).length, 4);
-  for (const [n, c] of Object.entries(rec.cardsChanged)) if (n !== 'Ego-Communism') for (const [k, v] of Object.entries(c.after)) assert.deepEqual(I[n][k], v, `${n}.${k}`);
+  for (const [n, c] of Object.entries(rec.cardsChanged)) if (n !== 'Ego-Communism') for (const [k, v] of Object.entries(c.after)) same(I[n][k], v, `${n}.${k}`);
   assert.match(I['Ego-Communism'].description, /Stirner himself rejected communism\.$/);
   assert.equal(I['Individualist Anarchism'].author, 'Max Stirner');
   assert.equal(I['Conservative Liberalism'].author, 'Alexis de Tocqueville');

@@ -1,0 +1,1995 @@
+{
+ "edition": "U1.168",
+ "round": "R106",
+ "date": "2026-12-22",
+ "basedOn": "U1.167",
+ "title": "Editing notes taken off the cards",
+ "request": "The user wrote: “‘Visitors can see editing notes.’ Get rid of that.”",
+ "status": "private draft, not published",
+ "scope": "Source notes and source details only. No quotation, author, description, source link, question, answer, explanation, route or placement changes.",
+ "rule": "A visitor sees only what helps in reading the source: who is speaking, who translated it, what the card covers, and when a quotation or book is known only at second hand. Working history stays in this record. Supporting sources that stood in the open note are now inside the folded “Source details”.",
+ "counts": {
+  "sources": 297,
+  "cards": 191,
+  "notesBefore": 273,
+  "notesAfter": 134,
+  "notesRemoved": 139,
+  "notesReworded": 95,
+  "movedIntoDetails": 56,
+  "citationsChanged": 158
+ },
+ "changes": [
+  {
+   "card": "Absolute monarchy",
+   "field": "quoteSource",
+   "noteBefore": "Wording read directly in the Knolles text; corrects the card’s earlier “his law” to “his laws”.",
+   "noteAfter": null
+  },
+  {
+   "card": "Acid Communism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces a line (“Those who can’t remember the past are condemned to have it resold to them forever”) that could not be found in this text.",
+   "noteAfter": null,
+   "citationBefore": "Mark Fisher, “Acid Communism (Unfinished Introduction),” in K-PUNK (Repeater, 2018), opening sentence. Located on the reproduction at my-blackout.com (post by Peter Bouscheljong) by page extraction; the printed book was not opened.",
+   "citationAfter": "Mark Fisher, “Acid Communism (Unfinished Introduction),” in K-PUNK (Repeater, 2018), opening sentence. Text: my-blackout.com (post by Peter Bouscheljong)."
+  },
+  {
+   "card": "Acid Communism",
+   "field": "descriptionSource",
+   "noteBefore": "The printed book was not opened. Translation record: https://pressto.amu.edu.pl/index.php/prt/article/view/30978.",
+   "noteAfter": "The printed book was not consulted.",
+   "citationBefore": "Mark Fisher, “Acid Communism (Unfinished Introduction),” in K-PUNK: The Collected and Unpublished Writings of Mark Fisher, ed. Darren Ambrose (London: Repeater, 2018); read on the online reproduction at my-blackout.com. The Polish translation by Paweł Kaczmarski (“Kwasowy komunizm. Nieukończone wprowadzenie,” Praktyka Teoretyczna 2(40), 2021, pp. 177–200) names that page as the first printing, and its abstract describes the piece as rethinking the cultural heritage of the radical movements of the 1960s and 1970s.",
+   "citationAfter": "Mark Fisher, “Acid Communism (Unfinished Introduction),” in K-PUNK: The Collected and Unpublished Writings of Mark Fisher, ed. Darren Ambrose (London: Repeater, 2018). Text: my-blackout.com. The Polish translation by Paweł Kaczmarski (“Kwasowy komunizm. Nieukończone wprowadzenie,” Praktyka Teoretyczna 2(40), 2021, pp. 177–200) names that page as the first printing, and its abstract describes the piece as rethinking the cultural heritage of the radical movements of the 1960s and 1970s."
+  },
+  {
+   "card": "Acéphaleism",
+   "field": "quoteSource",
+   "noteBefore": "The translation prints the opening words in capitals; the sentence continues past the point quoted.",
+   "noteAfter": null
+  },
+  {
+   "card": "Acéphaleism",
+   "field": "descriptionSource",
+   "noteBefore": "A bookseller’s copy of the publisher’s description; the book itself was not consulted.",
+   "noteAfter": "Based on the publisher’s description, not on the book itself."
+  },
+  {
+   "card": "Agorism",
+   "field": "descriptionSource",
+   "citationBefore": "Samuel Edward Konkin III, New Libertarian Manifesto (first printing Anarchosamisdat Press, October 1980; second printing Koman Publishing, 1983), The Anarchist Library. Passages checked word for word on the page: agorism “includes both Counter-Economics in practice and libertarianism in theory,” and as resources shift from the state to the agora “the State is pushed into crisis.”",
+   "citationAfter": "Samuel Edward Konkin III, New Libertarian Manifesto (first printing Anarchosamisdat Press, October 1980; second printing Koman Publishing, 1983), The Anarchist Library. Key passages: agorism “includes both Counter-Economics in practice and libertarianism in theory,” and as resources shift from the state to the agora “the State is pushed into crisis.”"
+  },
+  {
+   "card": "Agrarian nazism",
+   "field": "descriptionSource",
+   "noteBefore": "The distinction is comparative priority, not exclusive ownership of blood-and-soil ideals. Historical Darré promoted a peasant-centered racial social order; the Hitler-led government prioritized industrial expansion and rearmament when these conflicted. Darré remained a Nazi policymaker; Hitler also promoted racialized settlement. This profile does not require rejecting all modern tools and cannot certify unrelated upstream questions.",
+   "noteAfter": "The two currents are separated by priority. Darré wanted a peasant-centred racial order; Hitler’s government put industry and rearmament first when the two conflicted. Darré remained a Nazi policymaker, and Hitler also promoted racialized settlement."
+  },
+  {
+   "card": "Agrarian socialism",
+   "field": "quoteSource",
+   "noteBefore": "Translated for the site. The earlier quotation, “The land belongs to those who work it”, is a later slogan that does not appear in the Plan and has been removed.",
+   "noteAfter": "Translated for the site. The slogan “The land belongs to those who work it” is later and does not appear in the Plan."
+  },
+  {
+   "card": "Agrarian socialism",
+   "field": "descriptionSource",
+   "noteBefore": "The description takes the Plan of Ayala as its exemplar and makes no wider claim; the earlier “cooperative farming” and “held in common or in small holdings” wording is withdrawn.",
+   "noteAfter": "The description takes the Plan of Ayala as its example and makes no wider claim."
+  },
+  {
+   "card": "Anarchism Without Adjectives",
+   "field": "quoteSource",
+   "citationBefore": "Errico Malatesta, note to the article “Individualism and Anarchism” by Adamas, Pensiero e Volontà no. 15, 1 August 1924, The Anarchist Library (translator not named). Sentence checked word for word on the page.",
+   "citationAfter": "Errico Malatesta, note to the article “Individualism and Anarchism” by Adamas, Pensiero e Volontà no. 15, 1 August 1924, The Anarchist Library (translator not named)."
+  },
+  {
+   "card": "Anarchism Without Adjectives",
+   "field": "descriptionSource",
+   "citationBefore": "Paul Avrich, An American Anarchist: The Life of Voltairine de Cleyre (Princeton University Press, 1978), chapter 6, “Anarchism without Adjectives,” The Anarchist Library. Sentences checked word for word on the page: Mella and Tarrida, “troubled by the bitter debates between mutualists, collectivists, and communists in the 1880s,” proposed the formula, which “called for greater tolerance within the movement regarding economic questions”; Malatesta, Reclus, Nettlau and others “adopted a similar position”; de Cleyre became “the leading apostle of tolerance.” The last sentence of the description follows Malatesta’s note quoted on this card.",
+   "citationAfter": "Paul Avrich, An American Anarchist: The Life of Voltairine de Cleyre (Princeton University Press, 1978), chapter 6, “Anarchism without Adjectives,” The Anarchist Library. Key passages: Mella and Tarrida, “troubled by the bitter debates between mutualists, collectivists, and communists in the 1880s,” proposed the formula, which “called for greater tolerance within the movement regarding economic questions”; Malatesta, Reclus, Nettlau and others “adopted a similar position”; de Cleyre became “the leading apostle of tolerance.” The last sentence of the description follows Malatesta’s note, quoted above."
+  },
+  {
+   "card": "Anarcho-capitalism",
+   "field": "quoteSource",
+   "noteBefore": "Punctuation now follows the source; the card previously had no source.",
+   "noteAfter": null,
+   "citationBefore": "Murray N. Rothbard, “The Case for Radical Idealism,” Mises Daily (Mises Institute, republished 21 February 2022). Sentence checked word for word on the page; in the text it begins “No, it is the conservative laissez-fairist, the man who …”. The page does not say where the essay first appeared.",
+   "citationAfter": "Murray N. Rothbard, “The Case for Radical Idealism,” Mises Daily (Mises Institute, republished 21 February 2022). In the text the sentence begins “No, it is the conservative laissez-fairist, the man who …”. The page does not say where the essay first appeared."
+  },
+  {
+   "card": "Anarcho-capitalism",
+   "field": "descriptionSource",
+   "citationBefore": "Murray N. Rothbard, “Society without a State,” talk to the American Society for Political and Legal Philosophy, 28 December 1974, first published in The Libertarian Forum 7.1 (January 1975), Mises Institute. Sentences checked word for word on the page: the definition of anarchist society, and that opposing the state does not imply opposing “police protection, courts, arbitration.” The last sentence follows Rothbard, “The Case for Radical Idealism” (mises.org/mises-daily/case-radical-idealism): “The idea of a strictly limited constitutional State was a noble experiment that failed.”",
+   "citationAfter": "Murray N. Rothbard, “Society without a State,” talk to the American Society for Political and Legal Philosophy, 28 December 1974, first published in The Libertarian Forum 7.1 (January 1975), Mises Institute. Key passages: the definition of anarchist society, and that opposing the state does not imply opposing “police protection, courts, arbitration.” The last sentence follows Rothbard, “The Case for Radical Idealism” (mises.org/mises-daily/case-radical-idealism): “The idea of a strictly limited constitutional State was a noble experiment that failed.”"
+  },
+  {
+   "card": "Anarcho-collectivism",
+   "field": "quoteSource",
+   "noteBefore": "Wording now follows the source, with the omission marked.",
+   "noteAfter": null,
+   "citationBefore": "Mikhail Bakunin, Federalism, Socialism, Anti-Theologism (1867), section on Rousseau’s theory of the state, The Anarchist Library (retrieved from the Marxists Internet Archive; translator not named). Sentences checked word for word on the page. The omitted words are “just as in Asia and in Africa today, as well as even in a part of America,”.",
+   "citationAfter": "Mikhail Bakunin, Federalism, Socialism, Anti-Theologism (1867), section on Rousseau’s theory of the state, The Anarchist Library (retrieved from the Marxists Internet Archive; translator not named). The omitted words are “just as in Asia and in Africa today, as well as even in a part of America,”."
+  },
+  {
+   "card": "Anarcho-collectivism",
+   "field": "descriptionSource",
+   "citationBefore": "Jeff Stein, “The Collectivist Tradition,” Libertarian Labor Review no. 13 (Summer 1992), The Anarchist Library. Sentences checked word for word on the page: the collectivists proposed that workers’ associations own the means of production “collectively,” recognising no individual right “to divide up and sell them”; the small farmer’s right to his means of livelihood would be respected; James Guillaume expected remuneration “in proportion to hours worked” in some communities and by hours and kind of work in others; Kropotkin’s phrase is quoted there. Bakunin’s own text is cited for the quotation.",
+   "citationAfter": "Jeff Stein, “The Collectivist Tradition,” Libertarian Labor Review no. 13 (Summer 1992), The Anarchist Library. Key passages: the collectivists proposed that workers’ associations own the means of production “collectively,” recognising no individual right “to divide up and sell them”; the small farmer’s right to his means of livelihood would be respected; James Guillaume expected remuneration “in proportion to hours worked” in some communities and by hours and kind of work in others; Kropotkin’s phrase is quoted there. Bakunin’s own text is cited for the quotation."
+  },
+  {
+   "card": "Anarcho-communism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “The law has no claim to human respect. It has no civilizing mission. Its only purpose is to protect exploitation.”, whose wording was traced only to Wikiquote; the 1886 English text of Law and Authority reads “its civilizing mission is nil; it has but one object, to bolster up exploitation.”",
+   "noteAfter": null,
+   "citationBefore": "Pëtr Kropotkin, The Conquest of Bread (1892; English translation first published 1907), chapter 1, “Our Riches,” The Anarchist Library. Sentence checked word for word on the page.",
+   "citationAfter": "Pëtr Kropotkin, The Conquest of Bread (1892; English translation first published 1907), chapter 1, “Our Riches,” The Anarchist Library."
+  },
+  {
+   "card": "Anarcho-communism",
+   "field": "descriptionSource",
+   "citationBefore": "Pëtr Kropotkin, The Conquest of Bread (1892; English translation first published 1907), chapter 1, “Our Riches,” The Anarchist Library. Passages checked word for word on the page: the means of production are “the collective work of humanity”; “No more of such vague formulas as ‘The Right to work,’ or ‘To each the whole result of his labour.’ What we proclaim is THE RIGHT TO WELL-BEING: WELL-BEING FOR ALL!” The contrast with collectivism follows Stein, “The Collectivist Tradition” (1992).",
+   "citationAfter": "Pëtr Kropotkin, The Conquest of Bread (1892; English translation first published 1907), chapter 1, “Our Riches,” The Anarchist Library. Key passages: the means of production are “the collective work of humanity”; “No more of such vague formulas as ‘The Right to work,’ or ‘To each the whole result of his labour.’ What we proclaim is THE RIGHT TO WELL-BEING: WELL-BEING FOR ALL!” The contrast with collectivism follows Stein, “The Collectivist Tradition” (1992)."
+  },
+  {
+   "card": "Anarcho-distributism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces G. K. Chesterton’s line “One sees great things from the valley, but only small things from the peak.”, which comes from a Father Brown story and says nothing about distributism or anarchism.",
+   "noteAfter": null,
+   "citationBefore": "Dorothy Day, “Distributism Is Not Dead,” The Catholic Worker, 1 July 1956, Catholic Worker Movement website. Sentence checked word for word on the page.",
+   "citationAfter": "Dorothy Day, “Distributism Is Not Dead,” The Catholic Worker, 1 July 1956, Catholic Worker Movement website."
+  },
+  {
+   "card": "Anarcho-distributism",
+   "field": "descriptionSource",
+   "noteBefore": "The label “anarcho-distributism” itself is rare; Nicholas Evans, “Maurin, Day, the Catholic Worker Group, and Anarcho-Distributism” (2019, The Anarchist Library), uses it for Day’s position. That piece is not scholarship.",
+   "noteAfter": "The label is rare. Nicholas Evans uses it for Day’s position in “Maurin, Day, the Catholic Worker Group, and Anarcho-Distributism” (2019), which is not a scholarly study.",
+   "citationBefore": "The Aims and Means of the Catholic Worker (catholicworker.org), checked word for word on the page: the state “functions to control and regulate life”; “A decentralized society”; family farms, land trusts, worker ownership and cooperatives; “a distributist communitarianism.” Alexandre Christoyannopoulos, Christian Anarchism: A Political Commentary on the Gospel (abridged edition, 2011), The Anarchist Library: “From the beginning, Catholic Workers happily described themselves as anarchists — although sometimes preferring the terms ‘personalist’ or ‘libertarian.’” Dorothy Day, “Distributism Is Not Dead” (1956), names G.K.’s Weekly as distributism’s champion.",
+   "citationAfter": "The Aims and Means of the Catholic Worker (catholicworker.org): the state “functions to control and regulate life”; “A decentralized society”; family farms, land trusts, worker ownership and cooperatives; “a distributist communitarianism.” Alexandre Christoyannopoulos, Christian Anarchism: A Political Commentary on the Gospel (abridged edition, 2011), The Anarchist Library: “From the beginning, Catholic Workers happily described themselves as anarchists — although sometimes preferring the terms ‘personalist’ or ‘libertarian.’” Dorothy Day, “Distributism Is Not Dead” (1956), names G.K.’s Weekly as distributism’s champion."
+  },
+  {
+   "card": "Anarcho-Monarchism",
+   "field": "quoteSource",
+   "noteBefore": "Tolkien describes anarchy or unconventional monarchy as alternatives; the voluntary-crown model is this sorter’s interpretation.",
+   "noteAfter": "Tolkien offers anarchy and “unconstitutional” monarchy as alternatives."
+  },
+  {
+   "card": "Anarcho-Monarchism",
+   "field": "descriptionSource",
+   "noteBefore": "The voluntary-crown model in the description is this sorter’s reading of Tolkien’s remark, not a programme he set out.",
+   "noteAfter": "The freely accepted crown is this sorter’s reading of Tolkien’s remark, not a programme he set out.",
+   "citationBefore": "J. R. R. Tolkien, letter 52 to Christopher Tolkien, 29 November 1943, as quoted by Philip Irving Mitchell (Dallas Baptist University). The passage, checked word for word on the page, glosses anarchy as “abolition of control not whiskered men with bombs,” and Mitchell describes Tolkien’s ideal as an unplanned civic polity that produces good communities. The printed Letters of J. R. R. Tolkien was not opened.",
+   "citationAfter": "J. R. R. Tolkien, letter 52 to Christopher Tolkien, 29 November 1943, as quoted by Philip Irving Mitchell (Dallas Baptist University). The passage glosses anarchy as “abolition of control not whiskered men with bombs,” and Mitchell describes Tolkien’s ideal as an unplanned civic polity that produces good communities."
+  },
+  {
+   "card": "Anarcho-Nihilism",
+   "field": "quoteSource",
+   "citationBefore": "Serafinski, Blessed is the Flame (2016), The Anarchist Library. Passage checked word for word on the page.",
+   "citationAfter": "Serafinski, Blessed is the Flame (2016), The Anarchist Library."
+  },
+  {
+   "card": "Anarcho-Nihilism",
+   "field": "descriptionSource",
+   "citationBefore": "Serafinski, Blessed is the Flame: An Introduction to Concentration Camp Resistance and Anarcho-Nihilism (2016; listed with the publishers Little Black Cart and Pistols Drawn), The Anarchist Library. The passage quoted on this card was checked word for word on the page and is the basis of the first sentence. The contrast with post-left anarchism is the distinction this sorter’s route draws.",
+   "citationAfter": "Serafinski, Blessed is the Flame: An Introduction to Concentration Camp Resistance and Anarcho-Nihilism (2016; listed with the publishers Little Black Cart and Pistols Drawn), The Anarchist Library. The first sentence follows the passage quoted on the card. The contrast with post-left anarchism is the distinction this sorter’s route draws."
+  },
+  {
+   "card": "Anarcho-primitivism",
+   "field": "quoteSource",
+   "citationBefore": "John Zerzan, “Agriculture,” The Anarchist Library. Sentence checked word for word on the page.",
+   "citationAfter": "John Zerzan, “Agriculture,” The Anarchist Library."
+  },
+  {
+   "card": "Anarcho-primitivism",
+   "field": "descriptionSource",
+   "noteBefore": "Dating checked: the essay appeared as “Agriculture: Essence of Civilization” in Fifth Estate no. 329 (Summer 1988) and in Zerzan’s Elements of Refusal (1988), per the Fifth Estate editors’ note to Bob Brubaker’s reply (https://theanarchistlibrary.org/library/bob-brubaker-comments-on-john-zerzan-s-critique-of-agriculture).",
+   "noteAfter": null,
+   "citationBefore": "John Zerzan, “Agriculture,” The Anarchist Library (retrieved from insurgentdesire.org.uk). Passages checked word for word on the page: agriculture “creates and elevates possessions”; farming “generates a sense of time”; food production “overcame the common absence or paucity of ritual and hierarchy”; “in domesticating animals and plants man necessarily domesticated himself”; the hunter-gatherer ethos was “egalitarian” and based on sharing.",
+   "citationAfter": "John Zerzan, “Agriculture,” The Anarchist Library (retrieved from insurgentdesire.org.uk). Key passages: agriculture “creates and elevates possessions”; farming “generates a sense of time”; food production “overcame the common absence or paucity of ritual and hierarchy”; “in domesticating animals and plants man necessarily domesticated himself”; the hunter-gatherer ethos was “egalitarian” and based on sharing. The essay first appeared as “Agriculture: Essence of Civilization” in Fifth Estate no. 329 (Summer 1988) and in Zerzan’s Elements of Refusal (1988)."
+  },
+  {
+   "card": "Anarcho-syndicalism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces William D. Haywood’s “I’ve never read Marx’s Capital, but I’ve got the marks of capital all over my body.” Tobias Higbie, Labor’s Mind (University of Illinois Press, 2019), calls the line “a saying attributed to” Haywood and gives different wording; no primary source was found.",
+   "noteAfter": null,
+   "citationBefore": "Rudolf Rocker, Anarcho-Syndicalism: Theory and Practice (1938), The Anarchist Library. Sentence checked word for word on the page; it continues “that is, through the taking over of the management of all plants by the producers themselves …”.",
+   "citationAfter": "Rudolf Rocker, Anarcho-Syndicalism: Theory and Practice (1938), The Anarchist Library. The sentence continues “that is, through the taking over of the management of all plants by the producers themselves …”."
+  },
+  {
+   "card": "Anarcho-syndicalism",
+   "field": "descriptionSource",
+   "citationBefore": "Rudolf Rocker, Anarcho-Syndicalism: Theory and Practice (London: Martin Secker and Warburg, 1938), The Anarchist Library. Passages checked word for word on the page: the syndicate “has for its purpose the defence of the interests of the producers within existing society and the preparing for and the practical carrying out of the reconstruction of social life after the pattern of Socialism”; “the taking over of the management of all plants by the producers themselves”; “Political rights do not originate in parliaments; they are, rather, forced on parliaments from without.”",
+   "citationAfter": "Rudolf Rocker, Anarcho-Syndicalism: Theory and Practice (London: Martin Secker and Warburg, 1938), The Anarchist Library. Key passages: the syndicate “has for its purpose the defence of the interests of the producers within existing society and the preparing for and the practical carrying out of the reconstruction of social life after the pattern of Socialism”; “the taking over of the management of all plants by the producers themselves”; “Political rights do not originate in parliaments; they are, rather, forced on parliaments from without.”"
+  },
+  {
+   "card": "Anti-Civilization",
+   "field": "quoteSource",
+   "citationBefore": "Wolfi Landstreicher, “A Critique, Not a Program” (2007), The Anarchist Library. Sentence checked word for word on the page.",
+   "citationAfter": "Wolfi Landstreicher, “A Critique, Not a Program” (2007), The Anarchist Library."
+  },
+  {
+   "card": "Anti-Civilization",
+   "field": "descriptionSource",
+   "citationBefore": "Wolfi Landstreicher, “A Critique, Not a Program: For a Non-Primitivist Anti-Civilization Critique” (2007), written for the 2007 Anti-Civilization gathering near Barcelona, The Anarchist Library. The title and the passage “It begins from my confrontation, from your confrontation, with the immediate reality of civilization in our lives here and now” were checked word for word on the page.",
+   "citationAfter": "Wolfi Landstreicher, “A Critique, Not a Program: For a Non-Primitivist Anti-Civilization Critique” (2007), written for the 2007 Anti-Civilization gathering near Barcelona, The Anarchist Library. Key passage: “It begins from my confrontation, from your confrontation, with the immediate reality of civilization in our lives here and now.”"
+  },
+  {
+   "card": "Hoxhaism",
+   "field": "quoteSource",
+   "citationBefore": "Enver Hoxha, Imperialism and the Revolution (1978; English edition 1979), Part Two, III, “‘Mao Tsetung Thought’ — An Anti-Marxist Theory,” opening paragraph. Text checked against the Marxists Internet Archive transcription.",
+   "citationAfter": "Enver Hoxha, Imperialism and the Revolution (1978; English edition 1979), Part Two, III, “‘Mao Tsetung Thought’ — An Anti-Marxist Theory,” opening paragraph. Text: Marxists Internet Archive."
+  },
+  {
+   "card": "Archeofuturism",
+   "field": "descriptionSource",
+   "noteBefore": "The hierarchy clause follows CTEC’s account of Faye’s visible, inegalitarian hierarchies (a “warrior caste”); the earlier “technological elite” wording is withdrawn.",
+   "noteAfter": "The hierarchy follows CTEC’s account of Faye’s visible, unequal ranks (a “warrior caste”)."
+  },
+  {
+   "card": "Aristocracy",
+   "field": "quoteSource",
+   "noteBefore": "Checked against Harris Rackham’s translation in the Perseus Digital Library.",
+   "noteAfter": null
+  },
+  {
+   "card": "Aristotelian timocracy",
+   "field": "quoteSource",
+   "noteBefore": "Checked against Harris Rackham’s translation in the Perseus Digital Library.",
+   "noteAfter": null
+  },
+  {
+   "card": "Autocratic capitalism",
+   "field": "quoteSource",
+   "noteBefore": "The article distinguishes types of state–business relations; it does not validate every historical instance or the whole route assigned by this sorter.",
+   "noteAfter": "The article distinguishes types of state–business relations; it does not cover every historical case."
+  },
+  {
+   "card": "Autonomism",
+   "field": "quoteSource",
+   "citationBefore": "John Holloway, “Class and Classification: Against, In and Beyond Labour,” chapter 1.1 of Dinerstein and Neary (eds.), The Labour Debate, section “Class and Classification.” Sentence located on the libcom.org copy by page extraction; the publisher and year were not checked on the page.",
+   "citationAfter": "John Holloway, “Class and Classification: Against, In and Beyond Labour,” chapter 1.1 of Dinerstein and Neary (eds.), The Labour Debate, section “Class and Classification.” Text: libcom.org."
+  },
+  {
+   "card": "Autonomism",
+   "field": "descriptionSource",
+   "noteBefore": "The operaismo clause checked in Steve Wright’s introduction to Storming Heaven (Pluto, 2002), on libcom.org: the core premises of autonomist Marxism “were first developed in Italy during the 1960s and 1970s” in operaismo (https://libcom.org/book/export/html/33785); the starting point in workers’ refusals in Bellofiore and Tomba’s afterword, on Tronti’s reading of refusal as “political refusal” (https://libcom.org/library/italian-workerism).",
+   "noteAfter": null,
+   "citationBefore": "John Holloway, “Class and Classification: Against, In and Beyond Labour,” in Ana C. Dinerstein and Michael Neary (eds.), The Labour Debate, chapter 1.1, read in extracts on libcom.org. Marcel Stoetzler’s review essay on libcom.org also describes class struggle as the struggle to classify and against being classified.",
+   "citationAfter": "John Holloway, “Class and Classification: Against, In and Beyond Labour,” in Ana C. Dinerstein and Michael Neary (eds.), The Labour Debate, chapter 1.1 (libcom.org). Marcel Stoetzler’s review essay on libcom.org also describes class struggle as the struggle to classify and against being classified. Also Steve Wright, Storming Heaven (Pluto, 2002), on the origins of autonomist Marxism in Italian operaismo (https://libcom.org/book/export/html/33785), and Bellofiore and Tomba’s afterword, on Tronti’s “political refusal” (https://libcom.org/library/italian-workerism)."
+  },
+  {
+   "card": "Ba'athism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card could not be traced to a text by Aflaq and has been replaced. Translations render the slogan as “immortal” or “eternal” mission.",
+   "noteAfter": "Translations render the slogan as “immortal” or “eternal” mission."
+  },
+  {
+   "card": "Ba'athism",
+   "field": "descriptionSource",
+   "noteBefore": "The leading role of the party checked in the Syrian constitution of 13 March 1973, Article 8 (“The leading party in the society and the state is the Socialist Arab Baath Party”), Refworld: https://www.refworld.org/legal/legislation/natlegbod/1973/38517",
+   "noteAfter": null,
+   "citationBefore": "On Ba’thist doctrine: the Arabs as one nation possessing an indivisible political and cultural unity, and the party as a national revolutionary movement for Arab unity, freedom and socialism.",
+   "citationAfter": "On Ba’thist doctrine: the Arabs as one nation possessing an indivisible political and cultural unity, and the party as a national revolutionary movement for Arab unity, freedom and socialism. On the leading role of the party: Syrian constitution of 13 March 1973, Article 8 (“The leading party in the society and the state is the Socialist Arab Baath Party”), https://www.refworld.org/legal/legislation/natlegbod/1973/38517"
+  },
+  {
+   "card": "Benefactorism",
+   "field": "descriptionSource",
+   "noteBefore": "The first authorized English translation calls the regime the United State; later English versions commonly use One State. The card summarizes the ideology as depicted, not the author's beliefs.",
+   "noteAfter": "The first authorized English translation calls the regime the United State; later versions commonly use One State. The card describes the regime in the novel, not the author’s beliefs."
+  },
+  {
+   "card": "Bismarckism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card, on preventive war, could not be traced to a speech and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Blanquism",
+   "field": "descriptionSource",
+   "noteBefore": "A critic’s account. The dictatorship clause follows Engels’s words on this page: from Blanqui’s premise “follows of itself the necessity of a dictatorship after the success of the venture”, of “the small minority that has made the revolution”. The earlier “arm and educate the people” wording is withdrawn. The final-goal sentence: “L’anarchie régulière est l’avenir de l’humanité”, in “Fragments philosophiques et politiques (1840s–70s)”, The Blanqui Archive, Kingston University (https://blanqui.kingston.ac.uk/texts/fragments-philosophiques-et-politiques-1840s-70s/).",
+   "noteAfter": "A critic’s account.",
+   "citationBefore": "Friedrich Engels, Der Volksstaat no. 73, 26 June 1874, describing Blanqui’s belief that a small, well-organized minority striking at the right moment could carry the people with it.",
+   "citationAfter": "Friedrich Engels, Der Volksstaat no. 73, 26 June 1874, describing Blanqui’s belief that a small, well-organized minority striking at the right moment could carry the people with it. Engels: from Blanqui’s premise “follows of itself the necessity of a dictatorship after the success of the venture”, of “the small minority that has made the revolution”. The sentence on the final goal follows Blanqui: “L’anarchie régulière est l’avenir de l’humanité”, “Fragments philosophiques et politiques (1840s–70s)”, The Blanqui Archive, Kingston University (https://blanqui.kingston.ac.uk/texts/fragments-philosophiques-et-politiques-1840s-70s/)."
+  },
+  {
+   "card": "Bonapartism",
+   "field": "descriptionSource",
+   "noteBefore": "The plebiscite clause checked at napoleon.org, “Les plébiscites, la difficile entrée dans la démocratie”: plebiscites of 20–21 December 1851 and 21–22 November 1852 (https://www.napoleon.org/enseignants/documents/les-plebiscites-la-difficile-entree-dans-la-democratie-cours).",
+   "noteAfter": null,
+   "citationBefore": "Commentary on the coup of 2 December 1851 and the constitution of January 1852, which set up a “dictature césarienne” under a president with a ten-year term, as the path back to Empire.",
+   "citationAfter": "Commentary on the coup of 2 December 1851 and the constitution of January 1852, which set up a “dictature césarienne” under a president with a ten-year term, as the path back to Empire. On the plebiscites of 20–21 December 1851 and 21–22 November 1852: napoleon.org, “Les plébiscites, la difficile entrée dans la démocratie” (https://www.napoleon.org/enseignants/documents/les-plebiscites-la-difficile-entree-dans-la-democratie-cours)."
+  },
+  {
+   "card": "Bukharinism",
+   "field": "quoteSource",
+   "citationBefore": "Nikolai Bukharin, “Observations of an Economist: The Beginning of the New Economic Year,” International Press Correspondence 8, nos. 73 and 77 (October 19 and November 2, 1928), the contemporary English translation of “Notes of an Economist” (Pravda, September 30, 1928); translator not identified. Text checked against the Revolution’s Newsstand transcription.",
+   "citationAfter": "Nikolai Bukharin, “Observations of an Economist: The Beginning of the New Economic Year,” International Press Correspondence 8, nos. 73 and 77 (October 19 and November 2, 1928), the contemporary English translation of “Notes of an Economist” (Pravda, September 30, 1928); translator not named. Text: Revolution’s Newsstand."
+  },
+  {
+   "card": "Bukharinism",
+   "field": "descriptionSource",
+   "noteBefore": "Scoped to Bukharin’s late-1920s economic strategy. Regulated markets and private production were transitional means of developing socialism. Bukharin initially accepted emergency grain measures in January 1928 as a brief campaign; he opposed making coercion the basis of the transition. This is an editorial synthesis, not a quotation.",
+   "noteAfter": "Limited to Bukharin’s strategy of the late 1920s. Regulated markets and private production were means of building socialism, not its goal. In January 1928 he accepted emergency grain measures as a brief campaign, but he opposed making coercion the basis of the transition."
+  },
+  {
+   "card": "Caesaropapism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “I care not a fig for his holiness’ excommunications…”, attributed to Henry VIII, for which no source could be found.",
+   "noteAfter": null
+  },
+  {
+   "card": "Camattism",
+   "field": "quoteSource",
+   "noteBefore": "The previous wording stopped at “material community.”",
+   "noteAfter": null,
+   "citationBefore": "Jacques Camatte, The Wandering of Humanity, opening section, marxists.org. Sentence located in a search-result extract of the page; the translator is not named in the extract and was not identified.",
+   "citationAfter": "Jacques Camatte, The Wandering of Humanity, opening section, marxists.org. Translator not named."
+  },
+  {
+   "card": "Camattism",
+   "field": "descriptionSource",
+   "noteBefore": "The other clauses checked on marxists.org: Camatte’s 1972 remarks on Capital and Community, whose introduction appeared in il programma comunista in 1966 (Bordiga’s Italian Left: https://www.marxists.org/archive/camatte/capcom/remarks.htm), and Camatte and Collu, “Transition” (Invariance, 1969), on the passage from the formal to the real domination of capital (https://www.marxists.org/portugues/camatte/1969/mes/40.htm).",
+   "noteAfter": null,
+   "citationBefore": "Jacques Camatte, The Wandering of Humanity (Invariance, 1973; Black & Red, 1975), marxists.org: “Capital becomes autonomous by domesticating the human being” and capital “was emerging as a material community”. Capital and Community, chapter 7 (trans. David Brown) says the material community must be destroyed if mankind is to be liberated from capital.",
+   "citationAfter": "Jacques Camatte, The Wandering of Humanity (Invariance, 1973; Black & Red, 1975), marxists.org: “Capital becomes autonomous by domesticating the human being” and capital “was emerging as a material community”. Capital and Community, chapter 7 (trans. David Brown) says the material community must be destroyed if mankind is to be liberated from capital. Also Camatte’s 1972 remarks on Capital and Community, whose introduction appeared in il programma comunista in 1966 (https://www.marxists.org/archive/camatte/capcom/remarks.htm), and Camatte and Collu, “Transition” (Invariance, 1969), on the passage from the formal to the real domination of capital (https://www.marxists.org/portugues/camatte/1969/mes/40.htm)."
+  },
+  {
+   "card": "Classical conservatism",
+   "field": "quoteSource",
+   "noteBefore": "Corrects the card’s earlier wording (“From that moment, … to what port to steer”).",
+   "noteAfter": null
+  },
+  {
+   "card": "Classical Marxism",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read for this round: Part I (“Within the co-operative society based on common ownership of the means of production, the producers do not exchange their products”, https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm) and Part IV (the transition state “can be nothing but the revolutionary dictatorship of the proletariat”, …/ch04.htm). The no-blueprint sentence follows the card’s own German Ideology quotation; the earlier “abolish class divisions” wording is withdrawn. The sentence on the party follows the Communist Manifesto, chapter II (https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm). In 1871 the London Conference of the International held that the working class must form its own political party (https://www.marxists.org/archive/marx/works/1871/09/politics-resolution.htm).",
+   "noteAfter": null,
+   "citationBefore": "Karl Marx, Critique of the Gotha Programme (1875), Parts I and IV; with The Civil War in France (1871), third address, and the La Liberté speech of 8 September 1872, as listed in the quotation source.",
+   "citationAfter": "Karl Marx, Critique of the Gotha Programme (1875), Parts I and IV; with The Civil War in France (1871), third address, and the La Liberté speech of 8 September 1872, as listed in the quotation source. Part I: “Within the co-operative society based on common ownership of the means of production, the producers do not exchange their products” (https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm). Part IV: the transition state “can be nothing but the revolutionary dictatorship of the proletariat” (…/ch04.htm). The sentence on having no blueprint follows The German Ideology. The sentence on the party follows the Communist Manifesto, chapter II (https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch02.htm). In 1871 the London Conference of the International held that the working class must form its own political party (https://www.marxists.org/archive/marx/works/1871/09/politics-resolution.htm)."
+  },
+  {
+   "card": "Communist Futurism",
+   "field": "descriptionSource",
+   "noteBefore": "The Screen volume and year were not confirmed from the scan.",
+   "noteAfter": null,
+   "citationBefore": "Richard Sherwood (ed. and trans.), introduction and documents from LEF, first published in Form no. 10 (October 1969); scan of the Screen reprint on Monoskop: Futurism briefly “the de facto Party-supported art tendency”, Kushner’s Com-Fut attempting “to fuse Communism and Futurism into a single way of life”, and LEF’s fight for “the new culture”. The Screen volume and year were not confirmed from the scan.",
+   "citationAfter": "Richard Sherwood (ed. and trans.), introduction and documents from LEF, first published in Form no. 10 (October 1969); scan of the Screen reprint on Monoskop: Futurism briefly “the de facto Party-supported art tendency”, Kushner’s Com-Fut attempting “to fuse Communism and Futurism into a single way of life”, and LEF’s fight for “the new culture”."
+  },
+  {
+   "card": "Communization (Chuang)",
+   "field": "quoteSource",
+   "noteBefore": "Wording read on the positions page. Release date from the Charles H. Kerr podcast page (9 December 2021).",
+   "noteAfter": null
+  },
+  {
+   "card": "Communization (Chuang)",
+   "field": "descriptionSource",
+   "noteBefore": "Read on the positions page. The word “communization” does not appear in the interview; the card’s place in that family is the sorter’s classification. The last sentence follows Chuang, “Red Dust”, “Overview: Faultlines” (https://chuangcn.org/journal/two/red-dust/borders/): the regime “was not able to cohere as a true mode of production”.",
+   "noteAfter": "The word “communization” does not appear in the interview; placing Chuang in that family is this sorter’s choice.",
+   "citationBefore": "The same interview: communist activity in “very small-scale and often local forms” and “slow, steady work”.",
+   "citationAfter": "The same interview: communist activity in “very small-scale and often local forms” and “slow, steady work”. The last sentence follows Chuang, “Red Dust”, “Overview: Faultlines” (https://chuangcn.org/journal/two/red-dust/borders/): the regime “was not able to cohere as a true mode of production”."
+  },
+  {
+   "card": "Communization (Endnotes)",
+   "field": "quoteSource",
+   "citationBefore": "Endnotes, “Afterword,” Endnotes 1, on the exchange between Théorie Communiste and Troploin. Sentence located in a search-result extract of the page; the editors use it to state the view the two groups share.",
+   "citationAfter": "Endnotes, “Afterword,” Endnotes 1, on the exchange between Théorie Communiste and Troploin. The editors use the sentence to state the view the two groups share."
+  },
+  {
+   "card": "Communization (Endnotes)",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read on the page for this round; the description no longer claims the view as Endnotes’ own.",
+   "noteAfter": null
+  },
+  {
+   "card": "Communization (The Invisible Committee)",
+   "field": "quoteSource",
+   "citationBefore": "The Invisible Committee, The Coming Insurrection (Semiotext(e), 2009), “Introduction: A Point of Clarification.” Sentence located in the archive.org text by page extraction; no translator is named in the portion read.",
+   "citationAfter": "The Invisible Committee, The Coming Insurrection (Semiotext(e), 2009), “Introduction: A Point of Clarification.” Text: archive.org. Translator not named."
+  },
+  {
+   "card": "Communization (The Invisible Committee)",
+   "field": "descriptionSource",
+   "noteBefore": "Later books: To Our Friends (© The Invisible Committee, 2014, per the libcom.org copy’s front matter) and Now (first published as Maintenant, May 2017, per the Anarchist Library record). Neither was read beyond its front matter.",
+   "noteAfter": "The description follows The Coming Insurrection. The two later books, To Our Friends (2014) and Now (2017), were not consulted beyond their opening pages."
+  },
+  {
+   "card": "Communization (Théorie Communiste)",
+   "field": "quoteSource",
+   "noteBefore": "Replaces a line (“Revolution is communisation; it does not have communism as a project and result…”) that could not be found in any TC text.",
+   "noteAfter": null,
+   "citationBefore": "Théorie Communiste, “The suspended step of communisation: communisation vs socialisation” (dated June 2009). Sentence located on the libcom.org copy by page extraction; no translator is named.",
+   "citationAfter": "Théorie Communiste, “The suspended step of communisation: communisation vs socialisation” (dated June 2009). Text: libcom.org. Translator not named."
+  },
+  {
+   "card": "Communization (Théorie Communiste)",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read on the page for this round; the earlier “end of the old workers’ movement” wording is replaced by the page’s own terms.",
+   "noteAfter": null
+  },
+  {
+   "card": "Communization (Tiqqun)",
+   "field": "quoteSource",
+   "noteBefore": "Wording read in the Semiotext(e) edition; it matches the fragments posted at Rhizome.",
+   "noteAfter": null
+  },
+  {
+   "card": "Communization (Tiqqun)",
+   "field": "descriptionSource",
+   "noteBefore": "The earlier reliance on the publisher’s blurb is withdrawn.",
+   "noteAfter": null
+  },
+  {
+   "card": "Communization (Troploin)",
+   "field": "quoteSource",
+   "noteBefore": "Author corrected to the named author of this text.",
+   "noteAfter": null,
+   "citationBefore": "Gilles Dauvé, “Communisation” (2011), from troploin.fr, section “Scarcity vs. abundance: Prometheus unbound?” Sentence located on the Anarchist Library copy by page extraction. The text is by Dauvé alone, so the card’s earlier author line “Gilles Dauvé & Karl Nesic” has been corrected.",
+   "citationAfter": "Gilles Dauvé, “Communisation” (2011), from troploin.fr, section “Scarcity vs. abundance: Prometheus unbound?” The text is by Dauvé alone."
+  },
+  {
+   "card": "Communization (Troploin)",
+   "field": "descriptionSource",
+   "noteBefore": "The Endnotes Afterword, re-read for this round, names “Troploin (Dauvé & Nesic)” and says TC and Troploin differ in how they theorise the historical production of communisation. The description makes no claim beyond the card’s Dauvé quotation and that page.",
+   "noteAfter": null,
+   "citationBefore": "Gilles Dauvé, “Communisation” (2011), from troploin.fr, read in extracts on the Anarchist Library. Endnotes, “Afterword,” Endnotes 1 (endnotes.org.uk/issues/issue-1/endnotes-afterword) places Troploin and Théorie Communiste together on communisation and says they differ over its historical production. That Karl Nesic is Dauvé’s co-author under the Troploin name is from search results.",
+   "citationAfter": "Gilles Dauvé, “Communisation” (2011), from troploin.fr (The Anarchist Library). Endnotes, “Afterword,” Endnotes 1 (endnotes.org.uk/issues/issue-1/endnotes-afterword) places Troploin and Théorie Communiste together on communisation and says they differ over its historical production. The Endnotes Afterword names “Troploin (Dauvé & Nesic)” and says that TC and Troploin differ in how they theorise the historical production of communisation."
+  },
+  {
+   "card": "Conservative Liberalism",
+   "field": "quoteSource",
+   "noteBefore": "Wording read in a full copy of the Gutenberg text. Replaces Burke’s “A State without the means of some change is without the means of its conservation.” Burke is the author on the Classical conservatism card, and the same book asks that liberty be judged by its union with morality, religion and order, and that the passions of individuals “be subjected”.",
+   "noteAfter": null
+  },
+  {
+   "card": "Conservative Liberalism",
+   "field": "descriptionSource",
+   "noteBefore": "The priority given to individual liberty is the sorter’s stated boundary between this card and Liberal conservatism, not a claim about every use of the term; the SEP entry supports the reform-and-institutions clauses. The last sentence follows Tocqueville, Democracy in America, vol. I, chapter XVII, on manners and religion as causes that maintain the democratic republic (Project Gutenberg 815, read in a full copy).",
+   "noteAfter": "Putting individual liberty first is how this sorter separates the card from Liberal conservatism, not a claim about every use of the term.",
+   "citationBefore": "On the relation between conservatism and liberalism (“the standpoint of freedom vs. standpoint of paternalism”) and Burke’s acceptance of limited reform.",
+   "citationAfter": "On the relation between conservatism and liberalism (“the standpoint of freedom vs. standpoint of paternalism”) and Burke’s acceptance of limited reform. The last sentence follows Tocqueville, Democracy in America, vol. I, chapter XVII, on manners and religion as causes that maintain the democratic republic."
+  },
+  {
+   "card": "Corporatocracy",
+   "field": "quoteSource",
+   "noteBefore": "The term generally names a critical diagnosis. The sorter treats it as an ideal-typical result, not an endorsed political programme.",
+   "noteAfter": "The term is usually a critic’s word. The card describes a type, not a declared programme."
+  },
+  {
+   "card": "Council Communism (Organizational Dualism)",
+   "field": "quoteSource",
+   "noteBefore": "Replaces an extract from the same section that was cut off mid-sentence and ended with the fragment “And the party.”",
+   "noteAfter": null
+  },
+  {
+   "card": "Council Communism (Organizational Dualism)",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read for this round: “Factory organisation or union together with party!”; the section argues that neither the factory organisation nor the party can win alone. The contrast with Pannekoek follows the neighbouring card’s source.",
+   "noteAfter": null,
+   "citationBefore": "Herman Gorter, The Organisation of the Proletariat’s Class Struggle (Berlin: KAPD, 1921), section 3, “The Unity of General Union of Workers and Communist Party”; translated by D. A. Smart in Pannekoek and Gorter’s Marxism (1977). The quotation was re-checked in R64, and the argument it comes from was re-read for this round.",
+   "citationAfter": "Herman Gorter, The Organisation of the Proletariat’s Class Struggle (Berlin: KAPD, 1921), section 3, “The Unity of General Union of Workers and Communist Party”; translated by D. A. Smart in Pannekoek and Gorter’s Marxism (1977). The section argues that neither the factory organisation nor the party can win alone."
+  },
+  {
+   "card": "Council Communism (Organizational Unitarism)",
+   "field": "quoteSource",
+   "noteBefore": "Re-read for this round on the page that carries the exact wording; the variant text of 1936/1941 is linked from the description source.",
+   "noteAfter": null
+  },
+  {
+   "card": "Council Communism (Organizational Unitarism)",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read for this round. The earlier reliance on Workers’ Councils (1946), not re-read, is withdrawn.",
+   "noteAfter": null
+  },
+  {
+   "card": "De Leonism",
+   "field": "quoteSource",
+   "citationBefore": "Daniel De Leon, Reform or Revolution, address at Wells Memorial Hall, Boston, 26 January 1896; p. 22, closing answer. Description: Socialist Reconstruction of Society, Minneapolis, 10 July 1905, “Third Clause,” discussion of political action and industrial administration. Originally published as The Preamble of the I.W.W.",
+   "citationAfter": "Daniel De Leon, Reform or Revolution, address at Wells Memorial Hall, Boston, 26 January 1896; p. 22, closing answer."
+  },
+  {
+   "card": "De Leonism",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read for this round: political bodies would “adjourn themselves, on the spot, sine die”; the economic organisation is fit “to ‘take and hold’ the industrial administration of the country’s productive activity”; its constituent bodies “must be exclusively industrial”.",
+   "noteAfter": null,
+   "citationBefore": "Daniel De Leon, Socialist Reconstruction of Society, address delivered at Union Temple, Minneapolis, 10 July 1905 (originally titled The Preamble of the I.W.W.), marxists.org. The “Third Clause” discussion of political action and industrial administration is the passage the existing description follows, as the earlier source line records.",
+   "citationAfter": "Daniel De Leon, Socialist Reconstruction of Society, address delivered at Union Temple, Minneapolis, 10 July 1905 (originally titled The Preamble of the I.W.W.), marxists.org. See the “Third Clause”, on political action and industrial administration. Political bodies would “adjourn themselves, on the spot, sine die”; the economic organisation is fit “to ‘take and hold’ the industrial administration of the country’s productive activity”; its constituent bodies “must be exclusively industrial”."
+  },
+  {
+   "card": "Democratic Confederalism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card could not be found in Öcalan’s texts and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Democratic Confederalism",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read for this round; page numbers follow the PDF’s page markers. The earlier “communes and councils” and “coexistence of peoples” wording has been narrowed to what the pages state.",
+   "noteAfter": null
+  },
+  {
+   "card": "Democratic socialism",
+   "field": "quoteSource",
+   "noteBefore": "The page is filed under 1970; the date follows the archive’s Spanish text of the same message. Translator not named. Replaces Wilhelm Liebknecht’s “Socialism without democracy is pseudo-socialism…”, from a pamphlet that rejects the parliamentary road.",
+   "noteAfter": "The archive files the speech under 1970, but it dates from 21 May 1971. Translator not named."
+  },
+  {
+   "card": "Developed Socialism (Brezhnev)",
+   "field": "quoteSource",
+   "citationBefore": "Constitution (Fundamental Law) of the Union of Soviet Socialist Republics, adopted October 7, 1977, Preamble. Text checked against the University of Bern ICL transcription; translator or edition not identified.",
+   "citationAfter": "Constitution (Fundamental Law) of the Union of Soviet Socialist Republics, adopted October 7, 1977, Preamble. Text: University of Bern ICL; translator not named."
+  },
+  {
+   "card": "Developed Socialism (Brezhnev)",
+   "field": "descriptionSource",
+   "noteBefore": "Dated Soviet 1966–1977 profile, not every subsequent definition of developed socialism. The state-of-the-whole-people and class-antagonism claims described the USSR in the official programme and constitution, not a historical finding accepted by all scholars.",
+   "noteAfter": "A profile of the Soviet doctrine of 1966–1977, not of every later use of the term. That the state now belonged to the whole people was the official claim, not a finding all scholars accept."
+  },
+  {
+   "card": "Distributism",
+   "field": "quoteSource",
+   "noteBefore": "Wording read in a full copy of the Gutenberg text. Replaces “Men feel that the cruelty to the poor is a kind of cruelty to animals…” from his study of Dickens.",
+   "noteAfter": null
+  },
+  {
+   "card": "Distributist Reactionaryism",
+   "field": "descriptionSource",
+   "noteBefore": "The pairing with monarchical restoration is the sorter’s composite, not Belloc’s programme in this book.",
+   "noteAfter": "The pairing with a restored monarchy is this sorter’s own, not Belloc’s programme in this book."
+  },
+  {
+   "card": "Divine monarchy",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “Hell is a democracy. Heaven is a kingdom.”, attributed to John of Kronstadt. The slogan first appears as the motto of the Moscow monarchist newspaper Zemshchina in 1990 and was attributed to him only from 1998 (Petr Pashkov, Aletheia, VK).",
+   "noteAfter": null
+  },
+  {
+   "card": "Ego-Communism",
+   "field": "quoteSource",
+   "noteBefore": "Wording read in a full copy of the Gutenberg text. Replaces “Greed in its fullest sense is the only possible basis of communist society” (For Ourselves, The Right To Be Greedy, 1974), whose authors defend a dictatorship of the proletariat through workers’ councils.",
+   "noteAfter": null
+  },
+  {
+   "card": "Ego-Communism",
+   "field": "descriptionSource",
+   "noteBefore": "Wilde did not use the name of this result. The sentence on For Ourselves follows The Right To Be Greedy (1974), theses 42 and 45 and its notes on workers’ councils (The Anarchist Library). The last sentence follows Stirner, The Ego and His Own, on communism (Project Gutenberg 34580).",
+   "noteAfter": "Wilde did not use the name of this result.",
+   "citationBefore": "Wilde, on common property (“converting private property into public wealth”), on government (“the State must give up all idea of government”) and on its aim (“Individualism, then, is what through Socialism we are to attain to”).",
+   "citationAfter": "Wilde, on common property (“converting private property into public wealth”), on government (“the State must give up all idea of government”) and on its aim (“Individualism, then, is what through Socialism we are to attain to”). On For Ourselves: The Right To Be Greedy (1974), theses 42 and 45 and its notes on workers’ councils (The Anarchist Library). On Stirner: The Ego and His Own, on communism (Project Gutenberg 34580)."
+  },
+  {
+   "card": "Esoteric Nazism",
+   "field": "quoteSource",
+   "noteBefore": "Scope: principally postwar esoteric Hitlerism, not esoteric fascism in general or the entire historical Nazi movement. The previously displayed Himmler quotation lacked adequate attribution for this specific current.",
+   "noteAfter": "Covers mainly the esoteric Hitlerism of the postwar years, not esoteric fascism in general or the whole Nazi movement."
+  },
+  {
+   "card": "Esoteric Nazism",
+   "field": "descriptionSource",
+   "citationBefore": "Same as the quotation source: the editorial text serves as both quotation and description.",
+   "citationAfter": "Arthur Versluis, “Savitri Devi, Miguel Serrano and the global phenomenon of esoteric Hitlerism,” in Occultism in a Global Perspective, ed. Henrik Bogdan and Gordan Djurdjevic (Acumen, 2013), pp. 121–134 (online 5 March 2014); Nicholas Goodrick-Clarke, Black Sun: Aryan Cults, Esoteric Nazism and the Politics of Identity (NYU Press, 2001), chs. 5 and 9; and Hitler’s Priestess: Savitri Devi, the Hindu-Aryan Myth, and Neo-Nazism (NYU Press, 1998), description and introduction."
+  },
+  {
+   "card": "Especifismo",
+   "field": "quoteSource",
+   "noteBefore": "The card cites the English translation as published (Zabalaza Books, 7 January 2024), from the Spanish text at alasbarricadas.org; the Spanish original’s date is not stated on either page.",
+   "noteAfter": "The English translation dates from 2024; the date of the Spanish original is not given.",
+   "citationBefore": "Uruguayan Anarchist Federation (FAU), “Popular Power: People’s Ability to Organise their Own Society,” English translation by Jonathan Payn (Zabalaza Books, 7 January 2024), The Anarchist Library. Passage checked word for word on the page.",
+   "citationAfter": "Uruguayan Anarchist Federation (FAU), “Popular Power: People’s Ability to Organise their Own Society,” English translation by Jonathan Payn (Zabalaza Books, 7 January 2024), The Anarchist Library."
+  },
+  {
+   "card": "Especifismo",
+   "field": "descriptionSource",
+   "citationBefore": "Felipe Corrêa, “Especifismo and Synthesis/Synthesism” (22 December 2009; translated by Jonathan, ZACF), The Anarchist Library. Passages checked word for word on the page: the term “was first advocated by the Uruguayan Anarchist Federation (FAU)”; the specific organisation has “theoretical and ideological unity; unified strategy and tactics” and stresses “the commitment of militants”; struggle takes place “on two distinct levels: that of the anarchist organisation and that of the popular movements — which must form on the basis of need and not be restricted to a particular ideology.”",
+   "citationAfter": "Felipe Corrêa, “Especifismo and Synthesis/Synthesism” (22 December 2009; translated by Jonathan, ZACF), The Anarchist Library. Key passages: the term “was first advocated by the Uruguayan Anarchist Federation (FAU)”; the specific organisation has “theoretical and ideological unity; unified strategy and tactics” and stresses “the commitment of militants”; struggle takes place “on two distinct levels: that of the anarchist organisation and that of the popular movements — which must form on the basis of need and not be restricted to a particular ideology.”"
+  },
+  {
+   "card": "Falangism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card could not be traced and has been replaced with the party programme.",
+   "noteAfter": null
+  },
+  {
+   "card": "Fascism",
+   "field": "quoteSource",
+   "noteBefore": "A contemporary press translation; the Italian original was not inspected.",
+   "noteAfter": "A press translation of the time; the Italian original was not consulted."
+  },
+  {
+   "card": "Fascist Futurism",
+   "field": "quoteSource",
+   "noteBefore": "Vittorio Veneto was Italy’s last victory of the First World War. The same words appear in the Futurists’ own notice of the book (Memofonte no. 363).",
+   "noteAfter": "Vittorio Veneto was Italy’s last victory of the First World War."
+  },
+  {
+   "card": "Feudal monarchy",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “The modern absolutism, which we find the most natural thing in the world, would have been quite beyond the dreams of the most absolute of kings.”, attributed to Bertrand de Jouvenel; found only on quotation sites, which assign it to Sovereignty (1955) rather than On Power, and not checked in either book.",
+   "noteAfter": null
+  },
+  {
+   "card": "Fiumanism",
+   "field": "quoteSource",
+   "noteBefore": "Translator not named; the Italian text of D’Annunzio’s final version was not checked.",
+   "noteAfter": "Translator not named."
+  },
+  {
+   "card": "Focoism",
+   "field": "quoteSource",
+   "noteBefore": "This wording matches the Penguin Modern Classics edition; the translator of the linked text is not stated, and other translations word the sentence differently.",
+   "noteAfter": "Translations of this sentence differ; the translator of this one is not named."
+  },
+  {
+   "card": "Focoism",
+   "field": "descriptionSource",
+   "noteBefore": "Guevara’s own account; “foco” as a named theory is also associated with Régis Debray, whose writings were not consulted for this description.",
+   "noteAfter": "Guevara’s own account. “Foco” as a named theory is also associated with Régis Debray.",
+   "citationBefore": "Ernesto Che Guevara, “Guerrilla Warfare: A Method,” Cuba Socialista, no. 25 (September 1963), reprinted in The Che Reader (Ocean Press, 2005); and Guerrilla Warfare (1961), chapter 1, “General Principles of Guerrilla Warfare.” Both state, as the second lesson of the Cuban Revolution, that insurrection can itself create the conditions for revolution. Checked against the Marxists Internet Archive transcription of the 1963 article.",
+   "citationAfter": "Ernesto Che Guevara, “Guerrilla Warfare: A Method,” Cuba Socialista, no. 25 (September 1963), reprinted in The Che Reader (Ocean Press, 2005); and Guerrilla Warfare (1961), chapter 1, “General Principles of Guerrilla Warfare.” Both state, as the second lesson of the Cuban Revolution, that insurrection can itself create the conditions for revolution. Text of the 1963 article: Marxists Internet Archive."
+  },
+  {
+   "card": "Fourierism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card could not be traced to a text by Fourier and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Fourierism",
+   "field": "descriptionSource",
+   "noteBefore": "The phalanx and the grouping of work checked in “The Establishment of a Trial Phalanx”: “A passional series will be assigned to each type of work, and it will divide up its members into subdivisions and groups” (https://www.marxists.org/reference/archive/fourier/works/ch19.htm).",
+   "noteAfter": null,
+   "citationBefore": "The same selection, on the role of the passions in Fourier’s system.",
+   "citationAfter": "The same selection, on the role of the passions in Fourier’s system. On the phalanx and the grouping of work: “The Establishment of a Trial Phalanx”: “A passional series will be assigned to each type of work, and it will divide up its members into subdivisions and groups” (https://www.marxists.org/reference/archive/fourier/works/ch19.htm)."
+  },
+  {
+   "card": "Gastevism",
+   "field": "descriptionSource",
+   "noteBefore": "The scientific-organization clause checked in Kendall E. Bailes, “Alexei Gastev and the Soviet Controversy over Taylorism, 1918–24” (1977): Gastev directed the Central Labour Institute, formed in 1920 under the trade unions, and popularized “scientific organization of work” (NOT) (https://Monoskop.org/images/1/1c/Bailes_Kendall_A_1977_Alexei_Gastev_and_the_Soviet_Controversy_over_Taylorism_1918-1924.pdf).",
+   "noteAfter": null,
+   "citationBefore": "Alexei Gastev, “How to Work,” translated by the Russian Reader (2018): the page behind the card’s quotation, which gives the working rules the description’s “industrial discipline” and “working habits” refer to.",
+   "citationAfter": "Alexei Gastev, “How to Work,” translated by the Russian Reader (2018): the working rules behind the words “industrial discipline” and “working habits”. Also Kendall E. Bailes, “Alexei Gastev and the Soviet Controversy over Taylorism, 1918–24” (1977): Gastev directed the Central Labour Institute, formed in 1920 under the trade unions, and popularized the “scientific organization of work” (https://Monoskop.org/images/1/1c/Bailes_Kendall_A_1977_Alexei_Gastev_and_the_Soviet_Controversy_over_Taylorism_1918-1924.pdf)."
+  },
+  {
+   "card": "Geoanarchism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “As no man made the land, so no man can claim a right of ownership in the land.”, attributed to Henry George only on quotation websites; no primary source was found.",
+   "noteAfter": null,
+   "citationBefore": "Fred Foldvary, “Geoanarchism” (July 2001). Sentence checked word for word on the page; in the text it begins “Therefore, the land rent …”.",
+   "citationAfter": "Fred Foldvary, “Geoanarchism” (July 2001). In the text the sentence begins “Therefore, the land rent …”."
+  },
+  {
+   "card": "Geoanarchism",
+   "field": "descriptionSource",
+   "citationBefore": "Fred Foldvary, “Geoanarchism” (July 2001), School of Cooperative Individualism library. Passages checked word for word on the page: George’s movement and the name “geoism”; “Land includes all natural resources, and excludes all that is a product of human action”; “Private communities today such as hotels and condominiums use geoist financing”; “In the anarchist context, private communities and companies would provide the civic works and collect the payments by contract”; geoist communities would “distribute that equally to the population in those communities.”",
+   "citationAfter": "Fred Foldvary, “Geoanarchism” (July 2001), School of Cooperative Individualism library. Key passages: George’s movement and the name “geoism”; “Land includes all natural resources, and excludes all that is a product of human action”; “Private communities today such as hotels and condominiums use geoist financing”; “In the anarchist context, private communities and companies would provide the civic works and collect the payments by contract”; geoist communities would “distribute that equally to the population in those communities.”"
+  },
+  {
+   "card": "Georgism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card (“three ways … work, gift, theft”) could not be found in The Crime of Poverty, to which it is usually traced, and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Guild socialism",
+   "field": "descriptionSource",
+   "noteBefore": "Cole’s proposed system, not a formula for every guild socialist. Pages used: 46–49, 68–70, 81–88, 141–143 and 149–158.",
+   "noteAfter": "Cole’s own system, not a formula for every guild socialist.",
+   "citationBefore": "G. D. H. Cole’s account of national guilds, consumers’ bodies and the commune.",
+   "citationAfter": "G. D. H. Cole’s account of national guilds, consumers’ bodies and the commune. Pages 46–49, 68–70, 81–88, 141–143 and 149–158."
+  },
+  {
+   "card": "Hereditary Monarchy",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “I would rather obey a fine lion, much stronger than myself, than two hundred rats of my own species.”, attributed to François-Marie Arouet (Voltaire), for which no work, letter or date was given and none was verified.",
+   "noteAfter": null
+  },
+  {
+   "card": "Hereditary Monarchy",
+   "field": "descriptionSource",
+   "noteBefore": "The inheritance clause states what makes the monarchy hereditary; Bagehot’s argument is about the British crown, not hereditary rule in general.",
+   "noteAfter": "Bagehot’s argument is about the British crown, not hereditary rule in general."
+  },
+  {
+   "card": "Heterodox Trotskyism (Cliffite)",
+   "field": "quoteSource",
+   "citationBefore": "Tony Cliff, Trotskyism after Trotsky (1999), chapter 1, “Recognising the problem.” Text checked against the Marxists Internet Archive transcription. Publication details beyond the year were not checked.",
+   "citationAfter": "Tony Cliff, Trotskyism after Trotsky (1999), chapter 1, “Recognising the problem.” Text: Marxists Internet Archive."
+  },
+  {
+   "card": "Heterodox Trotskyism (Cliffite)",
+   "field": "descriptionSource",
+   "noteBefore": "An adherent’s own account of the tendency; no independent scholarship was consulted for this description.",
+   "noteAfter": "An adherent’s own account of the tendency.",
+   "citationBefore": "Tony Cliff, Trotskyism after Trotsky (1999), chapter 1, “Recognising the problem,” which names the three theories (state capitalism, the permanent arms economy, deflected permanent revolution) and the three areas they address (Russia and Eastern Europe, advanced capitalist countries, the Third World). Text checked against the Marxists Internet Archive transcription.",
+   "citationAfter": "Tony Cliff, Trotskyism after Trotsky (1999), chapter 1, “Recognising the problem,” which names the three theories (state capitalism, the permanent arms economy, deflected permanent revolution) and the three areas they address (Russia and Eastern Europe, advanced capitalist countries, the Third World). Text: Marxists Internet Archive."
+  },
+  {
+   "card": "Hoppeanism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card (“The state operates in a legal vacuum…”) could not be traced and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Hoppeanism",
+   "field": "descriptionSource",
+   "noteBefore": "Hoppe’s book also calls for “physically removing” advocates of rival lifestyles from such communities; the sorter’s card records the doctrine without endorsing it.",
+   "noteAfter": "Hoppe’s book also calls for “physically removing” advocates of rival lifestyles from such communities. The card records the doctrine without endorsing it."
+  },
+  {
+   "card": "Illegalism",
+   "field": "quoteSource",
+   "noteBefore": "The card gives Parry’s English. Bonnot’s last writings were reported as his “will” in the press at the time (e.g. Dominion, 1 May 1912, Papers Past: https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19120501.2.23); the French wording was not compared. A stray leading space was removed from the card.",
+   "noteAfter": "The English wording is Parry’s.",
+   "citationBefore": "Jules Bonnot, last written lines, in English as given in Richard Parry, The Bonnot Gang: The Story of the French Illegalists (1987), The Anarchist Library (retrieved from libcom.org). Passage checked word for word on the page.",
+   "citationAfter": "Jules Bonnot, last written lines, in English as given in Richard Parry, The Bonnot Gang: The Story of the French Illegalists (1987), The Anarchist Library (retrieved from libcom.org). Bonnot’s last writings were reported at the time as his “will” (e.g. Dominion, 1 May 1912, Papers Past: https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19120501.2.23)."
+  },
+  {
+   "card": "Illegalism",
+   "field": "descriptionSource",
+   "citationBefore": "Carl Tobias Frayne, Individualist Anarchism in France and its Legacy (PhD thesis, University of Cambridge, 2022), The Anarchist Library. Sentences checked word for word on the page: “The main illegalist practices in the late nineteenth and early twentieth centuries were theft, robbery, and burglary”; illegalists “ran the risk of falling into much greater servitude than wage labour, namely prison or forced labour.” Richard Parry, The Bonnot Gang (1987), calls l’anarchie the gang’s “ideological mentor.”",
+   "citationAfter": "Carl Tobias Frayne, Individualist Anarchism in France and its Legacy (PhD thesis, University of Cambridge, 2022), The Anarchist Library. Key passages: “The main illegalist practices in the late nineteenth and early twentieth centuries were theft, robbery, and burglary”; illegalists “ran the risk of falling into much greater servitude than wage labour, namely prison or forced labour.” Richard Parry, The Bonnot Gang (1987), calls l’anarchie the gang’s “ideological mentor.”"
+  },
+  {
+   "card": "Dialectical Prometheanism",
+   "field": "quoteSource",
+   "noteBefore": "Not published elsewhere; supplied by the author, the site’s maintainer, who confirmed on 2026-12-18 that the card is its first publication. The opening echoes Marx and Engels’s definition of communism as “the real movement” in The German Ideology.",
+   "noteAfter": "Written for this site by the author, its maintainer. The opening echoes Marx and Engels’s definition of communism as “the real movement” in The German Ideology."
+  },
+  {
+   "card": "Dialectical Prometheanism",
+   "field": "descriptionSource",
+   "noteBefore": "Editorial summary of the author’s position for his review; not a separately published account. For Marx’s side of the comparison see the Classical Marxism card.",
+   "noteAfter": "A summary of the author’s position. For Marx’s side of the comparison see the Classical Marxism card."
+  },
+  {
+   "card": "Immortalist Communism",
+   "field": "quoteSource",
+   "noteBefore": "Source confirmed by the site’s maintainer on 2026-12-18.",
+   "noteAfter": null,
+   "citationBefore": "Phil A. Neel, “Theory of the Party”, Ill Will, 6 September 2025, section “The formal party (ephemeral)”. Wording checked on the Ill Will page.",
+   "citationAfter": "Phil A. Neel, “Theory of the Party”, Ill Will, 6 September 2025, section “The formal party (ephemeral)”."
+  },
+  {
+   "card": "Immortalist Communism",
+   "field": "descriptionSource",
+   "noteBefore": "The name “Immortalist Communism” is the sorter’s label; whether Neel uses the term was not checked.",
+   "noteAfter": "The name “Immortalist Communism” is the sorter’s label."
+  },
+  {
+   "card": "Individualist Anarchism",
+   "field": "quoteSource",
+   "noteBefore": "Wording read in a full copy of the Gutenberg text; the printed text sets “I” in italics. Replaces Oscar Wilde’s “All authority is quite degrading…”. That essay, The Soul of Man under Socialism, argues for “converting private property into public wealth”, which this result rejects.",
+   "noteAfter": null
+  },
+  {
+   "card": "Individualist Anarchism",
+   "field": "descriptionSource",
+   "citationBefore": "Carl Tobias Frayne, Individualist Anarchism in France and its Legacy (PhD thesis, University of Cambridge, 2022), The Anarchist Library. Passages checked word for word on the page: three “ideal types based on individualist modes of action, namely insurrectionist, egoist, and constructivist”; “Stirner’s influence was minor until the 1900s”; the French translation of Stirner’s book appeared in 1899 as L’Unique et sa propriété. The middle sentence states the distinction this sorter’s route draws.",
+   "citationAfter": "Carl Tobias Frayne, Individualist Anarchism in France and its Legacy (PhD thesis, University of Cambridge, 2022), The Anarchist Library. Key passages: three “ideal types based on individualist modes of action, namely insurrectionist, egoist, and constructivist”; “Stirner’s influence was minor until the 1900s”; the French translation of Stirner’s book appeared in 1899 as L’Unique et sa propriété. The middle sentence states the distinction this sorter’s route draws."
+  },
+  {
+   "card": "Ingsoc",
+   "field": "descriptionSource",
+   "noteBefore": "Ingsoc is a fictional regime, not Orwell's political program. Orwell's personal political commitments were democratic-socialist and anti-totalitarian.",
+   "noteAfter": "Ingsoc is a fictional regime, not Orwell’s own programme. Orwell was a democratic socialist and opposed totalitarianism."
+  },
+  {
+   "card": "Insurrectionary Anarchism",
+   "field": "quoteSource",
+   "citationBefore": "Alfredo M. Bonanno, Armed Joy (La gioia armata, Edizioni Anarchismo, Catania, 1977; translated by Jean Weir, Elephant Editions, 1998), The Anarchist Library. Sentence checked word for word on the page.",
+   "citationAfter": "Alfredo M. Bonanno, Armed Joy (La gioia armata, Edizioni Anarchismo, Catania, 1977; translated by Jean Weir, Elephant Editions, 1998), The Anarchist Library."
+  },
+  {
+   "card": "Insurrectionary Anarchism",
+   "field": "descriptionSource",
+   "citationBefore": "Alfredo M. Bonanno, The Insurrectional Project (1998; Elephant Editions, 2000; translated by Jean Weir with John Moore and Leigh Stracross), The Anarchist Library. Passages checked word for word on the page: “affinity groups composed of anarchists … their linking together in an informal organisation, the constitution of base nuclei in a situation of mass struggle”; affinity groups based “on the strength of mutual personal knowledge” in place of traditional federations; base nuclei “are not composed of anarchists alone.” Armed Joy (1977) on “rigid models” and seriousness was checked on its own page.",
+   "citationAfter": "Alfredo M. Bonanno, The Insurrectional Project (1998; Elephant Editions, 2000; translated by Jean Weir with John Moore and Leigh Stracross), The Anarchist Library. Key passages: “affinity groups composed of anarchists … their linking together in an informal organisation, the constitution of base nuclei in a situation of mass struggle”; affinity groups based “on the strength of mutual personal knowledge” in place of traditional federations; base nuclei “are not composed of anarchists alone.” Armed Joy (1977) speaks of “rigid models” and seriousness."
+  },
+  {
+   "card": "Integralism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces a Charles Maurras quotation and the Brazilian Integralist sigma banner, which belonged to different traditions.",
+   "noteAfter": null
+  },
+  {
+   "card": "Italian Left-Communism (Battaglia)",
+   "field": "quoteSource",
+   "citationBefore": "Onorato Damen, “Centralised Party, Yes – Centralism over the Party, No!” (1951), translated by J. S. Daborn. The sentence was located on the marxists.org page by page extraction.",
+   "citationAfter": "Onorato Damen, “Centralised Party, Yes – Centralism over the Party, No!” (1951), translated by J. S. Daborn. Text: marxists.org."
+  },
+  {
+   "card": "Italian Left-Communism (Battaglia)",
+   "field": "descriptionSource",
+   "noteBefore": "The 1952 break and the Battaglia Comunista label checked on marxists.org: Damen’s “Points of Disagreement with the 1952 ‘Platform’ Drafted by Bordiga” (Battaglia Comunista no. 5, March 1952) and “Five Letters and an Outline of the Disagreement” (Prometeo, April 1952), published “soon after the split” (https://www.marxists.org/archive/damen/1952/five-letters.htm). The last sentence follows the theses of the Damen tendency at the 1952 congress, as printed by the Internationalist Communist Tendency (https://leftcom.org/en/node/7241).",
+   "noteAfter": null,
+   "citationBefore": "Onorato Damen, “Centralised Party, Yes – Centralism over the Party, No!” (1951), translated by J. S. Daborn, from the book Bordiga, validità e limiti d’una esperienza nella storia della “sinistra italiana,” marxists.org. The page criticises the “Programmists” for demanding a party organisation of “chemical purity.” Council power: Internationalist Communist Tendency, “The Internationalist Communist Party” (leftcom.org, 5 February 2020), on the party as political leader of councils that alone exercise power, and the split with Programma Comunista.",
+   "citationAfter": "Onorato Damen, “Centralised Party, Yes – Centralism over the Party, No!” (1951), translated by J. S. Daborn, from the book Bordiga, validità e limiti d’una esperienza nella storia della “sinistra italiana,” marxists.org. The page criticises the “Programmists” for demanding a party organisation of “chemical purity.” Council power: Internationalist Communist Tendency, “The Internationalist Communist Party” (leftcom.org, 5 February 2020), on the party as political leader of councils that alone exercise power, and the split with Programma Comunista. On the break of 1952: Damen’s “Points of Disagreement with the 1952 ‘Platform’ Drafted by Bordiga” (Battaglia Comunista no. 5, March 1952) and “Five Letters and an Outline of the Disagreement” (Prometeo, April 1952; https://www.marxists.org/archive/damen/1952/five-letters.htm). The last sentence follows the theses of the Damen tendency at the 1952 congress, as printed by the Internationalist Communist Tendency (https://leftcom.org/en/node/7241)."
+  },
+  {
+   "card": "Italian Left-Communism (Programma)",
+   "field": "quoteSource",
+   "noteBefore": "Replaces a line (“Communists have no codified constitutions to propose…”) that could not be found in any Bordiga text.",
+   "noteAfter": null,
+   "citationBefore": "Amadeo Bordiga, “Characteristic Theses of the Party” (Florence, 8–9 December 1951), I. Theory, thesis 4, marxists.org. Sentence located in a search-result extract of the page; the translator is not shown in the extract and was not identified.",
+   "citationAfter": "Amadeo Bordiga, “Characteristic Theses of the Party” (Florence, 8–9 December 1951), I. Theory, thesis 4, marxists.org. Translator not named."
+  },
+  {
+   "card": "Italian Left-Communism (Programma)",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read on the page for this round. The card’s quotation is from the Characteristic Theses of the Party (Florence, December 1951). The last sentence follows The Communist Party no. 55 (2023), https://www.international-communist-party.org/English/TheCPart/TCP_055.htm. The group around Le Prolétaire still judges the Palestinian struggle by its older position, according to its critics in the International Communist Current.",
+   "noteAfter": "The group around Le Prolétaire still judges the Palestinian struggle by the older position, according to its critics in the International Communist Current.",
+   "citationBefore": "Amadeo Bordiga, “Proletarian Dictatorship and Class Party” (Battaglia Comunista nos. 3–5, 1951; English in Communist Program no. 2, March 1976), marxists.org: the proletarian state “as a dialectical tool, a class weapon that will slowly wither away”. Bordiga’s “The Democratic Principle” (1922; libcom.org/article/democratic-principle-amadeo-bordiga) presents Marxist communism as a critique and a negation of democracy.",
+   "citationAfter": "Amadeo Bordiga, “Proletarian Dictatorship and Class Party” (Battaglia Comunista nos. 3–5, 1951; English in Communist Program no. 2, March 1976), marxists.org: the proletarian state “as a dialectical tool, a class weapon that will slowly wither away”. Bordiga’s “The Democratic Principle” (1922; libcom.org/article/democratic-principle-amadeo-bordiga) presents Marxist communism as a critique and a negation of democracy. The last sentence follows The Communist Party no. 55 (2023), https://www.international-communist-party.org/English/TheCPart/TCP_055.htm."
+  },
+  {
+   "card": "Jacobinism",
+   "field": "descriptionSource",
+   "noteBefore": "The site's former 'Pity is treason' attribution to Robespierre was not verifiable and resembles a longer, context-specific statement by Saint-Just at the Convention on 26 February 1794. See Saint-Just's report of 8 Ventôse Year II (26 February 1794), Archives parlementaires, vol. 85, pp. 516–520 (https://www.persee.fr/doc/arcpa_0000-0000_1964_num_85_1_32659_t1_0516_0000_3), for the documented longer phrase linking pity for crime to treason. The Le Chapelier Law of 14 June 1791, reprinted by George Mason University, predates the radical Jacobin government and cannot establish the view of every Jacobin.",
+   "noteAfter": "The saying “Pity is treason”, often given to Robespierre, resembles a longer statement by Saint-Just to the Convention on 26 February 1794. The Le Chapelier Law of 14 June 1791 came before the radical Jacobin government and cannot stand for the view of every Jacobin.",
+   "citationBefore": "Maximilien Robespierre, 'On Political Morality,' speech to the National Convention, 5 February 1794, translated in Richard Bienvenu, ed., The Ninth of Thermidor (Oxford University Press, 1970), pp. 32–49, passages on republican democracy and revolutionary government; Declaration of the Rights of Man and of the Citizen (1793), arts. 1, 21, 25, via Columbia University; Hugh Gough, 'Politics and Power: the Triumph of Jacobinism in Strasbourg, 1791–1793,' Historical Journal 23(2) (1980), pp. 327–352; Yannick Bosc, 'The French Revolution: Popular Sovereignty versus the Centralized State,' Annuaire d'études françaises 58 (2025), pp. 111–130, on historiographic debate over centralization.",
+   "citationAfter": "Maximilien Robespierre, 'On Political Morality,' speech to the National Convention, 5 February 1794, translated in Richard Bienvenu, ed., The Ninth of Thermidor (Oxford University Press, 1970), pp. 32–49, passages on republican democracy and revolutionary government; Declaration of the Rights of Man and of the Citizen (1793), arts. 1, 21, 25, via Columbia University; Hugh Gough, 'Politics and Power: the Triumph of Jacobinism in Strasbourg, 1791–1793,' Historical Journal 23(2) (1980), pp. 327–352; Yannick Bosc, 'The French Revolution: Popular Sovereignty versus the Centralized State,' Annuaire d'études françaises 58 (2025), pp. 111–130, on historiographic debate over centralization. Saint-Just’s report of 8 Ventôse Year II: Archives parlementaires, vol. 85, pp. 516–520 (https://www.persee.fr/doc/arcpa_0000-0000_1964_num_85_1_32659_t1_0516_0000_3)."
+  },
+  {
+   "card": "Juche",
+   "field": "quoteSource",
+   "citationBefore": "Kim Il Sung, “On eliminating dogmatism and formalism and establishing Juche in ideological work,” speech to Party propagandists and agitators, December 28, 1955, Selected Works, vol. I, pp. 582–606. Text checked against the Marxists Internet Archive transcription. Translator not identified.",
+   "citationAfter": "Kim Il Sung, “On eliminating dogmatism and formalism and establishing Juche in ideological work,” speech to Party propagandists and agitators, December 28, 1955, Selected Works, vol. I, pp. 582–606. Text: Marxists Internet Archive. Translator not named."
+  },
+  {
+   "card": "Juche",
+   "field": "descriptionSource",
+   "noteBefore": "Kim explicitly rejects “national communism” as a label for Juche in 1972 and affirms internationalism. The leader-authority fork therefore precedes the national-identity fork.",
+   "noteAfter": "Kim rejected “national communism” as a label for Juche in 1972 and affirmed internationalism."
+  },
+  {
+   "card": "Kraterocracy",
+   "field": "quoteSource",
+   "noteBefore": "Callicles is a character in Plato’s dialogue, which argues against his view. Replaces “Might makes right”, attributed to Ragnar Redbeard, whose 1896 book is titled Might Is Right.",
+   "noteAfter": "Callicles is a character in Plato’s dialogue, which argues against his view."
+  },
+  {
+   "card": "Langean socialism",
+   "field": "quoteSource",
+   "noteBefore": "The opening of Lange’s essay; the original page was not inspected. Replaces a quotation from Political Economy (1963) whose only online copy was on an unsuitable host.",
+   "noteAfter": null,
+   "citationBefore": "Oskar Lange, “On the Economic Theory of Socialism”, Review of Economic Studies 4, nos. 1–2 (1936–37); book edition in Benjamin E. Lippincott, ed., On the Economic Theory of Socialism (Minneapolis: University of Minnesota Press, 1938; McGraw-Hill reprint 1964), p. 57. Checked as quoted in Robert Bradley Jr., “Market Socialism: A Subjectivist Evaluation”, Journal of Libertarian Studies 5, no. 1 (1981), and in F. A. Hayek’s account of the Dickinson–Lange system.",
+   "citationAfter": "Oskar Lange, “On the Economic Theory of Socialism”, Review of Economic Studies 4, nos. 1–2 (1936–37); book edition in Benjamin E. Lippincott, ed., On the Economic Theory of Socialism (Minneapolis: University of Minnesota Press, 1938; McGraw-Hill reprint 1964), p. 57. Quoted in Robert Bradley Jr., “Market Socialism: A Subjectivist Evaluation”, Journal of Libertarian Studies 5, no. 1 (1981), and in F. A. Hayek’s account of the Dickinson–Lange system."
+  },
+  {
+   "card": "Left-rothbardianism",
+   "field": "quoteSource",
+   "noteBefore": "Corrects the card’s earlier punctuation and capitalization.",
+   "noteAfter": null
+  },
+  {
+   "card": "Left-rothbardianism",
+   "field": "descriptionSource",
+   "noteBefore": "The New Left alliance and the corporate clause are checked in Kevin Carson, “Libertarian Forum: A Resource for UnCapitalists?” (2005), which quotes Rothbard on the corporate state: https://theanarchistlibrary.org/library/kevin-carson-libertarian-forum-a-resource-for-uncapitalists.pdf",
+   "noteAfter": null,
+   "citationBefore": "Jeff Deist on The Libertarian Forum, edited by Rothbard and Hess from 1969, quoting Rothbard’s “Confiscation and the Homestead Principle” (15 June 1969): property in the hands of the State is in the hands of thieves and should be liberated as quickly as possible.",
+   "citationAfter": "Jeff Deist on The Libertarian Forum, edited by Rothbard and Hess from 1969, quoting Rothbard’s “Confiscation and the Homestead Principle” (15 June 1969): property in the hands of the State is in the hands of thieves and should be liberated as quickly as possible. On the New Left alliance and the corporate clause: Kevin Carson, “Libertarian Forum: A Resource for UnCapitalists?” (2005), which quotes Rothbard on the corporate state (https://theanarchistlibrary.org/library/kevin-carson-libertarian-forum-a-resource-for-uncapitalists.pdf)."
+  },
+  {
+   "card": "Legionarism",
+   "field": "descriptionSource",
+   "noteBefore": "The earlier “national rebirth”, “disciplined militancy” and “political violence” wording is withdrawn as not checked on this page.",
+   "noteAfter": null
+  },
+  {
+   "card": "Leninism",
+   "field": "quoteSource",
+   "citationBefore": "V. I. Lenin, “Unity,” Put Pravdy no. 59, April 12, 1914; Collected Works, vol. 20 (Moscow: Progress Publishers, 1972), pp. 230–232. Text checked against the Marxists Internet Archive transcription.",
+   "citationAfter": "V. I. Lenin, “Unity,” Put Pravdy no. 59, April 12, 1914; Collected Works, vol. 20 (Moscow: Progress Publishers, 1972), pp. 230–232. Text: Marxists Internet Archive."
+  },
+  {
+   "card": "Leninism",
+   "field": "descriptionSource",
+   "noteBefore": "Stalin’s lectures are an adherent summary used to check how the tradition itself defines Leninism; independent scholarship was not consulted for this description.",
+   "noteAfter": "Stalin’s lectures are an adherent’s summary, used here for how the tradition defines itself.",
+   "citationBefore": "V. I. Lenin, What Is To Be Done? (1902), chapter I, section a, “Dogmatism and ‘Freedom of Criticism’” (“Without revolutionary theory there can be no revolutionary movement”); J. V. Stalin, The Foundations of Leninism (1924), chapters I and VIII. Text checked against the Marxists Internet Archive transcription.",
+   "citationAfter": "V. I. Lenin, What Is To Be Done? (1902), chapter I, section a, “Dogmatism and ‘Freedom of Criticism’” (“Without revolutionary theory there can be no revolutionary movement”); J. V. Stalin, The Foundations of Leninism (1924), chapters I and VIII. Text: Marxists Internet Archive."
+  },
+  {
+   "card": "Liberal conservatism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “When the state does everything for you, it will soon take everything from you”, which has no traceable Thatcher source. Date as given in the Foundation’s header.",
+   "noteAfter": null
+  },
+  {
+   "card": "Liberal conservatism",
+   "field": "descriptionSource",
+   "noteBefore": "An editorial definition built on this speech that sets the sorter’s boundary between this card, Conservative liberalism and Social conservatism; it is not offered as a survey of every use of the term.",
+   "noteAfter": "A definition built on this speech. It separates the card from Conservative liberalism and Social conservatism and does not cover every use of the term."
+  },
+  {
+   "card": "Libertarian distributism",
+   "field": "quoteSource",
+   "noteBefore": "Excerpt; original wording retained.",
+   "noteAfter": null
+  },
+  {
+   "card": "Libertarian Marxism",
+   "field": "quoteSource",
+   "citationBefore": "Daniel Guérin, For a Libertarian Communism, ed. David Berry, section “Three Problems of the Revolution.” Sentence located on the Anarchist Library copy by page extraction; the year and translator of that section were not checked.",
+   "citationAfter": "Daniel Guérin, For a Libertarian Communism, ed. David Berry, section “Three Problems of the Revolution.” Text: The Anarchist Library."
+  },
+  {
+   "card": "Libertarian Marxism",
+   "field": "descriptionSource",
+   "noteBefore": "Contents and introduction headings re-checked; editor and translator corrected from PM Press’s product sheet.",
+   "noteAfter": null
+  },
+  {
+   "card": "Libertarian municipalism",
+   "field": "quoteSource",
+   "noteBefore": "The sentence opens “Libertarian municipalism represents a serious, indeed…”; its end was checked in paraphrase. The earlier quotation, on limits to growth, came from Remaking Society and concerned ecology rather than municipalism.",
+   "noteAfter": null
+  },
+  {
+   "card": "Libertarian socialism",
+   "field": "quoteSource",
+   "noteBefore": "Rocker printed the sentence in italics, without a comma.",
+   "noteAfter": null
+  },
+  {
+   "card": "Libertarian socialism",
+   "field": "descriptionSource",
+   "noteBefore": "The last sentence follows Rocker, Anarcho-Syndicalism: Theory and Practice (1938), chapter 1, which treats mutualism, collectivism and communism as economic assumptions about how to safeguard a free community, not as closed systems (https://libcom.org/library/anarcho-syndicalism-rudolf-rocker-chapter-1).",
+   "noteAfter": null,
+   "citationBefore": "On a free association of productive forces based on cooperative labour, replacing economic monopolies and coercive institutions.",
+   "citationAfter": "On a free association of productive forces based on cooperative labour, replacing economic monopolies and coercive institutions. The last sentence follows Rocker, Anarcho-Syndicalism: Theory and Practice (1938), chapter 1, which treats mutualism, collectivism and communism as economic assumptions about how to safeguard a free community, not as closed systems (https://libcom.org/library/anarcho-syndicalism-rudolf-rocker-chapter-1)."
+  },
+  {
+   "card": "Mao-Spontex",
+   "field": "quoteSource",
+   "noteBefore": "Wording read on the page. Replaces “Servir le peuple”, the French title of Mao’s 1944 speech, which was a slogan rather than a quotation from the movement.",
+   "noteAfter": null
+  },
+  {
+   "card": "Mao-Spontex",
+   "field": "descriptionSource",
+   "noteBefore": "The nickname itself is sourced only through French Wikipedia’s citation of a Le Monde article of 21 May 1969 (“La Ligue communiste s’en prend aux ‘Mao Spontex’”), which was not opened. The earlier Vive la Révolution and sponge-pun clauses are withdrawn.",
+   "noteAfter": "The nickname is sourced only through French Wikipedia, which cites Le Monde of 21 May 1969 (“La Ligue communiste s’en prend aux ‘Mao Spontex’”).",
+   "citationBefore": "Marxists Internet Archive, introduction to the Gauche Prolétarienne documents: the GP as “Heirs to the Maoist Union de la Jeunesse Communiste M-L”, founded in 1969, its hostility to the existing unions, La Cause du peuple, and its decision to dissolve in the fall of 1973. The appeal to new forms of organization is the card’s quotation.",
+   "citationAfter": "Marxists Internet Archive, introduction to the Gauche Prolétarienne documents: the GP as “Heirs to the Maoist Union de la Jeunesse Communiste M-L”, founded in 1969, its hostility to the existing unions, La Cause du peuple, and its decision to dissolve in the fall of 1973. The appeal to new forms of organization is in the quotation."
+  },
+  {
+   "card": "Maoism",
+   "field": "quoteSource",
+   "citationBefore": "Regletto Aldrich Imbong and José María Sison, “Questions on Mao Zedong Thought/Maoism,” November 18, 2019–February 25, 2020, Sison’s answer to question 1. Quotation checked against the DocsLib text of the interview; the linked PDF could not be read by the checking tool.",
+   "citationAfter": "Regletto Aldrich Imbong and José María Sison, “Questions on Mao Zedong Thought/Maoism,” November 18, 2019–February 25, 2020, Sison’s answer to question 1. Also on DocsLib."
+  },
+  {
+   "card": "Maoism",
+   "field": "descriptionSource",
+   "noteBefore": "A dated Sison/Philippine profile, not a general definition of every movement called Maoist or Marxist-Leninist-Maoist; editorial paraphrase, not a direct quotation.",
+   "noteAfter": "A profile of Sison and the Philippine movement, not of every movement called Maoist or Marxist-Leninist-Maoist.",
+   "citationBefore": "Regletto Aldrich Imbong and José María Sison, “Questions on Mao Zedong Thought/Maoism,” November 18, 2019–February 25, 2020, answers to questions 1–2. Text checked against the DocsLib copy of the interview.",
+   "citationAfter": "Regletto Aldrich Imbong and José María Sison, “Questions on Mao Zedong Thought/Maoism,” November 18, 2019–February 25, 2020, answers to questions 1–2. Text: DocsLib copy of the interview."
+  },
+  {
+   "card": "Market anarchism (Carson)",
+   "field": "quoteSource",
+   "noteBefore": "Excerpt; opening capitalization adjusted. Economic profile: Studies in Mutualist Political Economy (2007), chapters 3, 5 and 9.",
+   "noteAfter": null,
+   "citationBefore": "Kevin Carson, “Why Corporate Capitalism is Unsustainable,” Center for a Stateless Society, May 25, 2012, concluding paragraph beginning “In short.” Original English; site declares a public-domain dedication.",
+   "citationAfter": "Kevin Carson, “Why Corporate Capitalism is Unsustainable,” Center for a Stateless Society, May 25, 2012, concluding paragraph beginning “In short.” Original English; site declares a public-domain dedication. On his economics: Studies in Mutualist Political Economy (2007), chapters 3, 5 and 9."
+  },
+  {
+   "card": "Market anarchism (Carson)",
+   "field": "descriptionSource",
+   "noteBefore": "The land clause re-checked for this round: Carson treats “landlord rent on those actually occupying and using land” as a deviation from exchange-value where scarcity is artificial. The earlier phrase “possession based on use” is replaced.",
+   "noteAfter": null,
+   "citationBefore": "Kevin Carson, Studies in Mutualist Political Economy (March 2007), The Anarchist Library. Passages checked word for word on the page: Carson discusses mutual banks and asks about “the residuum of time preference that would exist even in a genuine market economy, without legal privilege to capital,” which he treats as an exchange of labour now for labour later; the individualist anarchists held that “the natural wage of labor in a free market was its product.”",
+   "citationAfter": "Kevin Carson, Studies in Mutualist Political Economy (March 2007), The Anarchist Library. Key passages: Carson discusses mutual banks and asks about “the residuum of time preference that would exist even in a genuine market economy, without legal privilege to capital,” which he treats as an exchange of labour now for labour later; the individualist anarchists held that “the natural wage of labor in a free market was its product.” On land, Carson treats “landlord rent on those actually occupying and using land” as a deviation from exchange-value where scarcity is artificial."
+  },
+  {
+   "card": "Market socialism",
+   "field": "quoteSource",
+   "noteBefore": "David Schweickart’s model.",
+   "noteAfter": null
+  },
+  {
+   "card": "Market socialism",
+   "field": "descriptionSource",
+   "noteBefore": "Schweickart’s own texts: Economic Democracy (2016), Basic Model and sections 10(a), 10(g) and 10(i); An Economic Democracy Reform Agenda (2012), pp. 255–256, on competing parties.",
+   "noteAfter": null,
+   "citationBefore": "Martin O’Neill, “Socialism”, Stanford Encyclopedia of Philosophy, §4.2 “Market Socialism”: Schweickart’s economic democracy, with worker-managed firms, markets for goods and services, and investment socially controlled through democratically accountable public investment banks.",
+   "citationAfter": "Martin O’Neill, “Socialism”, Stanford Encyclopedia of Philosophy, §4.2 “Market Socialism”: Schweickart’s economic democracy, with worker-managed firms, markets for goods and services, and investment socially controlled through democratically accountable public investment banks. Schweickart’s own texts: Economic Democracy (2016), Basic Model and sections 10(a), 10(g) and 10(i); An Economic Democracy Reform Agenda (2012), pp. 255–256, on competing parties."
+  },
+  {
+   "card": "Marxism-Leninism",
+   "field": "quoteSource",
+   "citationBefore": "J. V. Stalin, The Foundations of Leninism (1924), chapter VIII, “The Party.” Text checked against the Marxists Internet Archive transcription. Translator not identified.",
+   "citationAfter": "J. V. Stalin, The Foundations of Leninism (1924), chapter VIII, “The Party.” Text: Marxists Internet Archive. Translator not named."
+  },
+  {
+   "card": "Marxism-Leninism",
+   "field": "descriptionSource",
+   "noteBefore": "Ideal-typical doctrinal position, not denial of national self-determination, patriotism, or political independence. Some Marxist-Leninist currents overlap with National Communism.",
+   "noteAfter": "An ideal type. The doctrine does not deny national self-determination, patriotism or political independence, and some currents overlap with National Communism."
+  },
+  {
+   "card": "Marxism-Leninism (Khrushchev)",
+   "field": "quoteSource",
+   "citationBefore": "Programme of the Communist Party of the Soviet Union, adopted by the 22nd Congress, October 31, 1961 (Moscow: Foreign Languages Publishing House, 1961), pp. 91–92. Text checked against the Internet Archive full-text copy.",
+   "citationAfter": "Programme of the Communist Party of the Soviet Union, adopted by the 22nd Congress, October 31, 1961 (Moscow: Foreign Languages Publishing House, 1961), pp. 91–92. Text: Internet Archive."
+  },
+  {
+   "card": "Marxism-Leninism (Khrushchev)",
+   "field": "descriptionSource",
+   "noteBefore": "The claim about proletarian dictatorship concerned the USSR at an asserted advanced stage; it was not a blanket denial that class struggle occurs during socialism. The 1980 claim concerned communism in its main features; party renewal quotas allowed continuity and exceptions.",
+   "noteAfter": "The claim about proletarian dictatorship applied to the USSR at a stage it was said to have reached; it did not deny that class struggle occurs under socialism. The target of 1980 concerned communism in its main features, and the party renewal quotas allowed exceptions."
+  },
+  {
+   "card": "Marxism-Leninism-Maoism, principally Maoism",
+   "field": "quoteSource",
+   "citationBefore": "Communist Party of Peru, “General Political Line: III. Military Line” (1988), I.1, “On the People’s War in Peru.” Text checked against the Red Library transcription; the sentence is introduced there as the military theory of the proletariat established by Mao, which the Party reaffirms.",
+   "citationAfter": "Communist Party of Peru, “General Political Line: III. Military Line” (1988), I.1, “On the People’s War in Peru.” Text: Red Library; the sentence is introduced there as the military theory of the proletariat established by Mao, which the Party reaffirms."
+  },
+  {
+   "card": "Marxism-Leninism-Maoism, principally Maoism",
+   "field": "descriptionSource",
+   "noteBefore": "Identifies the PCP/Gonzalo Thought current at the 1988 programme, not all Marxist-Leninist-Maoists; editorial paraphrase, not a direct quotation.",
+   "noteAfter": "Follows the Communist Party of Peru and Gonzalo Thought in the programme of 1988, not all Marxist-Leninist-Maoists."
+  },
+  {
+   "card": "Marxism-Leninism-MZT",
+   "field": "quoteSource",
+   "citationBefore": "Deng Xiaoping, “Excerpts From Talks Given in Wuchang, Shenzhen, Zhuhai and Shanghai,” January 18–February 21, 1992. Text checked against the Marxists Internet Archive transcription. Translator not identified.",
+   "citationAfter": "Deng Xiaoping, “Excerpts From Talks Given in Wuchang, Shenzhen, Zhuhai and Shanghai,” January 18–February 21, 1992. Text: Marxists Internet Archive. Translator not named."
+  },
+  {
+   "card": "Megacorporatocracy",
+   "field": "quoteSource",
+   "noteBefore": "A constructed ideal type rather than one movement’s programme; the earlier reference to historical company states is withdrawn.",
+   "noteAfter": "An ideal type, not one movement’s programme."
+  },
+  {
+   "card": "Megacorporatocracy",
+   "field": "descriptionSource",
+   "citationBefore": "Same as the quotation source: the editorial text serves as both quotation and description.",
+   "citationAfter": "On neoreactionary proposals to divide political authority into privately owned states run as corporations (“Gov-Corps”)."
+  },
+  {
+   "card": "Minarchism",
+   "field": "quoteSource",
+   "citationBefore": "Robert Nozick, Anarchy, State, and Utopia (Basic Books, 1974), preface p. ix, first two paragraphs. Scan visually checked; opening sentence quoted.",
+   "citationAfter": "Robert Nozick, Anarchy, State, and Utopia (Basic Books, 1974), preface p. ix, first two paragraphs. Opening sentence."
+  },
+  {
+   "card": "Narodnism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “All the land should belong to all the people.”, attributed to a Socialist-Revolutionary Party pamphlet, with no pamphlet title, date or text given.",
+   "noteAfter": null,
+   "citationBefore": "Program of the secret society Land and Liberty (Zemlya i volya), final revision of May 1878. English text at The Anarchist Library, which gives a 1997 Moscow Archaeographic Center translation; no printed edition was checked.",
+   "citationAfter": "Program of the secret society Land and Liberty (Zemlya i volya), final revision of May 1878. English text at The Anarchist Library, which gives a 1997 Moscow Archaeographic Center translation."
+  },
+  {
+   "card": "Narodnism",
+   "field": "descriptionSource",
+   "noteBefore": "The avoiding-capitalism clause checked in the Encyclopedia of Russian History, “Populists” (Encyclopedia.com): populism has traditionally been defined as a peasant-oriented socialism holding that Russia could avoid a capitalist stage by relying on the peasant commune (https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/populists).",
+   "noteAfter": null,
+   "citationBefore": "The programme’s demands for land to the rural working class and for communal self-government. Its opening states the ultimate ideal.",
+   "citationAfter": "The programme’s demands for land to the rural working class and for communal self-government. Its opening states the ultimate ideal. On avoiding capitalism: Encyclopedia of Russian History, “Populists”, which defines populism as a peasant-oriented socialism holding that Russia could avoid a capitalist stage by relying on the peasant commune (https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/populists)."
+  },
+  {
+   "card": "National anarchism (Southgate, 2009)",
+   "field": "quoteSource",
+   "noteBefore": "The card previously showed an editorial description in place of a quotation.",
+   "noteAfter": null,
+   "citationBefore": "Troy Southgate interviewed by Brett Stevens, amerika.org, 13 January 2009. Sentence checked word for word on the page.",
+   "citationAfter": "Troy Southgate interviewed by Brett Stevens, amerika.org, 13 January 2009."
+  },
+  {
+   "card": "National anarchism (Southgate, 2009)",
+   "field": "descriptionSource",
+   "noteBefore": "Only the abstract of Macklin’s article was read.",
+   "noteAfter": "Based on the abstract of Macklin’s article.",
+   "citationBefore": "Graham D. Macklin, “Co-opting the Counter Culture: Troy Southgate and the National Revolutionary Faction,” Patterns of Prejudice 39, no. 3 (2005): 301–326, DOI 10.1080/00313220500198292. Its abstract was checked word for word on the page on a reproduction (Ted K Archive) and matches the abstract shown by the publisher’s listings: the Faction was “Formed in 1996 by former National Front activist Troy Southgate,” promotes “autonomous rural communities within a decentralized, pan-European framework” and “retains an ideological core that is readily identifiable as fascist.” Southgate’s interview with Brett Stevens (amerika.org, 13 January 2009) supplies the rest: “The NRF was shelved when we finally embraced Anarchism ourselves”; “I don’t agree with voting”; communities “voluntary, rather than enforced.”",
+   "citationAfter": "Graham D. Macklin, “Co-opting the Counter Culture: Troy Southgate and the National Revolutionary Faction,” Patterns of Prejudice 39, no. 3 (2005): 301–326, DOI 10.1080/00313220500198292. The abstract: the Faction was “Formed in 1996 by former National Front activist Troy Southgate,” promotes “autonomous rural communities within a decentralized, pan-European framework” and “retains an ideological core that is readily identifiable as fascist.” Southgate’s interview with Brett Stevens (amerika.org, 13 January 2009) supplies the rest: “The NRF was shelved when we finally embraced Anarchism ourselves”; “I don’t agree with voting”; communities “voluntary, rather than enforced.”"
+  },
+  {
+   "card": "National bolshevism",
+   "field": "quoteSource",
+   "noteBefore": "Russian National Bolshevism · Translated from Russian for this site.",
+   "noteAfter": "Translated from Russian for this site."
+  },
+  {
+   "card": "National Bolshevism (Laufenberg)",
+   "field": "quoteSource",
+   "noteBefore": "The German original was not inspected.",
+   "noteAfter": "The German original was not consulted."
+  },
+  {
+   "card": "National Bolshevism (Laufenberg)",
+   "field": "descriptionSource",
+   "noteBefore": "The proposed alliance with nationalist forces against the Versailles powers is described more fully in ARPLAN’s introduction to their November 1919 address (arplan.org).",
+   "noteAfter": null,
+   "citationBefore": "Appendix to The Communist Left in Germany 1918–1921, on the Hamburg position of Laufenberg and Wolffheim and its relation to the council movement.",
+   "citationAfter": "Appendix to The Communist Left in Germany 1918–1921, on the Hamburg position of Laufenberg and Wolffheim and its relation to the council movement. The proposed alliance with nationalist forces against the Versailles powers is described more fully in ARPLAN’s introduction to their November 1919 address (arplan.org)."
+  },
+  {
+   "card": "National Bolshevism (NBF)",
+   "field": "descriptionSource",
+   "noteBefore": "The Eurasianist link was checked in the SOVA report itself: the split was announced by the Eurasian Youth Union, which SOVA associates with former members of Limonov’s party and with Dugin.",
+   "noteAfter": null,
+   "citationBefore": "Entry on the NBF, founded in Moscow on 29 August 2006 by former NBP members who disagreed with its cooperation with more moderate opposition; with Galina Kozhevnikova and Alexander Verkhovsky, “The Sowing Season in the Field of Russian Nationalism” (SOVA Center, 2007).",
+   "citationAfter": "Entry on the NBF, founded in Moscow on 29 August 2006 by former NBP members who disagreed with its cooperation with more moderate opposition; with Galina Kozhevnikova and Alexander Verkhovsky, “The Sowing Season in the Field of Russian Nationalism” (SOVA Center, 2007). The split was announced by the Eurasian Youth Union, which SOVA associates with former members of Limonov’s party and with Dugin."
+  },
+  {
+   "card": "National Bolshevism (Paetel)",
+   "field": "quoteSource",
+   "noteBefore": "An unofficial translation; the German original was not inspected.",
+   "noteAfter": "An unofficial translation; the German original was not consulted."
+  },
+  {
+   "card": "National Communism",
+   "field": "quoteSource",
+   "citationBefore": "Juraj Benko and Adam Hudek, “Slovak National Communism in Interwar Czechoslovakia,” Nationalities Papers 53, no. 4 (2025): 917–937, DOI 10.1017/nps.2024.71. Quotation checked against the Cambridge Core full text; the page number was not confirmed.",
+   "citationAfter": "Juraj Benko and Adam Hudek, “Slovak National Communism in Interwar Czechoslovakia,” Nationalities Papers 53, no. 4 (2025): 917–937, DOI 10.1017/nps.2024.71."
+  },
+  {
+   "card": "National Communism",
+   "field": "descriptionSource",
+   "noteBefore": "Uses the strong doctrinal sense, in which nationhood and class have equal standing. National Communism has no single program and overlaps some Marxist-Leninisms; this fork is not universally exclusive.",
+   "noteAfter": "Used in the strong sense, in which nation and class have equal standing. National Communism has no single programme and overlaps with some forms of Marxism-Leninism."
+  },
+  {
+   "card": "National conservatism",
+   "field": "quoteSource",
+   "noteBefore": "The bracketed word is supplied from the preceding sentence. The earlier quotation from Enoch Powell (Stockport, 8 June 1973) came from a different author than the programme this card describes.",
+   "noteAfter": "The bracketed word is supplied from the preceding sentence."
+  },
+  {
+   "card": "National distributism",
+   "field": "quoteSource",
+   "noteBefore": "Wording read in a full copy of the Gutenberg text. Chesterton speaks for the distribution of property, not for a strongman regime. Replaces his passage on the fence, from The Thing (1929).",
+   "noteAfter": "Chesterton speaks for the distribution of property, not for a strongman regime."
+  },
+  {
+   "card": "National distributism",
+   "field": "descriptionSource",
+   "noteBefore": "The authoritarian national frame is the sorter’s composite; neither Chesterton nor Belloc proposed it.",
+   "noteAfter": "The strongman state is this sorter’s addition; neither Chesterton nor Belloc proposed it."
+  },
+  {
+   "card": "National georgism",
+   "field": "descriptionSource",
+   "citationBefore": "Same as the quotation source: the editorial text serves as both quotation and description.",
+   "citationAfter": "Henry George, Progress and Poverty (1879), Book VIII, chapter 2, “How Equal Rights to the Land May Be Asserted and Secured”; 1912 edition. The source supports the land policy, not the authoritarian political combination."
+  },
+  {
+   "card": "National liberalism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card (Daniel Webster, 1834) could not be checked against a primary text and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "National liberalism",
+   "field": "descriptionSource",
+   "noteBefore": "The tariff clause checked in GHDI, “Liberal Secessionists’ Declaration (August 30, 1880)”: Bismarck’s turn from free trade to protectionism pressed the National Liberals, and 28 deputies left because the party had not held firm (https://germanhistorydocs.org/forging-an-empire-bismarckian-germany-1866-1890/liberal-secessionists-declaration-august-30-1880).",
+   "noteAfter": null,
+   "citationBefore": "Editors’ introduction and programme: national unity as the major objective, pursued together with “the full satisfaction of the liberal demands of the people”.",
+   "citationAfter": "Editors’ introduction and programme: national unity as the major objective, pursued together with “the full satisfaction of the liberal demands of the people”. On tariffs: GHDI, “Liberal Secessionists’ Declaration (August 30, 1880)”: Bismarck’s turn from free trade to protectionism pressed the National Liberals, and 28 deputies left because the party had not held firm (https://germanhistorydocs.org/forging-an-empire-bismarckian-germany-1866-1890/liberal-secessionists-declaration-august-30-1880)."
+  },
+  {
+   "card": "National socialism",
+   "field": "descriptionSource",
+   "noteBefore": "Dated Hitler-led Nazi Party and regime profile, rather than every earlier or dissident faction using the term. The 1920 programme mixed claims about property, but the regime accommodated private firms under state direction. R35 uses the historically documented industry-over-peasantry policy priority, not an unsupported claim that other Nazis rejected farming, settlement, or the hereditary-farm law.",
+   "noteAfter": "A profile of Hitler’s party and regime, not of every faction that used the name. The programme of 1920 made mixed claims about property, but the regime kept private firms under state direction."
+  },
+  {
+   "card": "National syndicalism",
+   "field": "descriptionSource",
+   "noteBefore": "Author and title read on the essay itself. The 1928 date checked in the Gazzetta Ufficiale of 14 December 1928 (royal decrees of 6 December 1928 recognizing separate national confederations: https://www.gazzettaufficiale.it/eli/gu/1928/12/14/290/sg/pdf); the unions’ loss of their own power after it in a Turin labour history (https://www.museotorino.it/resources/pdf/books/149/files/assets/common/downloads/page0256.pdf).",
+   "noteAfter": null,
+   "citationBefore": "Giuseppe Parlato, “Luigi Razza. Tra sindacato e corporazione”, ICSAIC: Rossoni’s single union as a non-dualistic organism of producers, following Cordova’s studies, and its break-up (“sbloccamento”) into separate organizations; with H. W. Schneider, The Fascist Government of Italy (1936), ch. 4, on Rossoni as the chief champion of national syndicalism.",
+   "citationAfter": "Giuseppe Parlato, “Luigi Razza. Tra sindacato e corporazione”, ICSAIC: Rossoni’s single union as a non-dualistic organism of producers, following Cordova’s studies, and its break-up (“sbloccamento”) into separate organizations; with H. W. Schneider, The Fascist Government of Italy (1936), ch. 4, on Rossoni as the chief champion of national syndicalism. On 1928: Gazzetta Ufficiale of 14 December 1928 (royal decrees of 6 December 1928 recognizing separate national confederations: https://www.gazzettaufficiale.it/eli/gu/1928/12/14/290/sg/pdf); on the unions’ loss of their own power after it, a Turin labour history (https://www.museotorino.it/resources/pdf/books/149/files/assets/common/downloads/page0256.pdf)."
+  },
+  {
+   "card": "Nazi maoism",
+   "field": "quoteSource",
+   "noteBefore": "Read in a scan of the 1969 text. The link goes to Franco Ferraresi’s scholarly article on the Italian radical right, which discusses the book, and not to the neo-fascist text itself.",
+   "noteAfter": "The link goes to Franco Ferraresi’s scholarly article on the Italian radical right, which discusses the book, and not to the neo-fascist text itself."
+  },
+  {
+   "card": "Nazi maoism",
+   "field": "descriptionSource",
+   "noteBefore": "Historical label applied to a heterogeneous Italian neo-fascist milieu, not an organized Marxist faction or synonym for Maoism. Freda’s proposal of cross-faction cooperation is evidence of an advocated strategy, not evidence that all such alliances occurred.",
+   "noteAfter": "A historical label for a mixed Italian neo-fascist milieu, not an organized Marxist faction or a synonym for Maoism. Freda proposed cooperation across factions; that does not show that such alliances took place."
+  },
+  {
+   "card": "Neoconservatism",
+   "field": "descriptionSource",
+   "citationBefore": "William Kristol and Robert Kagan, “Toward a Neo-Reaganite Foreign Policy,” Foreign Affairs 75(4), July/August 1996, pp. 18–32; especially “Benevolent Hegemony” and “Three Imperatives.” Carnegie reprint. Scope: this 1996 foreign-policy program, not every historical strand of neoconservatism.",
+   "citationAfter": "William Kristol and Robert Kagan, “Toward a Neo-Reaganite Foreign Policy,” Foreign Affairs 75(4), July/August 1996, pp. 18–32; especially “Benevolent Hegemony” and “Three Imperatives.” Carnegie reprint. The card covers this 1996 foreign-policy programme, not every strand of neoconservatism."
+  },
+  {
+   "card": "Neoliberalism",
+   "field": "descriptionSource",
+   "noteBefore": "“Neoliberalism” has contested broader uses; the card is scoped to the 1990 policy package. Replaces the earlier Friedman (1962) card, which an independent audit found would answer Yes to abolishing most welfare and regulation.",
+   "noteAfter": "“Neoliberalism” has wider and contested uses; this card covers the policy package of 1990."
+  },
+  {
+   "card": "Neolibertarianism",
+   "field": "quoteSource",
+   "noteBefore": "Excerpt; original wording retained.",
+   "noteAfter": null
+  },
+  {
+   "card": "Neosocialism",
+   "field": "quoteSource",
+   "noteBefore": "English rendering of “ordre, autorité, nation,” attributed through scholarship; the original congress transcript has not been independently checked.",
+   "noteAfter": "English rendering of “ordre, autorité, nation”, as reported by scholars; the original congress record was not consulted."
+  },
+  {
+   "card": "Neosocialism",
+   "field": "descriptionSource",
+   "noteBefore": "The 1933 split and the national framework follow Mathieu Hikaru Desan, Order, Authority, Nation (Cambridge University Press, 2026), whose open page now shows only a summary of the introduction.",
+   "noteAfter": null,
+   "citationBefore": "Marcel Déat, Perspectives socialistes (1930): an intermediate regime rather than a revolution, with power socialized first, then profit, then property; a wide anticapitalist rally that includes the middle classes; and a programme approved by vote.",
+   "citationAfter": "Marcel Déat, Perspectives socialistes (1930): an intermediate regime rather than a revolution, with power socialized first, then profit, then property; a wide anticapitalist rally that includes the middle classes; and a programme approved by vote. On the 1933 split and the national framework: Mathieu Hikaru Desan, Order, Authority, Nation (Cambridge University Press, 2026)."
+  },
+  {
+   "card": "Nilssonianism",
+   "field": "quoteSource",
+   "noteBefore": "The printed page was not inspected.",
+   "noteAfter": "The printed page was not consulted."
+  },
+  {
+   "card": "Nilssonianism",
+   "field": "descriptionSource",
+   "noteBefore": "The earlier use-of-force clause is withdrawn. The printed book was not inspected; the author’s sentences are taken as quoted by readers.",
+   "noteAfter": "Based on the author’s sentences as quoted by readers; the printed book was not consulted."
+  },
+  {
+   "card": "Noocracy",
+   "field": "quoteSource",
+   "noteBefore": "Replaces a popular paraphrase ('doomed to live under the rule of fools') that does not occur in the text.",
+   "noteAfter": null
+  },
+  {
+   "card": "Ordoliberalism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card was traceable only to Wikiquote, without a page, and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Ordoliberalism",
+   "field": "descriptionSource",
+   "noteBefore": "The “economic constitution” and “rules of the game” terms follow Eucken and Böhm as summarized on the University of Helsinki blog Between Law and Politics. The state’s task: Böhm, “to create, preserve and manage that regulative framework which guarantees the functioning of the free market”, and Eucken’s state as guardian of the competitive order, both as quoted in V. J. Vanberg, The Freiburg School: Walter Eucken and Ordoliberalism (Freiburg Discussion Papers 04/11).",
+   "noteAfter": null,
+   "citationBefore": "K. Horn, review essay in The Review of Austrian Economics (2020), on the Freiburg School of Eucken and Böhm, its commitment to a “functional and humane order”, its distance from laissez-faire and its reliance on non-discriminatory general rules.",
+   "citationAfter": "K. Horn, review essay in The Review of Austrian Economics (2020), on the Freiburg School of Eucken and Böhm, its commitment to a “functional and humane order”, its distance from laissez-faire and its reliance on non-discriminatory general rules. The terms “economic constitution” and “rules of the game” follow Eucken and Böhm as summarized on the University of Helsinki blog Between Law and Politics. On the state’s task: Böhm, “to create, preserve and manage that regulative framework which guarantees the functioning of the free market”, and Eucken’s state as guardian of the competitive order, both as quoted in V. J. Vanberg, The Freiburg School: Walter Eucken and Ordoliberalism (Freiburg Discussion Papers 04/11)."
+  },
+  {
+   "card": "Orthodox Marxism",
+   "field": "quoteSource",
+   "citationBefore": "Karl Kautsky, The Class Struggle (Erfurt Program), Chapter IV, §6, “The Structure of the Future State.” English translation by William E. Bohn, Charles H. Kerr & Company, 1910. Description: Chapter IV, §5, and Chapter V, §§9–12. Scope: Kautsky’s Marxism before the First World War, not every current called orthodox Marxism.",
+   "citationAfter": "Karl Kautsky, The Class Struggle (Erfurt Program), Chapter IV, §6, “The Structure of the Future State.” English translation by William E. Bohn, Charles H. Kerr & Company, 1910. See also chapter IV, §5, and chapter V, §§9–12. The card covers Kautsky’s Marxism before the First World War, not every current called orthodox Marxism."
+  },
+  {
+   "card": "Orthodox Trotskyism",
+   "field": "quoteSource",
+   "citationBefore": "Leon Trotsky, The Permanent Revolution (1931), final section, “What is the Permanent Revolution? Basic Postulates,” thesis 8. Text checked against the Marxists Internet Archive transcription. Translator not identified.",
+   "citationAfter": "Leon Trotsky, The Permanent Revolution (1931), final section, “What is the Permanent Revolution? Basic Postulates,” thesis 8. Text: Marxists Internet Archive. Translator not named."
+  },
+  {
+   "card": "Orthodox Trotskyism",
+   "field": "descriptionSource",
+   "citationBefore": "Leon Trotsky, The Permanent Revolution (1931), “What is the Permanent Revolution? Basic Postulates,” theses 2–4 and 8–9; The Revolution Betrayed (1936), chapters 9 and 11 (the bureaucratic caste and political revolution). That the Fourth International accepted this view of the USSR is stated in Tony Cliff, Trotskyism after Trotsky (1999), chapter 1. Text checked against the Marxists Internet Archive transcription.",
+   "citationAfter": "Leon Trotsky, The Permanent Revolution (1931), “What is the Permanent Revolution? Basic Postulates,” theses 2–4 and 8–9; The Revolution Betrayed (1936), chapters 9 and 11 (the bureaucratic caste and political revolution). That the Fourth International accepted this view of the USSR is stated in Tony Cliff, Trotskyism after Trotsky (1999), chapter 1. Text: Marxists Internet Archive."
+  },
+  {
+   "card": "Owenism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card could not be traced and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Owenism",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read for this round: agricultural villages “founded on the principle of united labour, expenditure, and property”; “the natural standard of value is, in principle, human labour”; “the characters of men are formed chiefly by the circumstances in which they are placed”.",
+   "noteAfter": null,
+   "citationBefore": "The Report’s plan for cooperative villages and a labour standard of value.",
+   "citationAfter": "The Report’s plan for cooperative villages and a labour standard of value. Owen on agricultural villages “founded on the principle of united labour, expenditure, and property”; “the natural standard of value is, in principle, human labour”; “the characters of men are formed chiefly by the circumstances in which they are placed”."
+  },
+  {
+   "card": "Participism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card concerned science and rationality rather than parecon and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Participism",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read for this round: the page names councils of workers and consumers, consumption “according to effort and sacrifice”, balanced job complexes and participatory planning. The earlier “in place of markets and central planning” wording is withdrawn as not stated on this page.",
+   "noteAfter": null,
+   "citationBefore": "On remuneration for effort and sacrifice, balanced job complexes, and self-managing councils of workers and consumers using participatory planning.",
+   "citationAfter": "On remuneration for effort and sacrifice, balanced job complexes, and self-managing councils of workers and consumers using participatory planning. The page names councils of workers and consumers, consumption “according to effort and sacrifice”, balanced job complexes and participatory planning."
+  },
+  {
+   "card": "Paternalistic conservatism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “The greatest good you can do for another is not just to share your riches but to reveal to him his own.”, attributed to Disraeli, for which no source in his writings or speeches was verified.",
+   "noteAfter": null
+  },
+  {
+   "card": "Patronalism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “It’s better to be hanged for loyalty than rewarded for betrayal”, attributed to Vladimir Putin, which appears only on quotation websites without a source.",
+   "noteAfter": null
+  },
+  {
+   "card": "Patronalism",
+   "field": "descriptionSource",
+   "citationBefore": "Same as the quotation source: the editorial text serves as both quotation and description.",
+   "citationAfter": "Henry E. Hale, Patronal Politics: Eurasian Regime Dynamics in Comparative Perspective (Cambridge: Cambridge University Press, 2015), Introduction, pp. 9–10. Editorial description; only the quoted phrase is Hale’s."
+  },
+  {
+   "card": "Personal autocracy",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “If you must break the law, do it to seize power. In all other cases, observe it.”, a loose modern rendering of the same lines presented as Caesar’s own words.",
+   "noteAfter": null
+  },
+  {
+   "card": "Personal autocracy",
+   "field": "descriptionSource",
+   "noteBefore": "The Suetonius passage on the card’s quotation (Divus Julius 30) supplies the classical example.",
+   "noteAfter": "The classical example is Caesar, in Suetonius (Divus Julius 30)."
+  },
+  {
+   "card": "Platformism",
+   "field": "quoteSource",
+   "noteBefore": "Quotation unchanged; source added.",
+   "noteAfter": null
+  },
+  {
+   "card": "Platformism",
+   "field": "descriptionSource",
+   "citationBefore": "Dielo Truda (Nestor Makhno, Pyotr Arshinov, Ida Mett, Valevsky, Linsky), Organisational Platform of the Libertarian Communists (first published in France, 1926), The Anarchist Library. Headings and sentences checked word for word on the page: “Theoretical Unity,” “Tactical Unity or the Collective Method of Action,” “Collective Responsibility,” “Federalism”; the General Union of Anarchists; “The practice of acting on one’s personal responsibility should be decisively condemned and rejected in the ranks of the anarchist movement.” Corrêa (2009) describes the authors as Russian exiles.",
+   "citationAfter": "Dielo Truda (Nestor Makhno, Pyotr Arshinov, Ida Mett, Valevsky, Linsky), Organisational Platform of the Libertarian Communists (first published in France, 1926), The Anarchist Library. Key passages: “Theoretical Unity,” “Tactical Unity or the Collective Method of Action,” “Collective Responsibility,” “Federalism”; the General Union of Anarchists; “The practice of acting on one’s personal responsibility should be decisively condemned and rejected in the ranks of the anarchist movement.” Corrêa (2009) describes the authors as Russian exiles."
+  },
+  {
+   "card": "Platonic timocracy",
+   "field": "quoteSource",
+   "noteBefore": "Checked against Paul Shorey’s translation in the Perseus Digital Library, which has “contentiousness and covetousness of honor”.",
+   "noteAfter": "Paul Shorey’s translation has “contentiousness and covetousness of honor”."
+  },
+  {
+   "card": "Political Futurism",
+   "field": "quoteSource",
+   "noteBefore": "Corrects the card’s earlier wording and the author’s name, which had been given as “Emilio Angelo Carlo Marinetti”.",
+   "noteAfter": null
+  },
+  {
+   "card": "Posadism",
+   "field": "quoteSource",
+   "noteBefore": "The original text and the translator were not located, so the wording is not confirmed against a primary source.",
+   "noteAfter": "Quoted at second hand. The original text and its translator have not been located."
+  },
+  {
+   "card": "Posadism",
+   "field": "descriptionSource",
+   "noteBefore": "The book itself was not inspected; the description rests on these secondary accounts.",
+   "noteAfter": "Based on secondary accounts, not on the book itself."
+  },
+  {
+   "card": "Post-Autonomism",
+   "field": "quoteSource",
+   "noteBefore": "Wording read on the page; the Adbusters issue and date are not given there. Replaces a probable paraphrase of Multitude.",
+   "noteAfter": null
+  },
+  {
+   "card": "Post-Autonomism",
+   "field": "descriptionSource",
+   "noteBefore": "Quotations of the book are taken as given in this paper; the book itself was not opened. The earlier Commonwealth and anti-state-strategy clauses are withdrawn.",
+   "noteAfter": "The book is quoted as given in this paper."
+  },
+  {
+   "card": "Post-Civilization",
+   "field": "quoteSource",
+   "citationBefore": "Strangers in a Tangled Wilderness, Post-Civ! (2008), “Premise 2: We’re Not Primitivists,” The Anarchist Library. Sentences checked word for word on the page.",
+   "citationAfter": "Strangers in a Tangled Wilderness, Post-Civ! (2008), “Premise 2: We’re Not Primitivists,” The Anarchist Library."
+  },
+  {
+   "card": "Post-Civilization",
+   "field": "descriptionSource",
+   "citationBefore": "Strangers in a Tangled Wilderness, Post-Civ! A Brief Philosophical and Political Introduction to the Concept of Post-civilization (2008), The Anarchist Library. Passages checked word for word on the page: “the centralizing and expanding urges of political and economic empire”; “Premise 2: We’re Not Primitivists”; “we’re not afraid of horticulture, but we reject monoculture.”",
+   "citationAfter": "Strangers in a Tangled Wilderness, Post-Civ! A Brief Philosophical and Political Introduction to the Concept of Post-civilization (2008), The Anarchist Library. Key passages: “the centralizing and expanding urges of political and economic empire”; “Premise 2: We’re Not Primitivists”; “we’re not afraid of horticulture, but we reject monoculture.”"
+  },
+  {
+   "card": "Post-Left Anarchism",
+   "field": "quoteSource",
+   "citationBefore": "Bob Black, “The Abolition of Work” (first given as a speech in 1980; revised pamphlet 1985), The Anarchist Library. Opening sentence checked word for word on the page.",
+   "citationAfter": "Bob Black, “The Abolition of Work” (first given as a speech in 1980; revised pamphlet 1985), The Anarchist Library."
+  },
+  {
+   "card": "Post-Left Anarchism",
+   "field": "descriptionSource",
+   "noteBefore": "Dated 2003 from internal evidence: its prologue says it comes a year after McQuinn’s article in Anarchy no. 54 (Fall/Winter 2002–2003), and McQuinn’s “The Incredible Lameness of Left-Anarchism” (2003) refers to its publication “last month” (https://theanarchistlibrary.org/library/jason-mcquinn-the-incredible-lameness-of-left-anarchism).",
+   "noteAfter": null,
+   "citationBefore": "Jason McQuinn, “Post-Left Anarchy: Leaving the Left Behind,” The Anarchist Library (retrieved from insurgentdesire.org.uk). Sentences checked word for word on the page: leftist practice “has functioned as a loyal opposition to capitalism”; “The most important critiques involved include those of everyday life and the spectacle, of ideology and morality, of industrial technology, of work and of civilization.” Bob Black, The Abolition of Work: “It does mean creating a new way of life based on play.”",
+   "citationAfter": "Jason McQuinn, “Post-Left Anarchy: Leaving the Left Behind,” The Anarchist Library (retrieved from insurgentdesire.org.uk). Key passages: leftist practice “has functioned as a loyal opposition to capitalism”; “The most important critiques involved include those of everyday life and the spectacle, of ideology and morality, of industrial technology, of work and of civilization.” Bob Black, The Abolition of Work: “It does mean creating a new way of life based on play.” Dated 2003 from its prologue and from McQuinn’s “The Incredible Lameness of Left-Anarchism” (2003), https://theanarchistlibrary.org/library/jason-mcquinn-the-incredible-lameness-of-left-anarchism."
+  },
+  {
+   "card": "Progressive liberalism",
+   "field": "quoteSource",
+   "noteBefore": "Wording read in a full copy of the Gutenberg text. Replaces John Dewey’s “Democracy has to be born anew every generation, and education is its midwife.”",
+   "noteAfter": null
+  },
+  {
+   "card": "Proudhonian Mutualism",
+   "field": "quoteSource",
+   "noteBefore": "Benjamin R. Tucker translation. Programme: General Idea of the Revolution (1851), studies V–VII.",
+   "noteAfter": "Translated by Benjamin R. Tucker.",
+   "citationBefore": "P.-J. Proudhon, What Is Property? (1840), first memoir, chapter V, part II, paragraph beginning “And just as the right of force”; Benjamin R. Tucker translation, 1890 Humboldt edition as identified by this transcription. The quotation predates the scoped 1851 programme.",
+   "citationAfter": "P.-J. Proudhon, What Is Property? (1840), first memoir, chapter V, part II, paragraph beginning “And just as the right of force”; Benjamin R. Tucker translation, 1890 Humboldt edition as identified by this transcription. The quotation predates the scoped 1851 programme. Programme: General Idea of the Revolution (1851), studies V–VII."
+  },
+  {
+   "card": "Proudhonian Mutualism",
+   "field": "descriptionSource",
+   "citationBefore": "Pierre-Joseph Proudhon, The General Idea of the Revolution in the 19th Century (1851), translated by John Beverley Robinson (1923), The Anarchist Library. Passages checked word for word on the page: interest to be reduced to “the figure that is rigorously necessary to cover the expenses of administration”; “free credit, equal exchange, free association”; where “production requires great division of labor, and a considerable collective force, it is necessary to form an association among the workers”; in the fields the producer remains “a sovereign and free father of a family.”",
+   "citationAfter": "Pierre-Joseph Proudhon, The General Idea of the Revolution in the 19th Century (1851), translated by John Beverley Robinson (1923), The Anarchist Library. Key passages: interest to be reduced to “the figure that is rigorously necessary to cover the expenses of administration”; “free credit, equal exchange, free association”; where “production requires great division of labor, and a considerable collective force, it is necessary to form an association among the workers”; in the fields the producer remains “a sovereign and free father of a family.”"
+  },
+  {
+   "card": "Reactionary Esotericism",
+   "field": "quoteSource",
+   "citationBefore": "Julius Evola, Revolt Against the Modern World, trans. Guido Stucco (Rochester, VT: Inner Traditions, 1995), Foreword, p. xxx: “By way of introduction I will argue that no idea is as absurd as the idea of progress, which together with its corollary …”. The card gives the clause with an added capital.",
+   "citationAfter": "Julius Evola, Revolt Against the Modern World, trans. Guido Stucco (Rochester, VT: Inner Traditions, 1995), Foreword, p. xxx: “By way of introduction I will argue that no idea is as absurd as the idea of progress, which together with its corollary …”."
+  },
+  {
+   "card": "Reactionaryism",
+   "field": "quoteSource",
+   "noteBefore": "Page number read from the OCR text, where it appears as 151 within a sequence pointing to 131.",
+   "noteAfter": null
+  },
+  {
+   "card": "Right-libertarianism",
+   "field": "quoteSource",
+   "noteBefore": "The LP platform exemplifies a broad rights-based programme, not a universal denial of traditional moral values. Rockwell’s 1990 programme explicitly adds a traditionalist cultural strategy. Primary comparison: https://rothbardrockwellreport.substack.com/p/the-case-for-paleolibertarianism (republication of his 1990 essay).",
+   "noteAfter": "The platform stands for a broad rights-based programme, not for a general rejection of traditional moral values. Rockwell’s programme of 1990 adds a traditionalist cultural strategy.",
+   "citationBefore": "Libertarian Party, platform adopted May 2016, preamble and §§1.4, 1.6, 2.0, 2.7, 2.11, 3.0–3.3; contrast Lew Rockwell, ‘The Case for Paleolibertarianism,’ Liberty 3(3), January 1990, ‘A Culturally Effective Libertarianism for America’ and ‘Authority & Coercion’. Quote: LP platform §1.4.",
+   "citationAfter": "Libertarian Party, platform adopted May 2016, preamble and §§1.4, 1.6, 2.0, 2.7, 2.11, 3.0–3.3; contrast Lew Rockwell, ‘The Case for Paleolibertarianism,’ Liberty 3(3), January 1990, ‘A Culturally Effective Libertarianism for America’ and ‘Authority & Coercion’. Quote: LP platform §1.4. Compare Rockwell’s essay of 1990: https://rothbardrockwellreport.substack.com/p/the-case-for-paleolibertarianism."
+  },
+  {
+   "card": "Saint-Simonianism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card could not be traced and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Saint-Simonianism",
+   "field": "descriptionSource",
+   "noteBefore": "Only the opening of this article is freely readable.",
+   "noteAfter": "Only the opening of this article is free to read."
+  },
+  {
+   "card": "Schmittianism",
+   "field": "quoteSource",
+   "noteBefore": "Checked three ways: the Chicago edition’s contents page places chapter 1 at p. 5; a book-length commentary on JSTOR (doi 10.7312/kahn15340) gives this sentence as the chapter’s opening words; Leila Brännström (2016) cites it as Schwab 2005: 5. The printed page itself was not opened.",
+   "noteAfter": null
+  },
+  {
+   "card": "Schmittianism",
+   "field": "descriptionSource",
+   "noteBefore": "Read against Political Theology, chapter 1, trans. George Schwab (University of Chicago Press), pp. 5–15; the last sentence follows p. 7.",
+   "noteAfter": null,
+   "citationBefore": "Lars Vinx, SEP (Fall 2024 edition), section 2, “Sovereignty and Dictatorship”: the sovereign decides on the state of exception, no legal norm can govern the extreme emergency, and every legal order rests on a sovereign decision (PT 5, 10–13).",
+   "citationAfter": "Lars Vinx, SEP (Fall 2024 edition), section 2, “Sovereignty and Dictatorship”: the sovereign decides on the state of exception, no legal norm can govern the extreme emergency, and every legal order rests on a sovereign decision (PT 5, 10–13). Political Theology, chapter 1, trans. George Schwab (University of Chicago Press), pp. 5–15; the last sentence follows p. 7."
+  },
+  {
+   "card": "Scholar-bureaucracy",
+   "field": "quoteSource",
+   "noteBefore": "Wording read in a full copy of the Gutenberg text. The saying is older than the examinations. Replaces Analects XII.17 (“To govern means to rectify…”).",
+   "noteAfter": "The saying is older than the examinations."
+  },
+  {
+   "card": "Shachtmanism",
+   "field": "descriptionSource",
+   "noteBefore": "Supports the bureaucratic-collectivism analysis; the “Third Camp” label does not occur in this article and is not sourced here.",
+   "noteAfter": "The “Third Camp” label does not occur in this article.",
+   "citationBefore": "Max Shachtman, “Is Russia a Workers’ State?”, New International, December 1940, especially the section “The Bureaucracy: Caste or Class?” Text checked against the Marxists Internet Archive transcription.",
+   "citationAfter": "Max Shachtman, “Is Russia a Workers’ State?”, New International, December 1940, especially the section “The Bureaucracy: Caste or Class?” Text: Marxists Internet Archive."
+  },
+  {
+   "card": "Siegism",
+   "field": "quoteSource",
+   "noteBefore": "Scholarly description of violent extremist doctrine, not an endorsement. The previous quote attributed to James Mason had no precise publication location and did not explain the result or separate it from its neighbors.",
+   "noteAfter": "A scholar’s description of a violent extremist doctrine, not an endorsement."
+  },
+  {
+   "card": "Siegism",
+   "field": "descriptionSource",
+   "citationBefore": "Same as the quotation source: the editorial text serves as both quotation and description.",
+   "citationAfter": "Bethan Johnson and Matthew Feldman, “Siege: ‘Sheer Political Terror’,” Studies in Conflict & Terrorism, published online 2023, print 49, no. 1 (2026): 4–24, DOI 10.1080/1057610X.2023.2195061; Bethan Johnson, “Siege Culture After Siege: Anatomy of a Neo-Nazi Terrorist Doctrine,” International Centre for Counter-Terrorism, July 21, 2021."
+  },
+  {
+   "card": "Situationism",
+   "field": "quoteSource",
+   "noteBefore": "The author line also lost its emoji (“Guy-Ernest Debord” became “Guy Debord”).",
+   "noteAfter": null
+  },
+  {
+   "card": "Situationism",
+   "field": "descriptionSource",
+   "noteBefore": "The dates and practices checked: Monoskop’s Situationist International chronology (founding conference at Cosio d’Arroscia, July 1957; Debord’s “Theory of the Dérive”; détournement in Jorn and Debord’s work: https://monoskop.org/index.php?curid=9581) and Tate’s glossary (dissolved in 1972: https://www.tate.org.uk/learn/online-resources/glossary/s/situationist-international).",
+   "noteAfter": null,
+   "citationBefore": "Guy Debord, The Society of the Spectacle (1967; Black & Red translation, 1977), marxists.org, whose opening chapter was seen in search results; the final thesis’s appeal to councils was seen in an archive.org copy of the Donald Nicholson-Smith translation (Zone Books, 1994).",
+   "citationAfter": "Guy Debord, The Society of the Spectacle (1967; Black & Red translation, 1977), marxists.org; for the final thesis’s appeal to councils, the Donald Nicholson-Smith translation (Zone Books, 1994). Dates and practices: Monoskop’s Situationist International chronology (founding conference at Cosio d’Arroscia, July 1957; Debord’s “Theory of the Dérive”; détournement in Jorn and Debord’s work: https://monoskop.org/index.php?curid=9581) and Tate’s glossary (dissolved in 1972: https://www.tate.org.uk/learn/online-resources/glossary/s/situationist-international)."
+  },
+  {
+   "card": "Social Autocracy / Social Authoritarianism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “For our friends, everything. For our enemies, not even justice.” Argentine sources report this only as a saying attributed to Juan Perón, and no primary source was found (La Nación, “‘Al enemigo, ni justicia’: del dicho al hecho”). The clause that benefits are “withheld from opponents” is withdrawn: Forrat’s paper describes a trade of benefits for compliance and rewards to key groups, not that.",
+   "noteAfter": null
+  },
+  {
+   "card": "Social Autocracy / Social Authoritarianism",
+   "field": "descriptionSource",
+   "citationBefore": "Same as the quotation source: the editorial text serves as both quotation and description.",
+   "citationAfter": "Natalia Forrat, “The Authoritarian Welfare State: A Marginalized Concept,” Comparative-Historical Social Science Working Paper 12-005 (Evanston: Northwestern University, September 2012). Editorial description, not a quotation."
+  },
+  {
+   "card": "Social corporatism",
+   "field": "quoteSource",
+   "noteBefore": "Coordination need not mean officials personally set wages. The classification of social corporatism and social democracy as exclusive leaves is a game simplification, not a supported claim of universal doctrinal incompatibility. Editorial description, not a verified Tage Erlander quotation.",
+   "noteAfter": "Coordination need not mean that officials set wages. The line between social corporatism and social democracy is a simplification for this quiz; the two can overlap."
+  },
+  {
+   "card": "Social corporatism",
+   "field": "descriptionSource",
+   "citationBefore": "Same as the quotation source: the editorial text serves as both quotation and description.",
+   "citationAfter": "Philippe C. Schmitter, 'Still the Century of Corporatism?', The Review of Politics 36(1) (1974), pp. 85–131, esp. distinction between societal and state corporatism; International Labour Organization, 'Social dialogue and tripartism', definitions of bipartite and tripartite consultation; Austrian Federal Government, 'Representation of interests', description of the Austrian Social Partnership's independent labor and employer associations."
+  },
+  {
+   "card": "Social distributism",
+   "field": "quoteSource",
+   "noteBefore": "The sentence speaks of the majority of workers, who should not “remain mere wage-earners”. Replaces G. K. Chesterton’s “To be smart enough to get all that money you must be dull enough to want it.”",
+   "noteAfter": "The sentence speaks of the majority of workers, who should not “remain mere wage-earners”."
+  },
+  {
+   "card": "Social distributism",
+   "field": "descriptionSource",
+   "noteBefore": "The programme ties its guarantees mainly to workers. The fully unconditional guarantee is the sorter’s boundary.",
+   "noteAfter": "The programme ties its guarantees mainly to workers. The fully unconditional guarantee is this sorter’s addition."
+  },
+  {
+   "card": "Social georgism",
+   "field": "quoteSource",
+   "noteBefore": "Wording read in a full copy of the Gutenberg text. George goes on to public baths, libraries, universities, and heat and light at public expense. Replaces “…he is the only animal whose desires increase as they are fed…”.",
+   "noteAfter": "George goes on to public baths, libraries, universities, and heat and light at public expense."
+  },
+  {
+   "card": "Social georgism",
+   "field": "descriptionSource",
+   "noteBefore": "A composite label: funding a broad welfare system from rent is the sorter’s distinction within Georgism.",
+   "noteAfter": "Funding a broad welfare system from land rent is this sorter’s distinction within Georgism."
+  },
+  {
+   "card": "Social liberalism",
+   "field": "quoteSource",
+   "noteBefore": "Restores the opening words and the middle sentence that the card had silently dropped.",
+   "noteAfter": null
+  },
+  {
+   "card": "Social libertarianism",
+   "field": "quoteSource",
+   "noteBefore": "Excerpt; original wording retained.",
+   "noteAfter": null
+  },
+  {
+   "card": "Socialism of the 21st Century",
+   "field": "quoteSource",
+   "noteBefore": "Translator not named. The quotation previously on this card could not be traced and has been replaced.",
+   "noteAfter": "Translator not named."
+  },
+  {
+   "card": "Sorelianism",
+   "field": "quoteSource",
+   "noteBefore": "The card’s sentence previously stopped at “his science,” omitting the closing clause.",
+   "noteAfter": null,
+   "citationBefore": "Georges Sorel, Reflections on Violence, translated by T. E. Hulme (London: George Allen & Unwin, 1915), chapter 4, “The Proletarian Strike,” pp. 166–167 (Wikisource, validated page). Sentence checked word for word on the page; in the text it begins “That is why I say that, by accepting …”.",
+   "citationAfter": "Georges Sorel, Reflections on Violence, translated by T. E. Hulme (London: George Allen & Unwin, 1915), chapter 4, “The Proletarian Strike,” pp. 166–167 (Wikisource, validated page). In the text the sentence begins “That is why I say that, by accepting …”."
+  },
+  {
+   "card": "Sorelianism",
+   "field": "descriptionSource",
+   "noteBefore": "This Wikisource page is proofread but not yet validated; the page quoted on this card is validated.",
+   "noteAfter": null,
+   "citationBefore": "Georges Sorel, Reflections on Violence, translated by T. E. Hulme (London: George Allen & Unwin, 1915), chapter 4, “The Proletarian Strike,” Wikisource page scans. Passage checked word for word on the page: the general strike is “the myth in which Socialism is wholly comprised, i.e. a body of images capable of evoking instinctively all the sentiments which correspond to the different manifestations of the war undertaken by Socialism against modern society.”",
+   "citationAfter": "Georges Sorel, Reflections on Violence, translated by T. E. Hulme (London: George Allen & Unwin, 1915), chapter 4, “The Proletarian Strike,” Wikisource page scans. The passage: the general strike is “the myth in which Socialism is wholly comprised, i.e. a body of images capable of evoking instinctively all the sentiments which correspond to the different manifestations of the war undertaken by Socialism against modern society.”"
+  },
+  {
+   "card": "Spartacism (Luxemburgism)",
+   "field": "quoteSource",
+   "citationBefore": "Rosa Luxemburg, The Russian Revolution (written 1918, first published 1922), chapter 6, “The Problem of Dictatorship.” Sentence located in a search-result extract of the marxists.org page; the translator is not named in the extract and was not identified.",
+   "citationAfter": "Rosa Luxemburg, The Russian Revolution (written 1918, first published 1922), chapter 6, “The Problem of Dictatorship.” Translator not named."
+  },
+  {
+   "card": "Spartacism (Luxemburgism)",
+   "field": "descriptionSource",
+   "noteBefore": "Re-read for this round. The Goodreads extract and the League’s dated history, which were not checked, are withdrawn.",
+   "noteAfter": null
+  },
+  {
+   "card": "Stakeholder capitalism",
+   "field": "descriptionSource",
+   "citationBefore": "Klaus Schwab, Davos Manifesto 2020, 2 December 2019, sections A–C. This card scopes the WEF formulation; it does not represent every stakeholder theory.",
+   "citationAfter": "Klaus Schwab, Davos Manifesto 2020, 2 December 2019, sections A–C. The card covers the World Economic Forum’s version, not every stakeholder theory."
+  },
+  {
+   "card": "State capitalism",
+   "field": "descriptionSource",
+   "citationBefore": "Same as the quotation source: the editorial text serves as both quotation and description.",
+   "citationAfter": "Lim Boon Heng, 4th Annual Sovereign Wealth Fund Conference, 5 December 2013: opening description; Government as a shareholder; social responsibility. Singapore is one model, not a definition of all state capitalism."
+  },
+  {
+   "card": "State socialism",
+   "field": "descriptionSource",
+   "noteBefore": "The distinction between state ownership and democratic control follows the Internet Encyclopedia of Philosophy, “Socialism”, §b.",
+   "noteAfter": null,
+   "citationBefore": "Chapter 5: “there was absolutely no violence”; “Public opinion had become fully ripe for it”. Chapter 6 on the nation as sole employer. Chapters 11 and 15 on private liberty.",
+   "citationAfter": "Chapter 5: “there was absolutely no violence”; “Public opinion had become fully ripe for it”. Chapter 6 on the nation as sole employer. Chapters 11 and 15 on private liberty. The distinction between state ownership and democratic control follows the Internet Encyclopedia of Philosophy, “Socialism”, §b."
+  },
+  {
+   "card": "Strasserism",
+   "field": "descriptionSource",
+   "noteBefore": "The Black Front sentence follows “The Black Front” (UMK, 2018), doi 10.12775/DP.2018.013 (https://apcz.umk.pl/DP/article/download/DP.2018.013/17052/47934).",
+   "noteAfter": null,
+   "citationBefore": "The programme’s sections on the form of the state (“die nationale Diktatur”), industry (51% of vital industries), land and citizenship.",
+   "citationAfter": "The programme’s sections on the form of the state (“die nationale Diktatur”), industry (51% of vital industries), land and citizenship. On the Black Front: “The Black Front” (UMK, 2018), doi 10.12775/DP.2018.013 (https://apcz.umk.pl/DP/article/download/DP.2018.013/17052/47934)."
+  },
+  {
+   "card": "Stratocracy",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “I have not the particular shining bauble or feather in my cap for crowds to gaze at or kneel to, but I have power and resolution for foes to tremble at.”, attributed to Oliver Cromwell, which does not describe military rule and could not be traced to a Cromwell text.",
+   "noteAfter": null
+  },
+  {
+   "card": "Stratocracy",
+   "field": "descriptionSource",
+   "citationBefore": "Same as the quotation source: the editorial text serves as both quotation and description.",
+   "citationAfter": "Collins English Dictionary and Dictionary.com, s.v. “stratocracy”. Editorial description; the quoted phrases are the dictionaries’."
+  },
+  {
+   "card": "Superfascism",
+   "field": "descriptionSource",
+   "noteBefore": "The closing clause follows the thesis abstract (Evola rejected modernity, liberalism, egalitarianism, democracy, Marxism and progress); the earlier “warrior elite” wording is withdrawn.",
+   "noteAfter": null,
+   "citationBefore": "Sean Calvert, thesis, University of Victoria (2025), on Evola’s unsuccessful attempts to steer Fascism and National Socialism in a Traditionalist direction; with Paul Furlong, Social and Political Thought of Julius Evola (Routledge, 2011).",
+   "citationAfter": "Sean Calvert, thesis, University of Victoria (2025), on Evola’s unsuccessful attempts to steer Fascism and National Socialism in a Traditionalist direction; with Paul Furlong, Social and Political Thought of Julius Evola (Routledge, 2011). The closing clause follows the thesis abstract: Evola rejected modernity, liberalism, egalitarianism, democracy, Marxism and progress."
+  },
+  {
+   "card": "Surrealism",
+   "field": "quoteSource",
+   "noteBefore": "Wording and page read in the scan.",
+   "noteAfter": null
+  },
+  {
+   "card": "Surrealism",
+   "field": "descriptionSource",
+   "noteBefore": "The Communist Party clause now follows the New York Review of Books (2026) on the new Nadja translation, which says the party was always suspicious of the Surrealists (https://www.nybooks.com/articles/2026/07/23/on-the-precipice-nadja-andre-breton/); the earlier membership dates are withdrawn.",
+   "noteAfter": null,
+   "citationBefore": "André Breton and Leon Trotsky, “Pour un art révolutionnaire indépendant” (25 July 1938), marxists.org French text. A note on the page says that the manifesto, due to appear over the names of Breton and Diego Rivera, was in fact the joint work of Trotsky and Breton. Its closing aims, “The independence of art – for the revolution; The revolution – for the complete liberation of art!”, were seen quoted in Partisan Review vol. 62 no. 3 (1995, bu.edu). Ian Birchall’s note on Breton (International Socialism, winter 1966/67, marxists.org) calls him a revolutionary and an unorthodox Marxist. The Manifestoes of Surrealism were not opened.",
+   "citationAfter": "André Breton and Leon Trotsky, “Pour un art révolutionnaire indépendant” (25 July 1938), marxists.org French text. A note on the page says that the manifesto, due to appear over the names of Breton and Diego Rivera, was in fact the joint work of Trotsky and Breton. Its closing aims, “The independence of art – for the revolution; The revolution – for the complete liberation of art!”, are quoted in Partisan Review vol. 62 no. 3 (1995, bu.edu). Ian Birchall’s note on Breton (International Socialism, winter 1966/67, marxists.org) calls him a revolutionary and an unorthodox Marxist. On the Communist Party’s suspicion of the Surrealists: New York Review of Books (2026), on the new Nadja translation (https://www.nybooks.com/articles/2026/07/23/on-the-precipice-nadja-andre-breton/)."
+  },
+  {
+   "card": "Syndicalism",
+   "field": "quoteSource",
+   "noteBefore": "“Syndicat” is the French word for a union. Wording read in a full copy of the Gutenberg text. Replaces Édouard Berth’s “Socialism, i.e., revolutionary syndicalism, is a philosophy of the producers.”",
+   "noteAfter": "“Syndicat” is the French word for a union."
+  },
+  {
+   "card": "Synthesis Anarchism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces Malatesta’s “I think the question is not about communists and individualists, but rather about anarchists and non-anarchists.” That sentence is genuine (Pensiero e Volontà, 1924), but in context it argues that so-called anarchist individualism is a disguise of authoritarianism, which runs against the synthesis of currents.",
+   "noteAfter": null,
+   "citationBefore": "Sébastien Faure, The Anarchist Synthesis, translated by Nestor McNab (2011), The Anarchist Library. Sentence checked word for word on the page; in the text it begins “Whatever the case, these three elements …”.",
+   "citationAfter": "Sébastien Faure, The Anarchist Synthesis, translated by Nestor McNab (2011), The Anarchist Library. In the text the sentence begins “Whatever the case, these three elements …”."
+  },
+  {
+   "card": "Synthesis Anarchism",
+   "field": "descriptionSource",
+   "noteBefore": "The Anarchist Library dates Faure’s text 1927; Corrêa gives 1928.",
+   "noteAfter": "Faure’s text is dated 1927 by the Anarchist Library and 1928 by Corrêa.",
+   "citationBefore": "Sébastien Faure, The Anarchist Synthesis, English translation by Nestor McNab (2011) for the Nestor Makhno Archive, The Anarchist Library, checked word for word on the page: the synthesis means “a grouping, association, organisation and understanding of all the human elements who support the anarchist ideal.” Felipe Corrêa, “Especifismo and Synthesis/Synthesism” (2009): Faure’s and Volin’s texts were responses to the Platform of 1926; Volin argued for merging the currents into a “synthetic anarchism.” The last sentence states the distinction this sorter’s route draws.",
+   "citationAfter": "Sébastien Faure, The Anarchist Synthesis, English translation by Nestor McNab (2011) for the Nestor Makhno Archive, The Anarchist Library: the synthesis means “a grouping, association, organisation and understanding of all the human elements who support the anarchist ideal.” Felipe Corrêa, “Especifismo and Synthesis/Synthesism” (2009): Faure’s and Volin’s texts were responses to the Platform of 1926; Volin argued for merging the currents into a “synthetic anarchism.” The last sentence states the distinction this sorter’s route draws."
+  },
+  {
+   "card": "Technocracy",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card circulates in shortened form without a confirmed source and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Technocracy",
+   "field": "descriptionSource",
+   "noteBefore": "The energy-accounting clause checked in Technocracy Inc., The Energy Certificate (New York, 1938), which calls the energy certificate “the instrument of distribution in the New America” (https://ia601902.us.archive.org/23/items/theenergycertifi00unse/theenergycertifi00unse.pdf).",
+   "noteAfter": null,
+   "citationBefore": "CBC News feature (28 June 2021) on Howard Scott’s organization: no politicians, money or price system, and a continental Technate run by engineers and other experts.",
+   "citationAfter": "CBC News feature (28 June 2021) on Howard Scott’s organization: no politicians, money or price system, and a continental Technate run by engineers and other experts. On energy accounting: Technocracy Inc., The Energy Certificate (New York, 1938), which calls the energy certificate “the instrument of distribution in the New America” (https://ia601902.us.archive.org/23/items/theenergycertifi00unse/theenergycertifi00unse.pdf)."
+  },
+  {
+   "card": "Theocracy",
+   "field": "quoteSource",
+   "noteBefore": "Replaces a homily line by Pope Francis (Jorge Mario Bergoglio), who does not advocate theocracy.",
+   "noteAfter": null
+  },
+  {
+   "card": "Third international theory",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card came from a 2011 speech and has been replaced with the doctrine’s own text.",
+   "noteAfter": null
+  },
+  {
+   "card": "Titoism",
+   "field": "quoteSource",
+   "noteBefore": "Speech of 26 June 1950; an earlier statement on workers’ management.",
+   "noteAfter": "From a speech of 26 June 1950 on workers’ management.",
+   "citationBefore": "Josip Broz Tito, Workers Manage Factories in Yugoslavia, 26 June 1950, “Role of the Trade Unions”; MIA transcription of the Belgrade 1950 pamphlet, pp. 4–43. Translator not identified. The quotation precedes the period classified by this result.",
+   "citationAfter": "Josip Broz Tito, Workers Manage Factories in Yugoslavia, 26 June 1950, “Role of the Trade Unions”; MIA transcription of the Belgrade 1950 pamphlet, pp. 4–43. Translator not named. The quotation comes before the period this result describes."
+  },
+  {
+   "card": "Titoism",
+   "field": "descriptionSource",
+   "noteBefore": "Supports the chronology and the market reorientation; the remaining claims in this description were not re-checked in this round.",
+   "noteAfter": null
+  },
+  {
+   "card": "Tridemism",
+   "field": "quoteSource",
+   "noteBefore": "Corrects the card’s earlier wording.",
+   "noteAfter": null
+  },
+  {
+   "card": "Tripartite corporatism",
+   "field": "quoteSource",
+   "noteBefore": "The quotation previously on this card (Walter Reuther on a “larger pie”) could not be traced to a source and has been replaced.",
+   "noteAfter": null
+  },
+  {
+   "card": "Tripartite corporatism",
+   "field": "descriptionSource",
+   "noteBefore": "Part III(e) re-read for this round: “the effective recognition of the right of collective bargaining” and the cooperation of management and labour.",
+   "noteAfter": null,
+   "citationBefore": "Parts I and III, on tripartite deliberation, “the effective recognition of the right of collective bargaining” and the collaboration of workers and employers in social and economic measures.",
+   "citationAfter": "Parts I and III, on tripartite deliberation, “the effective recognition of the right of collective bargaining” and the collaboration of workers and employers in social and economic measures. Part III(e): “the effective recognition of the right of collective bargaining” and the cooperation of management and labour."
+  },
+  {
+   "card": "Tuckerite Mutualism",
+   "field": "descriptionSource",
+   "noteBefore": "The description now dates the programme to the 1891 article it rests on; the earlier 1888–91 range is withdrawn.",
+   "noteAfter": null,
+   "citationBefore": "Benjamin Tucker, “Solutions of the Labor Problem,” Liberty, 12 September 1891, reprinted in Instead of a Book. Passages checked word for word on the page: interest, rent and profit “rest upon legal privilege and monopoly”; with free issue of money, competition would reduce interest “to the mere cost of banking”; ground rent rests on “government protection of land titles not based on personal occupancy and use”; the worker’s wage is “what will remain after the abolition of the money monopoly” and of tariffs, patents and copyrights.",
+   "citationAfter": "Benjamin Tucker, “Solutions of the Labor Problem,” Liberty, 12 September 1891, reprinted in Instead of a Book. Key passages: interest, rent and profit “rest upon legal privilege and monopoly”; with free issue of money, competition would reduce interest “to the mere cost of banking”; ground rent rests on “government protection of land titles not based on personal occupancy and use”; the worker’s wage is “what will remain after the abolition of the money monopoly” and of tariffs, patents and copyrights."
+  },
+  {
+   "card": "Voluntaryism",
+   "field": "descriptionSource",
+   "citationBefore": "Carl Watner, “Introduction to the Non-Voting Series” (November 2015). Sentence checked word for word on the page: “Voluntaryists seek instead to delegitimize the State through education, and we advocate withdrawal of the cooperation and tacit consent on which State power ultimately depends.”",
+   "citationAfter": "Carl Watner, “Introduction to the Non-Voting Series” (November 2015). The passage: “Voluntaryists seek instead to delegitimize the State through education, and we advocate withdrawal of the cooperation and tacit consent on which State power ultimately depends.”"
+  },
+  {
+   "card": "Vperedism",
+   "field": "quoteSource",
+   "noteBefore": "Wording read on the page. Replaces a line that could not be found in any Bogdanov text.",
+   "noteAfter": null
+  },
+  {
+   "card": "Vperedism",
+   "field": "descriptionSource",
+   "noteBefore": "Read on Monoskop for this round; the earlier 1912 end date is withdrawn.",
+   "noteAfter": null
+  },
+  {
+   "card": "Workers’ Oppositionism",
+   "field": "descriptionSource",
+   "noteBefore": "The earlier “retaining communist political leadership” clause is withdrawn as not shown on this page.",
+   "noteAfter": null,
+   "citationBefore": "Alexandra Kollontai, The Workers’ Opposition (1921), chapter 2, “The Trade Unions: Their Role and Problems,” on the trade unions’ part in directing the economy; the page behind the card’s quotation. That the Opposition kept communist political leadership is not shown on this page and was not re-checked.",
+   "citationAfter": "Alexandra Kollontai, The Workers’ Opposition (1921), chapter 2, “The Trade Unions: Their Role and Problems,” on the trade unions’ part in directing the economy."
+  },
+  {
+   "card": "World State (Brave New World)",
+   "field": "descriptionSource",
+   "noteBefore": "Sourced description of a fictional regime, not Huxley’s political program. The alias refers to the novel’s Ford cult, not the historical Fordist system of mass production and consumption (Bob Jessop, “Fordism and Post-Fordism: a Critical Reformulation,” 1992, section I).",
+   "noteAfter": "A fictional regime, not Huxley’s own programme. The alias refers to the novel’s Ford cult, not to the historical Fordist system of mass production and consumption.",
+   "citationBefore": "Aldous Huxley, Brave New World (1932), chapters I–II (caste production and conditioning), XVI (Mustapha Mond on stability, soma and exile); Brave New World Revisited (1958), chapter I, opening comparison with Nineteen Eighty-Four.",
+   "citationAfter": "Aldous Huxley, Brave New World (1932), chapters I–II (caste production and conditioning), XVI (Mustapha Mond on stability, soma and exile); Brave New World Revisited (1958), chapter I, opening comparison with Nineteen Eighty-Four. On historical Fordism: Bob Jessop, “Fordism and Post-Fordism: a Critical Reformulation” (1992), section I."
+  },
+  {
+   "card": "Yellow socialism",
+   "field": "quoteSource",
+   "citationBefore": "Pierre Biétry, Le socialisme et les Jaunes (Paris: Plon, 1906), “Appel aux Jaunes de France”, p. 323: “tous leurs efforts vers la conquête par l’ouvrier de la propriété individuelle”. Translated for the site; the bracketed words supply the subject. Page number from the scan’s text layer.",
+   "citationAfter": "Pierre Biétry, Le socialisme et les Jaunes (Paris: Plon, 1906), “Appel aux Jaunes de France”, p. 323: “tous leurs efforts vers la conquête par l’ouvrier de la propriété individuelle”. Translated for the site; the bracketed words supply the subject."
+  },
+  {
+   "card": "Classical liberalism",
+   "field": "quoteSource",
+   "noteBefore": "Elisions mark omitted words (“or commonwealth”; “though they may be in the highest degree advantageous to a great society”; “however”). The tail of the sentence was checked in paraphrase only.",
+   "noteAfter": "The words left out are “or commonwealth”, “though they may be in the highest degree advantageous to a great society” and “however”.",
+   "citationBefore": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776), Book V, chapter 1, part III, “Of the Expense of Public Works and Public Institutions”, opening sentence; checked against the Marxists Internet Archive transcription.",
+   "citationAfter": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776), Book V, chapter 1, part III, “Of the Expense of Public Works and Public Institutions”, opening sentence. Text: Marxists Internet Archive."
+  },
+  {
+   "card": "Classical liberalism",
+   "field": "descriptionSource",
+   "noteBefore": "Parts I–II re-read for this round: “The first duty of the sovereign, that of protecting the society from the violence and invasion of other independent societies” (https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book05/ch01.htm) and the second, protecting every member of society by an exact administration of justice (…/ch01b.htm).",
+   "noteAfter": null,
+   "citationBefore": "Book V, chapter 1 sets out the sovereign’s duties of defence, justice and public works; the page behind the card’s quotation covers the third duty.",
+   "citationAfter": "Book V, chapter 1 sets out the sovereign’s duties of defence, justice and public works; the quotation concerns the third duty. The other two duties: “The first duty of the sovereign, that of protecting the society from the violence and invasion of other independent societies” (https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book05/ch01.htm), and protecting every member of society by an exact administration of justice (…/ch01b.htm)."
+  },
+  {
+   "card": "Islamism",
+   "field": "quoteSource",
+   "noteBefore": "Only this clause of the motto is quoted. Its use by the Brotherhood is confirmed by Guidance Bureau member Mohamed Saad al-Katatny, who said the movement shouts it at demonstrations (Egypt Independent, 7 October 2010: https://www.egyptindependent.com/?p=191291). The first printed use was not traced.",
+   "noteAfter": "Only this clause of the motto is quoted.",
+   "citationBefore": "One clause of the Society of the Muslim Brothers’ five-part motto (Arabic al-Qur’ān dustūrunā), quoted in English in “Rise of the Muslim Brotherhood”, Al Jazeera, 14 February 2008.",
+   "citationAfter": "One clause of the Society of the Muslim Brothers’ five-part motto (Arabic al-Qur’ān dustūrunā), quoted in English in “Rise of the Muslim Brotherhood”, Al Jazeera, 14 February 2008. Its use by the Brotherhood is confirmed by Guidance Bureau member Mohamed Saad al-Katatny, who said the movement shouts it at demonstrations (Egypt Independent, 7 October 2010: https://www.egyptindependent.com/?p=191291)."
+  },
+  {
+   "card": "Islamism",
+   "field": "descriptionSource",
+   "noteBefore": "The contrast with clerical government (as in Guardianship of the Jurist) is the sorter’s editorial distinction between neighbouring cards.",
+   "noteAfter": "The contrast with rule by clergy, as in Guardianship of the Jurist, is this sorter’s own."
+  },
+  {
+   "card": "Christian democracy",
+   "field": "quoteSource",
+   "noteBefore": "Replaces “[Democracy] springs in its essentials from the inspiration of the Gospel and cannot subsist without it”, attributed to Christianity and Democracy (1943) and checked only in a secondary quotation.",
+   "noteAfter": null,
+   "citationBefore": "Jacques Maritain, paper signed “Princeton University, Princeton, N. J., December, 1949”, text at the Jacques Maritain Center, University of Notre Dame. Wording read on that page.",
+   "citationAfter": "Jacques Maritain, paper signed “Princeton University, Princeton, N. J., December, 1949”, text at the Jacques Maritain Center, University of Notre Dame."
+  },
+  {
+   "card": "Christian democracy",
+   "field": "descriptionSource",
+   "noteBefore": "The subsidiarity clause checked in Quadragesimo anno (1931) §79, quoted by the Jesuit Social Research Institute, Loyola University New Orleans (https://jsri.loyno.edu/catholic-social-thought-cst-and-subsidiarity). The earlier solidarity and social-market clauses are withdrawn.",
+   "noteAfter": null,
+   "citationBefore": "On Catholic teaching’s acceptance of democracy, the background to Christian democratic parties.",
+   "citationAfter": "On Catholic teaching’s acceptance of democracy, the background to Christian democratic parties. On subsidiarity: Quadragesimo anno (1931) §79, quoted by the Jesuit Social Research Institute, Loyola University New Orleans (https://jsri.loyno.edu/catholic-social-thought-cst-and-subsidiarity)."
+  },
+  {
+   "card": "Muslim democracy",
+   "field": "quoteSource",
+   "noteBefore": "Translated from French by the Wilson Center; the Le Monde original was not opened.",
+   "noteAfter": "Translated from French by the Wilson Center."
+  },
+  {
+   "card": "Muslim democracy",
+   "field": "descriptionSource",
+   "noteBefore": "The last sentence follows Ghannouchi, “From Political Islam to Muslim Democracy”, Foreign Affairs (2016), read in the full text reposted at https://www.anixneuseis.gr/from-political-islam-to-muslim-democracy.",
+   "noteAfter": null,
+   "citationBefore": "Hamza Meddeb, Malcolm H. Kerr Carnegie Middle East Center (2019), on Ennahda’s 2016 decision to leave preaching and compete as a political party of “Muslim democracy”.",
+   "citationAfter": "Hamza Meddeb, Malcolm H. Kerr Carnegie Middle East Center (2019), on Ennahda’s 2016 decision to leave preaching and compete as a political party of “Muslim democracy”. The last sentence follows Ghannouchi, “From Political Islam to Muslim Democracy”, Foreign Affairs (2016): https://www.anixneuseis.gr/from-political-islam-to-muslim-democracy."
+  },
+  {
+   "card": "Social conservatism",
+   "field": "quoteSource",
+   "noteBefore": "Wording and page read in the reproduction: “prima facie society has the right to legislate against immorality as such.”",
+   "noteAfter": "The full clause reads “prima facie society has the right to legislate against immorality as such.”"
+  },
+  {
+   "card": "Social conservatism",
+   "field": "descriptionSource",
+   "noteBefore": "The marriage clause checked in Devlin’s lecture, p. 137 (“In England we believe in the Christian idea of marriage and therefore adopt monogamy as a moral principle”): https://psi329.cankaya.edu.tr/uploads/files/Devlin%2C%20The%20Enforcement%20of%20Morals%20%281959%29%281%29.pdf",
+   "noteAfter": null,
+   "citationBefore": "Summary of Devlin’s argument that the law may enforce a society’s shared morality, and Hart’s “conservative thesis”.",
+   "citationAfter": "Summary of Devlin’s argument that the law may enforce a society’s shared morality, and Hart’s “conservative thesis”. On marriage: Devlin’s lecture, p. 137 (“In England we believe in the Christian idea of marriage and therefore adopt monogamy as a moral principle”): https://psi329.cankaya.edu.tr/uploads/files/Devlin%2C%20The%20Enforcement%20of%20Morals%20%281959%29%281%29.pdf"
+  },
+  {
+   "card": "Gaullism",
+   "field": "quoteSource",
+   "noteBefore": "Translated for the site. The Plon edition was not opened.",
+   "noteAfter": "Translated for the site.",
+   "citationBefore": "Charles de Gaulle, Mémoires de guerre, vol. 1, L’Appel, 1940–1942 (Paris: Plon, 1954), opening sentence: “Toute ma vie, je me suis fait une certaine idée de la France.” Checked as quoted in a study of the Mémoires.",
+   "citationAfter": "Charles de Gaulle, Mémoires de guerre, vol. 1, L’Appel, 1940–1942 (Paris: Plon, 1954), opening sentence: “Toute ma vie, je me suis fait une certaine idée de la France.”"
+  },
+  {
+   "card": "Gaullism",
+   "field": "descriptionSource",
+   "noteBefore": "The independence and executive clauses checked in Larousse, “gaullisme”: “indépendance nationale et grandeur de la France” and the “création d’un exécutif fort” (https://www.larousse.fr/encyclopedie/divers/gaullisme/54752).",
+   "noteAfter": null,
+   "citationBefore": "Jacques Delors, 23 May 1996 (vie-publique.fr), recalling that de Gaulle made the Plan an “ardente obligation” for the Fourth and Fifth Plans.",
+   "citationAfter": "Jacques Delors, 23 May 1996 (vie-publique.fr), recalling that de Gaulle made the Plan an “ardente obligation” for the Fourth and Fifth Plans. On independence and the executive: Larousse, “gaullisme”: “indépendance nationale et grandeur de la France” and the “création d’un exécutif fort” (https://www.larousse.fr/encyclopedie/divers/gaullisme/54752)."
+  },
+  {
+   "card": "Kemalism",
+   "field": "quoteSource",
+   "citationBefore": "“Türkiye Devleti, Cumhuriyetçi, Milliyetçi, Halkçı, Devletçi, Laik ve İnkılâpçıdır.” The six principles, first adopted in the Republican People’s Party programme of 1931, were written into article 2 in 1937. Checked as quoted in the Atatürk Ansiklopedisi entry “Kemalizm”.",
+   "citationAfter": "“Türkiye Devleti, Cumhuriyetçi, Milliyetçi, Halkçı, Devletçi, Laik ve İnkılâpçıdır.” The six principles, first adopted in the Republican People’s Party programme of 1931, were written into article 2 in 1937. Quoted in the Atatürk Ansiklopedisi entry “Kemalizm”."
+  },
+  {
+   "card": "Kemalism",
+   "field": "descriptionSource",
+   "noteBefore": "The state-control-of-religion clause checked in the Constitution of Turkey (1982, rev. 2017) on Constitute: Article 2 (a secular state) and Article 136 (the Presidency of Religious Affairs placed within the general administration): https://www.constituteproject.org/constitution/Turkey_2017.html",
+   "noteAfter": null,
+   "citationBefore": "Turkish state encyclopedia entry on Kemalism and the six principles.",
+   "citationAfter": "Turkish state encyclopedia entry on Kemalism and the six principles. On state control of religion: Constitution of Turkey (1982, rev. 2017), Article 2 (a secular state) and Article 136 (the Presidency of Religious Affairs placed within the general administration): https://www.constituteproject.org/constitution/Turkey_2017.html"
+  },
+  {
+   "card": "Peronism",
+   "field": "descriptionSource",
+   "noteBefore": "The organized-labour clause checked in Perón’s speech at the Buenos Aires Stock Exchange, 25 August 1944, as Secretary of Labour (“Las masas obreras que no han sido organizadas presentan un panorama peligroso”), Ministerio de Educación archive: https://backend.educ.ar/refactor_resource/get-attachment/24387. The movement’s later description of the CGT as its “columna vertebral” is not used. The last sentence follows La doctrina nacional (Buenos Aires: Editorial Mundo Peronista, 1954), “Doctrina Política Interna”, art. 4: “El Gobierno debe ser libremente elegido por el Pueblo libre” (https://backend.educ.ar/refactor_resource/get-attachment/24412), and Qué es un Plan Quinquenal (Presidencia de la Nación, 1952), which supports private firms “que se entronquen a nuestra economía social” (https://backend.educ.ar/refactor_resource/get-attachment/24410).",
+   "noteAfter": null,
+   "citationBefore": "Argentine Ministry of Education historical archive record of the Twenty Truths.",
+   "citationAfter": "Argentine Ministry of Education historical archive record of the Twenty Truths. On organized labour: Perón’s speech at the Buenos Aires Stock Exchange, 25 August 1944, as Secretary of Labour (“Las masas obreras que no han sido organizadas presentan un panorama peligroso”): https://backend.educ.ar/refactor_resource/get-attachment/24387. The last sentence follows La doctrina nacional (Buenos Aires: Editorial Mundo Peronista, 1954), “Doctrina Política Interna”, art. 4: “El Gobierno debe ser libremente elegido por el Pueblo libre” (https://backend.educ.ar/refactor_resource/get-attachment/24412), and Qué es un Plan Quinquenal (Presidencia de la Nación, 1952), which supports private firms “que se entronquen a nuestra economía social” (https://backend.educ.ar/refactor_resource/get-attachment/24410)."
+  },
+  {
+   "card": "Guardianship of the Jurist",
+   "field": "descriptionSource",
+   "noteBefore": "Khomeini’s authorship checked at al-islam.org’s edition of Islamic Government (https://al-islam.org/node/12120): lectures given at Najaf between 21 January and 8 February 1970, setting out the governance of the faqih.",
+   "noteAfter": null,
+   "citationBefore": "Articles 5 and 107 on the leadership of the just jurist.",
+   "citationAfter": "Articles 5 and 107 on the leadership of the just jurist. On Khomeini’s authorship: al-islam.org’s edition of Islamic Government (https://al-islam.org/node/12120): lectures given at Najaf between 21 January and 8 February 1970, setting out the governance of the faqih."
+  },
+  {
+   "card": "Salafi-jihadism",
+   "field": "quoteSource",
+   "noteBefore": "Maher’s book was not opened.",
+   "noteAfter": "Based on a review of Maher’s book, not on the book itself."
+  },
+  {
+   "card": "Nasserism",
+   "field": "quoteSource",
+   "noteBefore": "Replaces the 1955 Public Affairs Press wording (“Within the Arab circle, there is a role wandering aimlessly in search of a hero”), which was checked only as quoted in Time.",
+   "noteAfter": null,
+   "citationBefore": "Gamal Abdel Nasser, Falsafat al-thawra (1953–54); The Philosophy of the Revolution, Book I, English edition (Cairo: Dar al-Maaref, n.d.), part III, on the Arab circle; Internet Archive scan. Wording read in this edition.",
+   "citationAfter": "Gamal Abdel Nasser, Falsafat al-thawra (1953–54); The Philosophy of the Revolution, Book I, English edition (Cairo: Dar al-Maaref, n.d.), part III, on the Arab circle; Internet Archive scan."
+  },
+  {
+   "card": "Christian socialism",
+   "field": "quoteSource",
+   "noteBefore": "Page read in the scan.",
+   "noteAfter": null
+  },
+  {
+   "card": "Revisionism",
+   "field": "descriptionSource",
+   "noteBefore": "The earlier clause on keeping Marx’s analysis as a starting point is withdrawn as not checked on this page.",
+   "noteAfter": null
+  },
+  {
+   "card": "Fabianism",
+   "field": "quoteSource",
+   "noteBefore": "The card quotes only the phrase. Its attribution to Webb’s 1923 conference address is attested in the Commons (1928, linked) and by Stanley Baldwin in 1925, who said he had discovered “what Mr. Webb discovered two years ago” (as quoted from The Times in Trotsky, Where Is Britain Going?, ch. 2: https://www.marxists.org/archive/trotsky/works/britain/ch02.htm). The conference report itself was not opened, so no surrounding sentence is given.",
+   "noteAfter": "Only the phrase is quoted; the conference report itself was not consulted.",
+   "citationBefore": "Sidney Webb, presidential address, Labour Party annual conference, London, June 1923. The link is a 1928 Commons debate quoting the slogan as Webb’s.",
+   "citationAfter": "Sidney Webb, presidential address, Labour Party annual conference, London, June 1923. The link is a 1928 Commons debate quoting the slogan as Webb’s. Webb’s address of 1923 is attested in the Commons (1928, linked) and by Stanley Baldwin in 1925, who said he had discovered “what Mr. Webb discovered two years ago” (as quoted from The Times in Trotsky, Where Is Britain Going?, ch. 2: https://www.marxists.org/archive/trotsky/works/britain/ch02.htm)."
+  },
+  {
+   "card": "Fabianism",
+   "field": "descriptionSource",
+   "noteBefore": "The earlier “research and expert administration” and “rather than Marxist theory” clauses are withdrawn as not checked in a source.",
+   "noteAfter": null
+  },
+  {
+   "card": "Ujamaa",
+   "field": "quoteSource",
+   "citationBefore": "Julius K. Nyerere, “Freedom and Development” (1968), reprinted in Freedom and Development / Uhuru na Maendeleo (Oxford University Press, 1973); extract checked on ntz.info.",
+   "citationAfter": "Julius K. Nyerere, “Freedom and Development” (1968), reprinted in Freedom and Development / Uhuru na Maendeleo (Oxford University Press, 1973). Text: ntz.info."
+  },
+  {
+   "card": "Austromarxism",
+   "field": "quoteSource",
+   "noteBefore": "Translated for the site. The opening of the sentence was checked in part.",
+   "noteAfter": "Translated for the site."
+  },
+  {
+   "card": "Zapatismo",
+   "field": "quoteSource",
+   "citationBefore": "“El mundo que queremos es uno donde quepan muchos mundos.” Wording checked as quoted by Ana Esther Ceceña (UNAM); the link is the EZLN’s own archive.",
+   "citationAfter": "“El mundo que queremos es uno donde quepan muchos mundos.” The link goes to the EZLN’s own archive."
+  },
+  {
+   "card": "Zapatismo",
+   "field": "descriptionSource",
+   "noteBefore": "The “command by obeying” clause checked in the CCRI-CG del EZLN communiqué of 26 February 1994 (“que manden los que mandan obedeciendo”), Memoria Política de México: https://www.memoriapoliticademexico.org/Textos/7CRumbo/1994-Mandar_obedeciendo.html The last sentence follows Subcomandante Moisés, “Twentieth and Last Part: The Common and Non-Property”, December 2023 (https://enlacezapatista.ezln.org.mx/2023/12/22/twentieth-and-last-part-the-common-and-non-property/).",
+   "noteAfter": null,
+   "citationBefore": "Thesis chapter titles describing the Fourth Declaration as founding a political force that fights the state system without aspiring to power.",
+   "citationAfter": "Thesis chapter titles describing the Fourth Declaration as founding a political force that fights the state system without aspiring to power. On “command by obeying”: CCRI-CG del EZLN communiqué of 26 February 1994 (“que manden los que mandan obedeciendo”), https://www.memoriapoliticademexico.org/Textos/7CRumbo/1994-Mandar_obedeciendo.html. The last sentence follows Subcomandante Moisés, “Twentieth and Last Part: The Common and Non-Property”, December 2023 (https://enlacezapatista.ezln.org.mx/2023/12/22/twentieth-and-last-part-the-common-and-non-property/)."
+  }
+ ]
+}

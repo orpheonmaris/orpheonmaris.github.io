@@ -8,7 +8,7 @@ const FAMILIES = ['Socialist', 'Other anti-property', 'Fictional regimes'];
 const src = s => s && typeof s.label === 'string' && /^https:\/\//.test(s.url) && typeof s.citation === 'string' && s.citation.length > 20;
 
 test('R72: edition and unchanged counts', () => {
-  assert.equal(data.version, 'U1.167');
+  assert.equal(data.version, 'U1.168');
   assert.deepEqual(data.counts, { ideologies:216,questions:201,routes:216,shared:111,quarkOnly:12,leftOnly:40,curated:53 });
 });
 test('R72: every card in the three families meets C4', () => {
