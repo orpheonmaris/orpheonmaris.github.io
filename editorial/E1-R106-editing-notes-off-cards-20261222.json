@@ -5,7 +5,7 @@
  "basedOn": "U1.167",
  "title": "Editing notes taken off the cards",
  "request": "The user wrote: “‘Visitors can see editing notes.’ Get rid of that.”",
- "status": "private draft, not published",
+ "status": "approved by the user on 2026-12-22 (“publish to the live site”, after review on the private test site); published as U1.168",
  "scope": "Source notes and source details only. No quotation, author, description, source link, question, answer, explanation, route or placement changes.",
  "rule": "A visitor sees only what helps in reading the source: who is speaking, who translated it, what the card covers, and when a quotation or book is known only at second hand. Working history stays in this record. Supporting sources that stood in the open note are now inside the folded “Source details”.",
  "counts": {
@@ -1991,5 +1991,6 @@
    "citationBefore": "Thesis chapter titles describing the Fourth Declaration as founding a political force that fights the state system without aspiring to power.",
    "citationAfter": "Thesis chapter titles describing the Fourth Declaration as founding a political force that fights the state system without aspiring to power. On “command by obeying”: CCRI-CG del EZLN communiqué of 26 February 1994 (“que manden los que mandan obedeciendo”), https://www.memoriapoliticademexico.org/Textos/7CRumbo/1994-Mandar_obedeciendo.html. The last sentence follows Subcomandante Moisés, “Twentieth and Last Part: The Common and Non-Property”, December 2023 (https://enlacezapatista.ezln.org.mx/2023/12/22/twentieth-and-last-part-the-common-and-non-property/)."
   }
- ]
+ ],
+ "publishedDraftCommit": "d7d6220"
 }
