@@ -5,7 +5,7 @@
  "basedOn": "U1.166",
  "title": "Quotations against their own position, and the open explanations",
  "request": "The user wrote: “‘Next would be R105.’ Do this now.” R105 had been named as checking whether cards quote an author against their own position, finishing the five open explanations, and testing the route to Ego-Communism against the second half of The Right To Be Greedy.",
- "status": "private draft, not published",
+ "status": "approved by the user on 2026-12-22 (“publish to the live site”, after review on the private test site); published as U1.167",
  "scope": "Eleven cards changed: nine new quotations, one description that now limits what its author speaks for, and one description source. One explanation reworded. No question, answer, route or placement changes.",
  "method": "All 202 quotations were read against the answers that lead to their results, and authors quoted on more than one card were compared for opposite answers. Only the suspect ones were then checked in their texts; the others were not re-read this round.",
  "cardsChanged": {
@@ -321,5 +321,6 @@
   "Web pages were read through a page reader that answers questions about a page. Wilde, Chesterton, George, Roosevelt, Belloc, Legge’s Analects and Levine were read in full-text copies at the passages concerned, Wilde’s essay in long stretches; none was read from cover to cover.",
   "The Program of Social Reconstruction joins ownership to public insurance, but not to an unconditional guarantee.",
   "Allende’s message is quoted from an English text whose translator is not named. His opponents in Congress later accused his government of breaking the constitution; that dispute was not looked up this round, and the card describes his stated programme."
- ]
+ ],
+ "publishedDraftCommit": "075af85"
 }
